@@ -1,0 +1,131 @@
+[
+  {
+    "name": "2025_50k",
+    "rows": 50000,
+    "features": 22,
+    "seed": 2025,
+    "train_prevalence": 0.14888,
+    "years": {
+      "2025": 50000
+    },
+    "train": {
+      "ap": 0.6272481171174682,
+      "roc_auc": 0.8999014981252506,
+      "diagnostic_precision_at_recall80": 0.4297771045228306,
+      "diagnostic_recall": 0.8003761418592155,
+      "diagnostic_threshold": 0.5885663482287816
+    },
+    "validation": {
+      "ap": 0.423503432559197,
+      "roc_auc": 0.8153119400859135,
+      "diagnostic_precision_at_recall80": 0.30989729702110264,
+      "diagnostic_recall": 0.8000263817438332,
+      "diagnostic_threshold": 0.46110007398258135
+    },
+    "seconds": 2.3666634999681264
+  },
+  {
+    "name": "2025_125k",
+    "rows": 125000,
+    "features": 22,
+    "seed": 2025,
+    "train_prevalence": 0.148896,
+    "years": {
+      "2025": 125000
+    },
+    "train": {
+      "ap": 0.503501703747995,
+      "roc_auc": 0.8581499958252476,
+      "diagnostic_precision_at_recall80": 0.3547080822276744,
+      "diagnostic_recall": 0.8000752202879863,
+      "diagnostic_threshold": 0.5467555607923623
+    },
+    "validation": {
+      "ap": 0.4333397917229838,
+      "roc_auc": 0.8211743749612176,
+      "diagnostic_precision_at_recall80": 0.3142812726707431,
+      "diagnostic_recall": 0.8000263817438332,
+      "diagnostic_threshold": 0.4942497228398411
+    },
+    "seconds": 4.132891799963545
+  },
+  {
+    "name": "2025_all",
+    "rows": 252368,
+    "features": 22,
+    "seed": 2025,
+    "train_prevalence": 0.14888971660432385,
+    "years": {
+      "2025": 252368
+    },
+    "train": {
+      "ap": 0.46477781357527453,
+      "roc_auc": 0.8410687534439345,
+      "diagnostic_precision_at_recall80": 0.3333555111998226,
+      "diagnostic_recall": 0.8000532268795741,
+      "diagnostic_threshold": 0.5324349488790937
+    },
+    "validation": {
+      "ap": 0.43671112261656436,
+      "roc_auc": 0.822728026733575,
+      "diagnostic_precision_at_recall80": 0.31593178036605657,
+      "diagnostic_recall": 0.801477377654663,
+      "diagnostic_threshold": 0.5022708519373553
+    },
+    "seconds": 7.6202462000073865
+  },
+  {
+    "name": "mixed_same_size_as_2025",
+    "rows": 252368,
+    "features": 22,
+    "seed": 2025,
+    "train_prevalence": 0.1420703100234578,
+    "years": {
+      "2023": 89602,
+      "2021": 84946,
+      "2025": 77820
+    },
+    "train": {
+      "ap": 0.4690382064807982,
+      "roc_auc": 0.8494723982897594,
+      "diagnostic_precision_at_recall80": 0.3337404331542094,
+      "diagnostic_recall": 0.8002733307301835,
+      "diagnostic_threshold": 0.5410956217128191
+    },
+    "validation": {
+      "ap": 0.4363028887661242,
+      "roc_auc": 0.8226995708886606,
+      "diagnostic_precision_at_recall80": 0.31853991596638653,
+      "diagnostic_recall": 0.8000263817438332,
+      "diagnostic_threshold": 0.5088967132266062
+    },
+    "seconds": 7.517792999977246
+  },
+  {
+    "name": "mixed_all",
+    "rows": 818419,
+    "features": 22,
+    "seed": 2025,
+    "train_prevalence": 0.1420555974384759,
+    "years": {
+      "2023": 290570,
+      "2021": 275481,
+      "2025": 252368
+    },
+    "train": {
+      "ap": 0.44321287337374604,
+      "roc_auc": 0.8353126612021219,
+      "diagnostic_precision_at_recall80": 0.315347815325777,
+      "diagnostic_recall": 0.8000017202673295,
+      "diagnostic_threshold": 0.5253326611696228
+    },
+    "validation": {
+      "ap": 0.43936825718804334,
+      "roc_auc": 0.8242821704122233,
+      "diagnostic_precision_at_recall80": 0.3202407348748812,
+      "diagnostic_recall": 0.8001582904629996,
+      "diagnostic_threshold": 0.5181586356761477
+    },
+    "seconds": 8.591306600021198
+  }
+]

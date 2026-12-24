@@ -1,0 +1,95 @@
+{
+  "source_signature": {
+    "code_hashes": {
+      "experiments\\run_clinical_study.py": "2f21770aefccdd837ec67713a80a0b2afc01c2bf58f9fa02a5e5af5c0589158f",
+      "src\\data\\profile.py": "9d1d9541019f45517a70551b184423e8ad3bbea932fd44f6349f5c239d84c5b8",
+      "src\\data\\protocol.py": "0ab574d0271d58cc14cd77b712d5fe15db6c0a88c6f080d00ad33acf5be9a808",
+      "src\\prediction\\training.py": "8e1dcdff53f2e15d61c5928c68da6bd238bdd56670b73ac77db2351ccebebebd",
+      "src\\prediction\\candidates.py": "792569bc043a4756c7ca4bba1339a83cf208bf6f6a9d903e0f13e7350c05215e",
+      "src\\prediction\\study.py": "e4b0b5242a3de30c63bc9b5df536f79f23ea4044c7809045b597d7d437c2c11a"
+    },
+    "run_id": "nested_v1",
+    "train_sha256": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "python": "3.13.5",
+    "versions": {
+      "numpy": "2.3.3",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.11.0",
+      "catboost": "1.2.10",
+      "joblib": "1.5.2"
+    },
+    "external_holdouts_read": false
+  },
+  "dataframe_sha256": "965aebf1812e6d18015d17e72571bdf3fbf470f9c332a67b9fe2cdd3d4130fae",
+  "seed": 2025,
+  "candidates": [
+    {
+      "id": "lr_c0.1",
+      "family": "lr",
+      "C": 0.1
+    },
+    {
+      "id": "lr_c1",
+      "family": "lr",
+      "C": 1.0
+    },
+    {
+      "id": "hgb_l31",
+      "family": "hgb",
+      "leaves": 31
+    },
+    {
+      "id": "hgb_l63",
+      "family": "hgb",
+      "leaves": 63
+    },
+    {
+      "id": "catboost_d4",
+      "family": "catboost",
+      "depth": 4
+    },
+    {
+      "id": "catboost_d6",
+      "family": "catboost",
+      "depth": 6
+    },
+    {
+      "id": "mlp_64_32",
+      "family": "mlp",
+      "hidden": [
+        64,
+        32
+      ]
+    },
+    {
+      "id": "mlp_128_64",
+      "family": "mlp",
+      "hidden": [
+        128,
+        64
+      ]
+    }
+  ],
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "calibration_year": 2025,
+  "selection": "precision at recall>=0.8; AP; fixed simplicity order",
+  "positive_young_weight": 1.5,
+  "mlp_epochs": 50,
+  "holdout_access": "train_only"
+}

@@ -1,0 +1,7 @@
+{
+  "configurations": 14,
+  "saved_inference_score": 0.8043519515506826,
+  "input_data_and_code_hashes_match": true,
+  "original_test_report_hash_matches": true,
+  "selected": "catboost_d8_balanced_extended"
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "diabetes_types",
+    "id": "conf-001",
+    "kind": "multihop",
+    "question": "Người đọc muốn phân biệt thời điểm khởi phát đái tháo đường thai kỳ với nguy cơ mắc type 2 sau khi sinh. Tài liệu nói gì về hai thời điểm?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1919,
+            "source_id": "niddk_overview",
+            "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+            "start": 1845
+          },
+          {
+            "end": 3599,
+            "source_id": "niddk_prevention",
+            "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+            "start": 3525
+          }
+        ],
+        "idea": "Thời điểm khởi phát là khi mang thai"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2108,
+            "source_id": "niddk_overview",
+            "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+            "start": 1845
+          },
+          {
+            "end": 3802,
+            "source_id": "niddk_prevention",
+            "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+            "start": 3525
+          }
+        ],
+        "idea": "Nguy cơ type 2 về sau tăng sau đái tháo đường thai kỳ"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "diabetes_types",
+    "id": "conf-002",
+    "kind": "multihop",
+    "question": "Trong type 1, thay đổi ở hệ miễn dịch giải thích thế nào cho việc cơ thể thiếu insulin?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1181,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 962
+          }
+        ],
+        "idea": "Hệ miễn dịch phá hủy tế bào tạo insulin"
+      },
+      {
+        "any_of": [
+          {
+            "end": 650,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 566
+          }
+        ],
+        "idea": "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "diabetes_types",
+    "id": "conf-003",
+    "kind": "single",
+    "question": "Cơ thể còn tạo insulin trong đái tháo đường type 1 không?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 650,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 566
+          }
+        ],
+        "idea": "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "diabetes_types",
+    "id": "conf-004",
+    "kind": "single",
+    "question": "Nguồn NIDDK nói bác sĩ dựa vào loại xét nghiệm nào để xác định đái tháo đường type 2?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2659,
+            "source_id": "niddk_type2",
+            "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+            "start": 2579
+          }
+        ],
+        "idea": "Xét nghiệm máu được dùng để xác định type 2"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "healthy_living",
+    "id": "conf-005",
+    "kind": "multihop",
+    "question": "Vì sao ăn carbohydrate ảnh hưởng đến glucose, và phương pháp đĩa giúp kiểm soát phần ăn theo cách nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2806,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 2699
+          }
+        ],
+        "idea": "Cơ thể chuyển carbohydrate thành glucose"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4781,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 4701
+          }
+        ],
+        "idea": "Phương pháp đĩa giúp kiểm soát khẩu phần không cần đo đếm"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "healthy_living",
+    "id": "conf-006",
+    "kind": "multihop",
+    "question": "Vì sao việc tăng mức vận động có thể khiến cần kiểm tra đường huyết cả quanh buổi tập?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4914,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 4745
+          }
+        ],
+        "idea": "Tăng mức hoạt động có thể hạ đường huyết sau vận động"
+      },
+      {
+        "any_of": [
+          {
+            "end": 9572,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 9424
+          }
+        ],
+        "idea": "Hoạt động có thể làm giảm đường huyết và cần theo dõi"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "healthy_living",
+    "id": "conf-007",
+    "kind": "single",
+    "question": "Nếu dùng phương pháp đĩa theo NIDDK, phần dành cho rau không giàu tinh bột chiếm bao nhiêu?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5034,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 4923
+          }
+        ],
+        "idea": "Rau không chứa nhiều tinh bột chiếm nửa đĩa"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "healthy_living",
+    "id": "conf-008",
+    "kind": "single",
+    "question": "Theo NIDDK cơ thể chuyển carbohydrate trong thực phẩm thành chất gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2806,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 2699
+          }
+        ],
+        "idea": "Cơ thể chuyển carbohydrate thành glucose"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "heart",
+    "id": "conf-009",
+    "kind": "multihop",
+    "question": "Giải thích mạch máu liên quan thế nào đến tổn thương tim do đường huyết cao và vì sao hút thuốc có thể làm nguy cơ nặng thêm.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1151,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 1031
+          }
+        ],
+        "idea": "Đường huyết cao làm tổn thương mạch và thần kinh kiểm soát tim"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1926,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 1762
+          },
+          {
+            "end": 6729,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 6574
+          },
+          {
+            "end": 13192,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 13080
+          }
+        ],
+        "idea": "Hút thuốc và đái tháo đường đều làm hẹp mạch máu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "heart",
+    "id": "conf-010",
+    "kind": "multihop",
+    "question": "Vì sao huyết áp cao và LDL cao có thể làm tăng nguy cơ tim qua hai cơ chế khác nhau?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2150,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 2078
+          },
+          {
+            "end": 5925,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 5771
+          }
+        ],
+        "idea": "Huyết áp cao khiến tim bơm máu vất vả hơn"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2696,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 2542
+          }
+        ],
+        "idea": "LDL có thể tích tụ, làm tắc mạch và tăng nguy cơ tim"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "heart",
+    "id": "conf-011",
+    "kind": "single",
+    "question": "Trong tài liệu về tim mạch và đái tháo đường, nhóm chỉ số ABC gồm những gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5109,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 5014
+          }
+        ],
+        "idea": "ABC gồm đường huyết, huyết áp và cholesterol"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "heart",
+    "id": "conf-012",
+    "kind": "single",
+    "question": "LDL tích tụ trong mạch có thể ảnh hưởng ra sao đến nguy cơ bệnh tim?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2696,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 2542
+          }
+        ],
+        "idea": "LDL có thể tích tụ, làm tắc mạch và tăng nguy cơ tim"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "foot",
+    "id": "conf-013",
+    "kind": "multihop",
+    "question": "Một vết thương bàn chân ở người đái tháo đường có thể khó phát hiện và khó lành vì hai cơ chế nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 794,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 639
+          }
+        ],
+        "idea": "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1140,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 971
+          }
+        ],
+        "idea": "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "foot",
+    "id": "conf-014",
+    "kind": "multihop",
+    "question": "Liên hệ việc mất cảm giác bàn chân với lý do NIDDK nhắc xem bên trong giày trước khi mang.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 794,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 639
+          }
+        ],
+        "idea": "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5737,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 5611
+          }
+        ],
+        "idea": "Kiểm tra vật lạ bên trong giày trước khi mang"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "foot",
+    "id": "conf-015",
+    "kind": "single",
+    "question": "Kiểm tra bàn chân mỗi ngày nhằm phát hiện điều gì trước khi vấn đề nặng hơn?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2396,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 2253
+          }
+        ],
+        "idea": "Kiểm tra chân hằng ngày giúp phát hiện vấn đề sớm"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "foot",
+    "id": "conf-016",
+    "kind": "single",
+    "question": "Tưới máu kém ở bàn chân ảnh hưởng thế nào đến việc lành vết thương?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1140,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 971
+          }
+        ],
+        "idea": "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "dental",
+    "id": "conf-017",
+    "kind": "multihop",
+    "question": "Tài liệu nói nước bọt bảo vệ răng thế nào, và vì sao ít nước bọt có thể làm răng nướu dễ gặp vấn đề?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1298,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 1062
+          }
+        ],
+        "idea": "Nước bọt giúp rửa vụn thức ăn và bảo vệ răng"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1605,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 1387
+          }
+        ],
+        "idea": "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "dental",
+    "id": "conf-018",
+    "kind": "multihop",
+    "question": "Tài liệu mô tả viêm nướu là giai đoạn nào, rồi có thể tiến triển thành gì nếu chưa điều trị?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2714,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 2610
+          }
+        ],
+        "idea": "Viêm nướu là giai đoạn đầu của bệnh nướu"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3027,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 2910
+          }
+        ],
+        "idea": "Viêm nướu chưa điều trị có thể tiến triển thành viêm nha chu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "dental",
+    "id": "conf-019",
+    "kind": "single",
+    "question": "Đường huyết cao có thể ảnh hưởng thế nào đến hồi phục sau phẫu thuật miệng?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5088,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 4971
+          }
+        ],
+        "idea": "Đường huyết cao làm tăng nguy cơ nhiễm trùng và chậm lành sau phẫu thuật miệng"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "dental",
+    "id": "conf-020",
+    "kind": "single",
+    "question": "Tình trạng giảm nước bọt có liên quan đến nguy cơ vấn đề răng nướu nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1605,
+            "source_id": "niddk_dental",
+            "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+            "start": 1387
+          }
+        ],
+        "idea": "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "glucose_monitoring",
+    "id": "conf-021",
+    "kind": "multihop",
+    "question": "Nối việc CGM ghi đường huyết theo thời gian với vai trò của cảnh báo đường huyết quá thấp hoặc quá cao.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1377,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 1255
+          },
+          {
+            "end": 795,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 637
+          }
+        ],
+        "idea": "CGM ước tính và ghi đường huyết định kỳ qua thời gian"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4145,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 4043
+          }
+        ],
+        "idea": "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "glucose_monitoring",
+    "id": "conf-022",
+    "kind": "multihop",
+    "question": "Khi một người khó tự nhận ra đường huyết đang hạ, cảnh báo của CGM cung cấp tín hiệu gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3694,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 3545
+          },
+          {
+            "end": 4198,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 3967
+          }
+        ],
+        "idea": "Hạ đường huyết có thể không có dấu hiệu báo sớm"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4145,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 4043
+          }
+        ],
+        "idea": "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "glucose_monitoring",
+    "id": "conf-023",
+    "kind": "single",
+    "question": "Khi nghi số đo CGM thiếu chính xác, tài liệu nêu có thể đối chiếu bằng cách nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5597,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 5319
+          }
+        ],
+        "idea": "Có thể cần đối chiếu máy đo chích đầu ngón tay nếu nghi độ chính xác"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "glucose_monitoring",
+    "id": "conf-024",
+    "kind": "single",
+    "question": "Trong hướng dẫn NIDDK xử trí đường huyết thấp, sau bao lâu thì nguồn nói kiểm tra lại đường huyết?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 7617,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 7560
+          }
+        ],
+        "idea": "Tài liệu mô tả kiểm tra lại sau 15 phút"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  }
+]

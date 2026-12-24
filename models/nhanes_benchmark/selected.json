@@ -1,0 +1,24 @@
+{
+  "name": "lr_glucose",
+  "threshold": 0.18269593463406564,
+  "columns": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "BMXBMI",
+    "BMXWAIST",
+    "SBP",
+    "DBP",
+    "LBXTC",
+    "LBDHDD",
+    "LBXGLU"
+  ],
+  "recall": 0.8152173913043478,
+  "precision": 0.5639097744360902,
+  "young_recall": 0.7272727272727273,
+  "young_precision": 0.631578947368421,
+  "brier": 0.06270336637198926,
+  "constant_brier": 0.14291702218019323,
+  "brier_gain": 0.08021365580820396,
+  "ap": 0.8275570266939059,
+  "roc_auc": 0.9293845889907358
+}

@@ -1,0 +1,24 @@
+{
+  "name": "top10",
+  "columns": [
+    "GENHLTH",
+    "BMI",
+    "BPHIGH6",
+    "_AGE80",
+    "CHCKDNY2",
+    "TOLDHI3",
+    "CHECKUP1",
+    "SEXVAR",
+    "EMPLOY1",
+    "EXERANY2"
+  ],
+  "ap": 0.43155606337754837,
+  "threshold": 0.5146287331728562,
+  "recall": 0.8074132700171481,
+  "precision": 0.31354369429361745,
+  "young_recall": 0.48375451263537905,
+  "young_precision": 0.2113564668769716,
+  "brier": 0.10482815636478124,
+  "constant_brier": 0.128831505108704,
+  "brier_gain": 0.024003348743922747
+}

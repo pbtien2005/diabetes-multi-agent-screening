@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "before_first_source": "kcb_vi_symptoms",
+      "context_sources": [
+        "kcb_vi_symptoms",
+        "kcb_vi_risk",
+        "kcb_vi_complications",
+        "kcb_vi_complications",
+        "kcb_vi_complications",
+        "kcb_vi_risk",
+        "who_vi_diabetes",
+        "who_vi_diabetes"
+      ],
+      "expected_source": "kcb_vi_symptoms",
+      "expected_source_in_context": true,
+      "first_source": "kcb_vi_symptoms",
+      "question": "Theo Bộ Y tế, đái tháo đường típ 2 có thể có biểu hiện nhẹ khó nhận biết không?",
+      "source_spans_exact": true
+    },
+    {
+      "before_first_source": "niddk_overview",
+      "context_sources": [
+        "kcb_vi_risk",
+        "niddk_overview",
+        "niddk_overview",
+        "kcb_vi_risk",
+        "kcb_vi_complications",
+        "kcb_vi_complications",
+        "kcb_vi_complications",
+        "kcb_vi_symptoms"
+      ],
+      "expected_source": "kcb_vi_risk",
+      "expected_source_in_context": true,
+      "first_source": "kcb_vi_risk",
+      "question": "Bộ Y tế nêu những yếu tố nguy cơ nào của đái tháo đường típ 2?",
+      "source_spans_exact": true
+    },
+    {
+      "before_first_source": "niddk_complications",
+      "context_sources": [
+        "kcb_vi_complications",
+        "niddk_complications",
+        "kcb_vi_complications",
+        "kcb_vi_complications",
+        "kcb_vi_symptoms",
+        "kcb_vi_risk",
+        "kcb_vi_risk",
+        "who_vi_diabetes"
+      ],
+      "expected_source": "kcb_vi_complications",
+      "expected_source_in_context": true,
+      "first_source": "kcb_vi_complications",
+      "question": "Bộ Y tế mô tả biến chứng thận liên quan đái tháo đường như thế nào?",
+      "source_spans_exact": true
+    }
+  ],
+  "scope": "three fixed manual retrieval probes",
+  "status": "complete",
+  "version": "v2-vi-kcb-staging"
+}

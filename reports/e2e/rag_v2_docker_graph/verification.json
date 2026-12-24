@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "docker graph explorer",
+  "kg_edge_click": true,
+  "corpus_version": "v2-initial",
+  "neo4j_health": "ready",
+  "screenshot": "05_kg_explorer.png"
+}

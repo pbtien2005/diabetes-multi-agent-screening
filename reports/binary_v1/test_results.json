@@ -1,0 +1,93 @@
+{
+  "model_id": "hgb_balanced",
+  "threshold": 0.5419791222881479,
+  "test_rows": 50387,
+  "positive": 6671,
+  "metrics": {
+    "ap": 0.3776486060283265,
+    "roc_auc": 0.8134462907921269,
+    "brier": 0.17066425661549472,
+    "accuracy": 0.7476730108956675,
+    "recall": 0.7099385399490331,
+    "precision": 0.30525298098614245,
+    "specificity": 0.753431237990667,
+    "flag_rate": 0.3079167245519678,
+    "false_alarms_per_100": 21.392422648699068,
+    "confusion": [
+      [
+        32937,
+        10779
+      ],
+      [
+        1935,
+        4736
+      ]
+    ]
+  },
+  "subgroups": [
+    {
+      "group": "age_18_44",
+      "rows": 16829,
+      "positive": 589,
+      "true_positive": 135,
+      "recall": 0.22920203735144312
+    },
+    {
+      "group": "age_45_64",
+      "rows": 15557,
+      "positive": 2363,
+      "true_positive": 1681,
+      "recall": 0.7113838341091833
+    },
+    {
+      "group": "age_65_plus",
+      "rows": 18001,
+      "positive": 3719,
+      "true_positive": 2920,
+      "recall": 0.7851573003495563
+    },
+    {
+      "group": "male",
+      "rows": 24721,
+      "positive": 3412,
+      "true_positive": 2535,
+      "recall": 0.7429660023446659
+    },
+    {
+      "group": "female",
+      "rows": 25666,
+      "positive": 3259,
+      "true_positive": 2201,
+      "recall": 0.675360540042958
+    }
+  ],
+  "test_sha256": "06fb70c681bb03632b590c961224b3bfa677cc7a4c3f2d92704bb95e7b8f7eef",
+  "selected_file_hashes": {
+    "metadata.json": "69267851c3209e65de41c058faaf6588e593a02e140344a7772c3f54ba9dc3ed",
+    "pipeline.joblib": "ec04666b5a34a3e85d3fab676d1528e76deb9133a7e0ded02bea75cf97cf53e8",
+    "training_manifest.json": "4d54b507aff4e9143efcdd77b681bbcd4e859d2df464de36500658ea4941c5aa"
+  },
+  "score_type": "uncalibrated_model_score",
+  "survey_weighted": false,
+  "constant_baseline": {
+    "ap": 0.13239526068231885,
+    "roc_auc": 0.5,
+    "brier": 0.11513882270734266,
+    "accuracy": 0.8676047393176811,
+    "recall": 0.0,
+    "precision": 0.0,
+    "specificity": 1.0,
+    "flag_rate": 0.0,
+    "false_alarms_per_100": 0.0,
+    "confusion": [
+      [
+        43716,
+        0
+      ],
+      [
+        6671,
+        0
+      ]
+    ]
+  }
+}

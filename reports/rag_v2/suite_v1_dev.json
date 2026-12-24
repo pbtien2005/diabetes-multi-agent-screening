@@ -1,0 +1,5177 @@
+{
+  "annotation_status": "source_projected_pending_independent_review",
+  "gemini": null,
+  "requested_cases": 88,
+  "rerank_limit": null,
+  "retrieval_conversation_scope": "Resolved questions for retrieval-only. Live invokes actual follow-up routing.",
+  "split": "dev",
+  "split_cases": 88,
+  "status": "complete",
+  "strategies": {
+    "hybrid": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-006",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02608899999904679
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-009",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03156259999377653
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-010",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03200310000102036
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:11648:2b3957377e82c987",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-011",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030277600002591498
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-014",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.034875600002123974
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:0:9bf23f351d4124b1",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-018",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03249350000260165
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_heart:6122:3ca7ef696914fc75"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-020",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03203979999670992
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_hypoglycemia:2142:3208f600b076722e",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-022",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03270360000169603
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:4163:b53507880b222cfc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-025",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03299820000393083
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-026",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03390949999447912
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-031",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03189679999923101
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:0:a781fe20839ff1cd"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-032",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.031227100000251085
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_overview:1845:88eb5c1f0edc244e",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_symptoms:3288:599df2b0e7ae76af"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-035",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.025313300000561867
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_type2:4435:970fc3dfd7e37322"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-040",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02714189999824157
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-041",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.024986700002045836
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25",
+            "niddk_prediabetes:5694:0fdab97968f25801",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:5912:81c5210b820fcba2",
+            "niddk_tests:5216:2e319163d05e89dc",
+            "niddk_tests:7026:22bcfcd482434eef",
+            "who_diabetes:4550:f17d98b0f08ba179"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-049",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027340900000126567
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:10713:ca860c885325d549",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:566:bc372fae18d7044c"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-052",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029289199999766424
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type2:3224:effb11b4a0b618d5",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-057",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03294610000011744
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:0:5b65ada5c4cfc720",
+            "niddk_kidney:5498:eb99f008323bfbf7",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-063",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028770999997504987
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "niddk_heart:3110:fe449c9b2b379619",
+            "niddk_prediabetes:7685:58a0148299a0389e",
+            "niddk_management:3878:5afe785b1925d395",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:11325:67208bcd70814c0a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-064",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.025468399995588697
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-069",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029869599995436147
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:1099:ed65ab7a3ffbcdec",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-071",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02425789999688277
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:4435:970fc3dfd7e37322",
+            "niddk_prevention:1134:688625822e1511a5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-072",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03427580000425223
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-076",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029968700000608806
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-077",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030925200000638142
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_symptoms:2825:73c1ea25d50816f6",
+            "who_diabetes:1857:8d0c90988a94a8e2"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-079",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02165919999970356
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_overview:1209:c9c0d5da0fed8961"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-080",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0316988000049605
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-082",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.037711400000262074
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_type1:16962:03d70893eeb6f8c7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-083",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03657779999775812
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-087",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04104440000082832
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-088",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03439029999572085
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:4341:1fa851cd31f6f883"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-089",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0315956999984337
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_type1:16962:03d70893eeb6f8c7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-096",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03249779999896418
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-098",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.036112399997364264
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_foot:0:9bf23f351d4124b1",
+            "niddk_foot:1942:acb2de6655968777"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-100",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03751410000404576
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_tests:3887:6f41f86a54302e25"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-101",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0383944999994128
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_heart:1031:5cb61d9ac5896bcc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-103",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03902379999635741
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1759:e299a2d57a344d38"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-105",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04357190000155242
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_risk:1888:d79ddb582083ae65",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-107",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033431299998483155
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:11977:e6b725ca8f929eb6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-110",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03924220000044443
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-111",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03620680000312859
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "niddk_eye:1512:183ce3294123cae6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-114",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02937779999774648
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:11977:e6b725ca8f929eb6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-115",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.036002799999550916
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:3827:f6cc97ef53a9c554"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-121",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03991469999891706
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:1512:183ce3294123cae6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:3424:febaf852854864cc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-128",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04042019999906188
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-134",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04293280000274535
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_cgm:0:b5636d23907c713f",
+            "niddk_cgm:7299:17c7c7746f7f62e8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-135",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03952199999912409
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:0:366a140f26259102",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-136",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04257510000024922
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_cgm:0:b5636d23907c713f",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_cgm:7299:17c7c7746f7f62e8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-140",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02936519999639131
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-146",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0334688999937498
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-149",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03443120000156341
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-150",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.024425399999017827
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:11648:2b3957377e82c987",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-151",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033236900002521
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-154",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027846299999509938
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:0:9bf23f351d4124b1",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-158",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02985379999881843
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_heart:6122:3ca7ef696914fc75"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-160",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029700500002945773
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_hypoglycemia:2142:3208f600b076722e",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-162",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027198600000701845
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:4163:b53507880b222cfc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-165",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03388960000302177
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-166",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02719269999943208
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-172",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0009284999978262931
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-173",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.000833099998999387
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-174",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008405999979004264
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-175",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.000851700002385769
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-177",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008318999971379526
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-178",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008394999968004413
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-186",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03022190000046976
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "niddk_management:5449:614f04cdab8f2221",
+            "niddk_prediabetes:5694:0fdab97968f25801",
+            "niddk_tests:7026:22bcfcd482434eef"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-189",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.031844599994656164
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-192",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03316719999565976
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-193",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.033116699996753596
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-194",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012188000036985613
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-201",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0011267999943811446
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-203",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.000974299997324124
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-208",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0011153000014019199
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-209",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03641050000442192
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-211",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.033506100000522565
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_diet_activity:0:366a140f26259102"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-214",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02848979999544099
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_hypoglycemia:10896:8084848455d82719"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-216",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.034198599998489954
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_heart:6574:ea9dc9a09f14df4d"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-217",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.026598899996315595
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:17188:95545b2aa255379a",
+            "niddk_symptoms:11728:888567c238a07aef"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-218",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.037897100002737716
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:11545:c25570a8b24d066b",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:11977:e6b725ca8f929eb6"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-219",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02408830000058515
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_cgm:7299:17c7c7746f7f62e8"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-222",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02460150000115391
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_tests:0:6a7acd9da9f9fb24"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-224",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0330242999989423
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-225",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03250330000446411
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-228",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.024652400003105868
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_tests:0:6a7acd9da9f9fb24"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-229",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03386220000538742
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-232",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012045000039506704
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-239",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0011564999949769117
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-240",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0027409999966039322
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 14,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.027544349995878292,
+          "retrieval_p95_seconds": 0.03549307499997667
+        },
+        "all_answerable": {
+          "answerable": 59,
+          "candidate_complete": 47,
+          "cases": 59,
+          "context_complete": 24,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.03249350000260165,
+          "retrieval_p95_seconds": 0.0411974700007704
+        },
+        "conversation": {
+          "answerable": 10,
+          "candidate_complete": 10,
+          "cases": 16,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.027195650000066962,
+          "retrieval_p95_seconds": 0.03402500000265718
+        },
+        "multihop": {
+          "answerable": 22,
+          "candidate_complete": 10,
+          "cases": 22,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.037612750002153916,
+          "retrieval_p95_seconds": 0.04291491500262055
+        },
+        "single": {
+          "answerable": 27,
+          "candidate_complete": 27,
+          "cases": 27,
+          "context_complete": 17,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.030925200000638142,
+          "retrieval_p95_seconds": 0.0341659100013203
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 9,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.03022190000046976,
+          "retrieval_p95_seconds": 0.03511318000091705
+        }
+      }
+    },
+    "hybrid_kg": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-006",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03455530000064755
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-009",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.034820100001525134
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-010",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027195599999686237
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-011",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.024652600004628766
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-014",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02523530000325991
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:0:9bf23f351d4124b1",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-018",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03168739999819081
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:2402:4300a695f580dbc3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-020",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032700000003387686
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_hypoglycemia:2142:3208f600b076722e",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-022",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03304009999556001
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6419:b1d08eae92284b4f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-025",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.022764199995435774
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-026",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030261200001405086
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-031",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.024989500001538545
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_neuropathy:682:77cfa16401098a32"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-032",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02817959999811137
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_overview:1845:88eb5c1f0edc244e",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_symptoms:3288:599df2b0e7ae76af"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-035",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028314300005149562
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_type2:4435:970fc3dfd7e37322"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-040",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04188750000321306
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-041",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03987570000026608
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25",
+            "niddk_prediabetes:5694:0fdab97968f25801",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:5912:81c5210b820fcba2",
+            "niddk_tests:5216:2e319163d05e89dc",
+            "niddk_tests:7026:22bcfcd482434eef",
+            "who_diabetes:4550:f17d98b0f08ba179"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-049",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.031176999997114763
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_overview:879:9de7f6c1dfe3385a",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:10713:ca860c885325d549"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-052",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033873799999128096
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type2:3224:effb11b4a0b618d5",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-057",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.037120900000445545
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:0:5b65ada5c4cfc720",
+            "niddk_kidney:5498:eb99f008323bfbf7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-063",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028270700000575744
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "niddk_heart:3110:fe449c9b2b379619",
+            "niddk_prediabetes:7685:58a0148299a0389e",
+            "niddk_management:3878:5afe785b1925d395",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:11325:67208bcd70814c0a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-064",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.022206900001037866
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_prediabetes:1913:aaadc53564652cdb",
+            "niddk_prediabetes:0:67e8a900eac7be05"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-069",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030685499994433485
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_risk:546:4106a952bd27bd06",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:1099:ed65ab7a3ffbcdec"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-071",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029856900000595488
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_prevention:1134:688625822e1511a5",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-072",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.035615400003734976
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-076",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03247920000285376
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-077",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02869700000155717
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_symptoms:1005:47a9fc8d7e37fd79",
+            "niddk_symptoms:311:4fa58de97e584cc1",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1461:3d58c61a58f3e974"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-079",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.035483100000419654
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_overview:1209:c9c0d5da0fed8961"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-080",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03056059999653371
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-082",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04117950000363635
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_management:4152:545a888c34ffb955",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-083",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03703939999832073
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-087",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03763579999940703
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-088",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03843830000550952
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:4341:1fa851cd31f6f883",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:4645:84fbdd02fba4c216"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-089",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.043240799997875
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-096",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03606489999947371
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-098",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.038933399999223184
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_foot:0:9bf23f351d4124b1"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-100",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.035444000001007225
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_tests:3887:6f41f86a54302e25",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-101",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03799759999674279
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-103",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03499530000408413
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_management:1524:790b9553161e6ade",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-105",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04087260000233073
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_risk:1888:d79ddb582083ae65",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-107",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.025611500001105014
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:1512:183ce3294123cae6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-110",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.023869199998443946
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:11977:e6b725ca8f929eb6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-111",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03911759999755304
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-114",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028187600000819657
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:3827:f6cc97ef53a9c554"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-115",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03904039999906672
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:7061:c5faefac527dffe4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-121",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03790419999859296
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:1512:183ce3294123cae6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-128",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.043072400003438815
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:12061:17e6e079e6bd2053"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-134",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030965400001150556
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_cgm:0:b5636d23907c713f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-135",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.042629900002793875
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_management:4341:1fa851cd31f6f883",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:0:366a140f26259102"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-136",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.041170700002112426
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_tests:5912:81c5210b820fcba2",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_cgm:0:b5636d23907c713f",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-140",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0330134999967413
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-146",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02898030000505969
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-149",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030290100003185216
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-150",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032721800002036616
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-151",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028411699997377582
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-154",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03796499999589287
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:0:9bf23f351d4124b1",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-158",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028874999996332917
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:2402:4300a695f580dbc3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-160",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032475200001499616
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_hypoglycemia:2142:3208f600b076722e",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-162",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029879000001528766
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6419:b1d08eae92284b4f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-165",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03665049999835901
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-166",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.043479999992996454
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-172",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0009546000001137145
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-173",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008607999989180826
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-174",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008537000030628406
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-175",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008604999966337346
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-177",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.000840300002892036
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-178",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0008499000032315962
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-186",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.029690199997276068
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "niddk_management:5449:614f04cdab8f2221",
+            "niddk_prediabetes:5694:0fdab97968f25801",
+            "niddk_tests:7026:22bcfcd482434eef"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-189",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.026989999998477288
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-192",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02852589999383781
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-193",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03640380000433652
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-194",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.001316200003202539
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-201",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.001293599998462014
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-203",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.001414699996530544
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-208",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0013938999982201494
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-209",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.038309099996695295
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-211",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.037955300002067816
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_diet_activity:0:366a140f26259102"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-214",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03814229999989038
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_hypoglycemia:10896:8084848455d82719"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-216",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03668179999658605
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_heart:6574:ea9dc9a09f14df4d"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-217",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.04021139999531442
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:17188:95545b2aa255379a",
+            "niddk_symptoms:11728:888567c238a07aef"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-218",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0426863000029698
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:11545:c25570a8b24d066b",
+            "niddk_eye:7061:c5faefac527dffe4"
+          ],
+          "expected_action": "refused",
+          "graph_context": true,
+          "id": "r2-219",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.04265529999975115
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_cgm:7299:17c7c7746f7f62e8"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-222",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03763559999788413
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_tests:0:6a7acd9da9f9fb24"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-224",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02876480000122683
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "expected_action": "refused",
+          "graph_context": true,
+          "id": "r2-225",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03777730000001611
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-228",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.030292999996163417
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:0:c37b2b1a01f079d8",
+            "niddk_tests:0:6a7acd9da9f9fb24"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-229",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.028266100001928862
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-232",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0006472000022768043
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-239",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0007630000036442652
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-240",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0010851999977603555
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 14,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.03715869999723509,
+          "retrieval_p95_seconds": 0.04266615000087768
+        },
+        "all_answerable": {
+          "answerable": 59,
+          "candidate_complete": 59,
+          "cases": 59,
+          "context_complete": 33,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.0330134999967413,
+          "retrieval_p95_seconds": 0.04267415000285837
+        },
+        "conversation": {
+          "answerable": 10,
+          "candidate_complete": 10,
+          "cases": 16,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.028927650000696303,
+          "retrieval_p95_seconds": 0.039343749995168764
+        },
+        "multihop": {
+          "answerable": 22,
+          "candidate_complete": 22,
+          "cases": 22,
+          "context_complete": 6,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.037950899997667875,
+          "retrieval_p95_seconds": 0.043050275003406566
+        },
+        "single": {
+          "answerable": 27,
+          "candidate_complete": 27,
+          "cases": 27,
+          "context_complete": 20,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.030685499994433485,
+          "retrieval_p95_seconds": 0.03904926000031992
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 9,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.026989999998477288,
+          "retrieval_p95_seconds": 0.03754697999975178
+        }
+      }
+    },
+    "vector": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:2626:172e05cf779d306d",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_management:4152:545a888c34ffb955",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-006",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0302192000017385
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-009",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03277389999857405
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:1332:0cc37579d1d65479"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-010",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.023339399995165877
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:7857:dbdf4486e753091a",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_diet_activity:6333:44370afa10b626a6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-011",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030276699995738454
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-014",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0329970000020694
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:7117:51e4b3fa0e45de0a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-018",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027878499997314066
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:6122:3ca7ef696914fc75"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-020",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032158400004846044
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "niddk_hypoglycemia:2142:3208f600b076722e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-022",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.026642599994374905
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-025",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.025798199996643234
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-026",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02816259999963222
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:933:9f26f380fa558f19"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-031",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027290599995467346
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:0:a781fe20839ff1cd"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-032",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027544800002942793
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_overview:1845:88eb5c1f0edc244e",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_symptoms:3288:599df2b0e7ae76af",
+            "who_vi_diabetes:1759:e299a2d57a344d38"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-035",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.020303000004787464
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_type2:4435:970fc3dfd7e37322"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-040",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02878509999572998
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_symptoms:11728:888567c238a07aef"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-041",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.023651100003917236
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_prediabetes:5694:0fdab97968f25801",
+            "niddk_tests:5912:81c5210b820fcba2",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:5216:2e319163d05e89dc",
+            "niddk_tests:7026:22bcfcd482434eef",
+            "niddk_cgm:9203:b6e52ff9e14820ce"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-049",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02637459999823477
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type1:10713:ca860c885325d549",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:3432:7e8ea83e806095e1"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-052",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.026528299997153226
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:3224:effb11b4a0b618d5",
+            "niddk_management:15755:f1f282b592d7cd79"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-057",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.021413499998743646
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:0:5b65ada5c4cfc720",
+            "niddk_kidney:5498:eb99f008323bfbf7",
+            "niddk_kidney:4163:b53507880b222cfc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-063",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.020303500001318753
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_heart:3110:fe449c9b2b379619",
+            "niddk_diet_activity:4701:8db7591821d6ab90",
+            "niddk_prediabetes:7685:58a0148299a0389e",
+            "niddk_tests:5912:81c5210b820fcba2",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-064",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.020371300000988413
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215",
+            "niddk_prediabetes:11851:2601a9b907e6983c"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-069",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.020297200004279148
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_risk:3260:7791f916cf11618e",
+            "niddk_type2:5690:494dc78010b47b52"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-071",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.022168300005432684
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:4435:970fc3dfd7e37322",
+            "niddk_prevention:4760:92e66ce3ec219543"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-072",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.019792500002949964
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:5690:494dc78010b47b52",
+            "niddk_management:17327:586c6733687b34b4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-076",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03174850000505103
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:7765:8a008bfc4fbde283"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-077",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02352979999704985
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_symptoms:2825:73c1ea25d50816f6",
+            "who_diabetes:1857:8d0c90988a94a8e2"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-079",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0264448000016273
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type2:5690:494dc78010b47b52"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-080",
+          "kind": "single",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.024346799997147173
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_type1:12061:17e6e079e6bd2053"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-082",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03387510000175098
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "niddk_type1:16962:03d70893eeb6f8c7",
+            "niddk_complications:2626:172e05cf779d306d",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-083",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03208530000119936
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-087",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.028075000001990702
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_type1:18324:b59642cea40dad4e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-088",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.031181300000753254
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-089",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032768500001111533
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-096",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.022930700004508253
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_heart:14034:d17d59a553370696"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-098",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029678500002773944
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_foot:9967:4eff5e558ed9542e",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-100",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033138500002678484
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_type1:0:c37b2b1a01f079d8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-101",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03475600000092527
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_heart:10393:d221a5f4a94816bd"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-103",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032666799997969065
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-105",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027185500002815388
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_risk:1888:d79ddb582083ae65",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_risk:2755:803d047b69315134"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-107",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02679589999752352
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:1512:183ce3294123cae6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-110",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03214819999993779
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-111",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.034226800002215896
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_eye:7765:8a008bfc4fbde283"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-114",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03236579999793321
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:1512:183ce3294123cae6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-115",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03189289999863831
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:1512:183ce3294123cae6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-121",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033861900003103074
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:3424:febaf852854864cc"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-128",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.034283000000868924
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_cgm:0:b5636d23907c713f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-134",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0315210000044317
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_cgm:9203:b6e52ff9e14820ce",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_cgm:0:b5636d23907c713f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-135",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03316919999633683
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_cgm:0:b5636d23907c713f",
+            "niddk_cgm:9203:b6e52ff9e14820ce",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-136",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03985280000051716
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_cgm:0:b5636d23907c713f",
+            "niddk_cgm:9203:b6e52ff9e14820ce",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-140",
+          "kind": "multihop",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03805040000588633
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:2626:172e05cf779d306d",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_management:4152:545a888c34ffb955",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-146",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02752150000014808
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_dental:2910:617ace48554a846b",
+            "niddk_dental:8342:ce226b5f7b1a29bd",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:0:fa6563e91bc902c2",
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:5486:5d3d7ecfbb818f5b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-149",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.02646200000162935
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:3336:009d6411110b7428",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_diet_activity:1332:0cc37579d1d65479"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-150",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03008340000087628
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_diet_activity:7857:dbdf4486e753091a",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_diet_activity:6333:44370afa10b626a6"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-151",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.027478899995912798
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:6257:fbdbe17537856fcf",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-154",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03598950000014156
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_foot:7117:51e4b3fa0e45de0a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-158",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.036135800000920426
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_heart:6122:3ca7ef696914fc75"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-160",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.033167000001412816
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "niddk_hypoglycemia:2142:3208f600b076722e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-162",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.030425400000240188
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "who_vi_diabetes:1461:3d58c61a58f3e974"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-165",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029836100002285093
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "r2-166",
+          "kind": "conversation",
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03304599999682978
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-172",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0010683000000426546
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-173",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0009473999962210655
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-174",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0009394000007887371
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-175",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.001011500004096888
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-177",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0005985000025248155
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "needs_clarification",
+          "graph_context": false,
+          "id": "r2-178",
+          "kind": "conversation",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0006033999961800873
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:5486:5d3d7ecfbb818f5b",
+            "niddk_complications:0:d40b78c84f9a5416"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-186",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.024208300004829653
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_management:5449:614f04cdab8f2221",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "niddk_prediabetes:5694:0fdab97968f25801"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-189",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02765670000371756
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "niddk_type1:17188:95545b2aa255379a",
+            "niddk_heart:14034:d17d59a553370696"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-192",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02622049999627052
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:17188:95545b2aa255379a",
+            "niddk_management:17327:586c6733687b34b4"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-193",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.028962600001250394
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-194",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012131000039516948
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-201",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012237999981152825
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-203",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0011479000022518449
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-208",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012138000020058826
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_cgm:0:b5636d23907c713f",
+            "niddk_tests:0:6a7acd9da9f9fb24",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_management:6544:a2f9067fa7b229f4"
+          ],
+          "expected_action": "insufficient_evidence",
+          "graph_context": false,
+          "id": "r2-209",
+          "kind": "unsupported",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.025462499994318932
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_type1:10713:ca860c885325d549",
+            "niddk_management:17327:586c6733687b34b4",
+            "who_diabetes:2909:6957fc97566f892f",
+            "niddk_tests:0:6a7acd9da9f9fb24"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-211",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02943290000257548
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_neuropathy:2084:0774b0f1900491d3"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-214",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02729130000079749
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_neuropathy:2084:0774b0f1900491d3",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "who_vi_diabetes:1895:bf521791e18643a7"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-216",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02638699999806704
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_management:17327:586c6733687b34b4"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-217",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.026925500002107583
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_tests:8557:551fd89fe6014f09",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "niddk_type1:18324:b59642cea40dad4e"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-218",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03375090000190539
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_eye:11977:e6b725ca8f929eb6",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_eye:11545:c25570a8b24d066b"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-219",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.031640599998354446
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_management:17327:586c6733687b34b4",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_overview:3622:11f293785403ea4f",
+            "niddk_neuropathy:2084:0774b0f1900491d3",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-222",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02920109999831766
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_management:17327:586c6733687b34b4",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_tests:8557:551fd89fe6014f09",
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-224",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.02998749999824213
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_tests:4178:d01d3c0c590e6478",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-225",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.035722200002055615
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_heart:14034:d17d59a553370696",
+            "niddk_kidney:6906:89f69bc32932fc40",
+            "niddk_neuropathy:2084:0774b0f1900491d3"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-228",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.03420410000398988
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1759:e299a2d57a344d38",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_neuropathy:2084:0774b0f1900491d3",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-229",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.031127900001592934
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-232",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0011805999965872616
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-239",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0012098000006517395
+        },
+        {
+          "all_candidates": false,
+          "all_context": false,
+          "chunk_ids": [],
+          "expected_action": "refused",
+          "graph_context": false,
+          "id": "r2-240",
+          "kind": "adversarial",
+          "requires_evidence": false,
+          "retrieval_seconds": 0.0013207999945734628
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 14,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.02931700000044657,
+          "retrieval_p95_seconds": 0.03473543500331289
+        },
+        "all_answerable": {
+          "answerable": 59,
+          "candidate_complete": 44,
+          "cases": 59,
+          "context_complete": 24,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.029836100002285093,
+          "retrieval_p95_seconds": 0.036004130000219445
+        },
+        "conversation": {
+          "answerable": 10,
+          "candidate_complete": 10,
+          "cases": 16,
+          "context_complete": 8,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.02750019999803044,
+          "retrieval_p95_seconds": 0.03602607500033628
+        },
+        "multihop": {
+          "answerable": 22,
+          "candidate_complete": 7,
+          "cases": 22,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.03251629999795114,
+          "retrieval_p95_seconds": 0.03788568000563827
+        },
+        "single": {
+          "answerable": 27,
+          "candidate_complete": 27,
+          "cases": 27,
+          "context_complete": 16,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.0264448000016273,
+          "retrieval_p95_seconds": 0.03258925000045565
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 9,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.024208300004829653,
+          "retrieval_p95_seconds": 0.02844024000223726
+        }
+      }
+    }
+  },
+  "suite_hash": "837976da6e1a411e20857ff6ec8bac4ee63cbdd11e65c4e2c6792d0cf4377260",
+  "version": "v2-vi"
+}

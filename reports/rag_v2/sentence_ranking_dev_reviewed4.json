@@ -1,0 +1,2742 @@
+{
+  "corpus_hashes": {
+    "chunks.json": "86ee29dc6d94865e62aac026e0f8bde47ebd7ecc125882fc001af23ee43083e4",
+    "documents.json": "4c5e16ee8db779c176799dabe193e856a9bf8b159cb8a2ae45c56c923a93a7b2",
+    "graph.json": "403c21b4e763248dcf1100665272e897e09679d1a9f7ae54298f098bb72ed106",
+    "vectors.npy": "e59cf8f5ee43a365ed97f55f89dc5490f842fcaecfb248378ebeb953359bdf0c"
+  },
+  "latency_measured": false,
+  "sentence_count": 2120,
+  "split": "dev",
+  "status": "complete",
+  "suites": {
+    "confirmation_v1": {
+      "cases": 8,
+      "results": {
+        "0.0": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+                ],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tăng mức hoạt động có thể hạ đường huyết sau vận động"
+                ],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 5
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tăng mức hoạt động có thể hạ đường huyết sau vận động"
+                ],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 6
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+                ],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tăng mức hoạt động có thể hạ đường huyết sau vận động"
+                ],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 5
+          }
+        },
+        "0.25": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          }
+        },
+        "0.5": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          }
+        },
+        "0.75": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-003",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-004",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Cơ thể chuyển carbohydrate thành glucose"
+                ],
+                "id": "conf-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-007",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "conf-008",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 7
+          }
+        }
+      },
+      "suite_hash": "1278ec065c1c90b1a4adcc0703a6f7533c9234e27d2c2552d86c92474c9bc904"
+    },
+    "confirmation_v2": {
+      "cases": 12,
+      "results": {
+        "0.0": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 6
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận",
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 6
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận",
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 6
+          }
+        },
+        "0.25": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tổn thương thận do đái tháo đường thường diễn tiến qua nhiều năm"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 5
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tổn thương thận do đái tháo đường thường diễn tiến qua nhiều năm"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 5
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận",
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 5
+          }
+        },
+        "0.5": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 2
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 2
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận",
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 2
+          }
+        },
+        "0.75": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 2
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 2
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+                ],
+                "id": "confirm2-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+                ],
+                "id": "confirm2-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+                ],
+                "id": "confirm2-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "A1C phản ánh trung bình đường huyết trong ba tháng"
+                ],
+                "id": "confirm2-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "confirm2-005",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+                ],
+                "id": "confirm2-006",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng",
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+                ],
+                "id": "confirm2-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin",
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường không có triệu chứng",
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+                ],
+                "id": "confirm2-010",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+                ],
+                "id": "confirm2-011",
+                "kind": "single"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+                ],
+                "id": "confirm2-012",
+                "kind": "single"
+              }
+            ],
+            "context_complete": 1
+          }
+        }
+      },
+      "suite_hash": "c95aadb58372edf352208efac0809c1715c86a71f3ccb45ef8664c520341cf40"
+    },
+    "independent_v1": {
+      "cases": 10,
+      "results": {
+        "0.0": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đái tháo đường thai kỳ là gì?"
+                ],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 7
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 9
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Đái tháo đường thai kỳ là gì?"
+                ],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 6
+          }
+        },
+        "0.25": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 7
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 8
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 7
+          }
+        },
+        "0.5": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C có cần nhịn ăn không?"
+                ],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 6
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 7
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C có cần nhịn ăn không?"
+                ],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 5
+          }
+        },
+        "0.75": {
+          "hybrid": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 6
+          },
+          "hybrid_kg": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 7
+          },
+          "vector": {
+            "cases": [
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-001",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-002",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C có cần nhịn ăn không?"
+                ],
+                "id": "ind-003",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+                ],
+                "id": "ind-004",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-005",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Tiền đái tháo đường có nghĩa là gì?",
+                  "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+                ],
+                "id": "ind-006",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Sau tiền sử đái tháo đường thai kỳ, có thể làm gì để giảm khả năng đái tháo đường type2?"
+                ],
+                "id": "ind-007",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+                ],
+                "id": "ind-008",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [],
+                "id": "ind-009",
+                "kind": "multihop"
+              },
+              {
+                "candidate_missing": [],
+                "context_missing": [
+                  "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+                ],
+                "id": "ind-010",
+                "kind": "multihop"
+              }
+            ],
+            "context_complete": 3
+          }
+        }
+      },
+      "suite_hash": "897cdbcf2e71c62e576a539cfc5e33100b4e07be46860fd64c1065393e04fc81"
+    }
+  },
+  "version": "v2-vi-reviewed4"
+}

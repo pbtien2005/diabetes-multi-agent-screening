@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "archive": "outputs\\diabetes_screening_submission.zip",
+  "archive_sha256": "2f70c363effdedc2efc7d619e4811efdaf4334d1b668475c894d4a0bca5946eb",
+  "archive_entries": 189,
+  "source_texts_refetched_and_hash_matched": 20,
+  "fetch_attempts": 1,
+  "embedding_input": "locally verified export of the pinned E5 checkpoint",
+  "clean_directory_runtime": {
+    "model_id": "clinical12_nested_v1_selected",
+    "mlp_loaded": true,
+    "api_assessment": "partial",
+    "evidence_backend": "local",
+    "evidence_count": 8,
+    "qa_evidence": 8,
+    "brfss_splits_verified": 3,
+    "fresh_vectors_match_reference": true,
+    "fresh_graph_match_reference": true,
+    "index": {
+      "sources": 20,
+      "chunks": 344,
+      "concepts": 53,
+      "relations": 62,
+      "dimension": 384
+    }
+  },
+  "docker_neo4j_browser_verification": "separate verified main workspace run",
+  "gemini_live_evaluated": false,
+  "human_review_completed": false
+}

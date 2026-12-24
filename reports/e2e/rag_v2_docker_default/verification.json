@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "engine": "Chrome headless via Playwright",
+  "synthetic_inputs_only": true,
+  "gemini_live_evaluation": "not_asserted_by_this_test",
+  "assessment_browser_seconds": 25.444073200000275,
+  "kg_explorer": true,
+  "kg_edge_click": true,
+  "kg_explorer_screenshot": "05_kg_explorer.png",
+  "corpus_version": "v2-initial",
+  "numeric_unchanged": true,
+  "source_text_matches_snapshot": true,
+  "actual_backend": "neo4j",
+  "assessment_status": "partial",
+  "llm_calls": 2,
+  "qa_answerable": true,
+  "gemini_assessment_success": false,
+  "qa_out_of_scope_abstained": true,
+  "browser_errors": [],
+  "qa_frozen_score_explanation": true,
+  "qa_explicit_secret_refused": true,
+  "print_pdf": "assessment.pdf",
+  "screenshots": [
+    "01_form.png",
+    "02_report.png",
+    "03_graph.png",
+    "04_qa.png"
+  ]
+}

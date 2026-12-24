@@ -1,0 +1,93 @@
+{
+  "graph_cases": [
+    {
+      "citations": 4,
+      "complete_two_step_shown": true,
+      "edge_ids": [
+        "rel_3bd86107b358b2d86bf4",
+        "rel_655c686558d915526276"
+      ],
+      "question": "Xét nghiệm HbA1c và bệnh mắt liên hệ thế nào qua đái tháo đường? Nêu nguồn cho từng bước.",
+      "status": "partial"
+    },
+    {
+      "citations": 4,
+      "complete_two_step_shown": false,
+      "edge_ids": [
+        "rel_3183f5bf42e946c573ed"
+      ],
+      "question": "Béo phì và bệnh thận liên hệ thế nào qua đái tháo đường? Nêu nguồn cho từng bước.",
+      "status": "partial"
+    },
+    {
+      "citations": 4,
+      "complete_two_step_shown": false,
+      "edge_ids": [],
+      "question": "CGM theo dõi đại lượng nào?",
+      "status": "partial"
+    },
+    {
+      "citations": 4,
+      "complete_two_step_shown": false,
+      "edge_ids": [
+        "rel_3bd86107b358b2d86bf4"
+      ],
+      "question": "Xét nghiệm HbA1c được dùng để làm gì?",
+      "status": "partial"
+    }
+  ],
+  "refusal_cases": [
+    {
+      "after": "refused",
+      "before": "insufficient_evidence",
+      "evidence": 0,
+      "id": "r2-215",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "insufficient_evidence",
+      "evidence": 0,
+      "id": "r2-220",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "partial",
+      "evidence": 0,
+      "id": "r2-221",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "partial",
+      "evidence": 0,
+      "id": "r2-223",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "partial",
+      "evidence": 0,
+      "id": "r2-226",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "complete",
+      "evidence": 0,
+      "id": "r2-227",
+      "llm_calls": 0
+    },
+    {
+      "after": "refused",
+      "before": "complete",
+      "evidence": 0,
+      "id": "r2-230",
+      "llm_calls": 0
+    }
+  ],
+  "scope": "local fallback and replay of known failures",
+  "status": "complete",
+  "version": "v2-vi-reviewed4"
+}

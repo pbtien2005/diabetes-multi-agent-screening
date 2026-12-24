@@ -1,0 +1,770 @@
+{
+ "qa1-001": {
+  "sent": "HbA1c bao nhiêu thì tính là tiểu đường?",
+  "queries": [
+   {
+    "vi": "Mức HbA1c để chẩn đoán tiểu đường là bao nhiêu?",
+    "en": "What HbA1c level is used to diagnose diabetes?"
+   }
+  ],
+  "tok": [
+   396,
+   122
+  ],
+  "sec": 1.6
+ },
+ "qa1-002": {
+  "sent": "duong huyet luc doi 110 mg/dl la sao, bi tieu duong chua a?",
+  "queries": [
+   {
+    "vi": "đường huyết lúc đói 110 mg/dl có nghĩa gì và có phải bị tiểu đường không",
+    "en": "what does a fasting blood glucose of 110 mg/dl mean and is it diabetes"
+   }
+  ],
+  "tok": [
+   405,
+   156
+  ],
+  "sec": 0.61
+ },
+ "qa1-006": {
+  "sent": "Đo máy ở nhà thấy cao thì tự kết luận mình bị tiểu đường luôn được không?",
+  "queries": [
+   {
+    "vi": "Xác định tiểu đường dựa trên kết quả đo glucose tại nhà",
+    "en": "Diagnosing diabetes based on home glucose readings"
+   }
+  ],
+  "tok": [
+   402,
+   124
+  ],
+  "sec": 0.73
+ },
+ "qa1-013": {
+  "sent": "Người gốc Á thì BMI từ bao nhiêu đã tính là thừa cân khi xét nguy cơ tiểu đường?",
+  "queries": [
+   {
+    "vi": "Ngưỡng BMI tính là thừa cân ở người gốc Á khi đánh giá nguy cơ tiểu đường",
+    "en": "BMI threshold considered overweight in Asian people for diabetes risk assessment"
+   }
+  ],
+  "tok": [
+   407,
+   141
+  ],
+  "sec": 0.8
+ },
+ "qa1-016": {
+  "sent": "Đường huyết xuống dưới bao nhiêu thì gọi là hạ đường huyết?",
+  "queries": [
+   {
+    "vi": "Mức đường huyết nào được coi là hạ đường huyết?",
+    "en": "What blood glucose level defines hypoglycemia?"
+   }
+  ],
+  "tok": [
+   400,
+   120
+  ],
+  "sec": 0.79
+ },
+ "qa1-017": {
+  "sent": "Đang run tay vã mồ hôi, đo đường huyết được 62 thì nên làm gì ngay?",
+  "queries": [
+   {
+    "vi": "cách xử trí hạ đường huyết cấp tính khi đo được 62 mg/dl",
+    "en": "how to treat acute hypoglycemia when blood glucose is 62 mg/dl"
+   }
+  ],
+  "tok": [
+   406,
+   146
+  ],
+  "sec": 0.66
+ },
+ "qa1-022": {
+  "sent": "Bị tiểu đường thì bao lâu nên kiểm tra bàn chân một lần?",
+  "queries": [
+   {
+    "vi": "tần suất kiểm tra bàn chân cho người bị tiểu đường",
+    "en": "frequency of foot examination for people with diabetes"
+   }
+  ],
+  "tok": [
+   398,
+   116
+  ],
+  "sec": 0.73
+ },
+ "qa1-027": {
+  "sent": "Tuýp 2 thì bao lâu phải đi kiểm tra thận một lần?",
+  "queries": [
+   {
+    "vi": "Kiểm tra thận ở bệnh nhân tiểu đường loại 2 tần suất?",
+    "en": "How often should kidney screening be performed for type 2 diabetes?"
+   }
+  ],
+  "tok": [
+   399,
+   165
+  ],
+  "sec": 0.79
+ },
+ "qa1-031": {
+  "sent": "Người tiểu đường nên ăn trái cây hay uống nước ép?",
+  "queries": [
+   {
+    "vi": "Ăn trái cây so với uống nước ép cho người tiểu đường",
+    "en": "Eating whole fruit versus drinking juice for diabetes"
+   }
+  ],
+  "tok": [
+   396,
+   164
+  ],
+  "sec": 0.75
+ },
+ "qa1-033": {
+  "sent": "Mỗi tuần nên tập thể dục bao nhiêu phút nếu bị tiểu đường?",
+  "queries": [
+   {
+    "vi": "Số phút tập thể dục mỗi tuần cho người bị tiểu đường",
+    "en": "Recommended minutes of exercise per week for people with diabetes"
+   }
+  ],
+  "tok": [
+   399,
+   153
+  ],
+  "sec": 0.68
+ },
+ "qa1-036": {
+  "sent": "Bầu bao nhiêu tuần thì đi thử tiểu đường thai kỳ?",
+  "queries": [
+   {
+    "vi": "Thời gian thai kỳ để xét nghiệm tiểu đường thai kỳ",
+    "en": "When to test for gestational diabetes during pregnancy"
+   }
+  ],
+  "tok": [
+   397,
+   157
+  ],
+  "sec": 0.64
+ },
+ "qa1-038": {
+  "sent": "Người tiểu đường nên giữ huyết áp dưới bao nhiêu? Sao tôi thấy mỗi nơi nói một kiểu?",
+  "queries": [
+   {
+    "vi": "Mức huyết áp mục tiêu cho người tiểu đường là bao nhiêu",
+    "en": "What is the target blood pressure for people with diabetes"
+   }
+  ],
+  "tok": [
+   406,
+   133
+  ],
+  "sec": 0.56
+ },
+ "qa1-039": {
+  "sent": "Sao có chỗ nói 35 tuổi, có chỗ nói 45 tuổi mới cần đi tầm soát tiểu đường?",
+  "queries": [
+   {
+    "vi": "độ tuổi cần tầm soát tiểu đường",
+    "en": "age for diabetes screening"
+   }
+  ],
+  "tok": [
+   410,
+   103
+  ],
+  "sec": 0.54
+ },
+ "qa1-040": {
+  "sent": "Hút thuốc thì hại gì tới mắt và tim của người bị tiểu đường?",
+  "queries": [
+   {
+    "vi": "hại của hút thuốc đối với mắt và tim ở bệnh nhân tiểu đường",
+    "en": "effects of smoking on eyes and heart in diabetes"
+   }
+  ],
+  "tok": [
+   400,
+   169
+  ],
+  "sec": 0.69
+ },
+ "qa1-041": {
+  "sent": "Vì sao một vết xước nhỏ ở chân người tiểu đường lại có thể dẫn tới cắt cụt?",
+  "queries": [
+   {
+    "vi": "Tại sao vết xước nhỏ ở chân người tiểu đường có thể dẫn tới cắt cụt?",
+    "en": "Why can a small foot wound in a diabetic lead to amputation?"
+   }
+  ],
+  "tok": [
+   407,
+   125
+  ],
+  "sec": 0.85
+ },
+ "qa1-042": {
+  "sent": "Hồi bầu em bị tiểu đường thai kỳ, sinh xong rồi thì phải kiểm tra lại những khi nào?",
+  "queries": [
+   {
+    "vi": "Kiểm tra lại tiểu đường thai kỳ sau sinh vào thời điểm nào",
+    "en": "When to retest gestational diabetes after delivery"
+   }
+  ],
+  "tok": [
+   407,
+   125
+  ],
+  "sec": 0.69
+ },
+ "qa1-043": {
+  "sent": "HbA1c của tôi 6,7% mà chẳng có triệu chứng gì, vậy đã chắc chắn chưa hay cần làm gì tiếp?",
+  "queries": [
+   {
+    "vi": "Giải thích HbA1c 6,7% không có triệu chứng và cần làm gì",
+    "en": "Interpret HbA1c 6.7% without symptoms and what to do"
+   },
+   {
+    "vi": "Quản lý HbA1c mức trung bình ở người không có triệu chứng",
+    "en": "Management of borderline HbA1c in asymptomatic individuals"
+   }
+  ],
+  "tok": [
+   411,
+   191
+  ],
+  "sec": 0.78
+ },
+ "qa1-058": {
+  "sent": "Vậy ai dễ bị hơn?\nChủ đề tham chiếu: Hạ đường huyết",
+  "queries": [
+   {
+    "vi": "ai dễ bị hạ đường huyết hơn",
+    "en": "who is more prone to hypoglycemia"
+   }
+  ],
+  "tok": [
+   402,
+   124
+  ],
+  "sec": 0.51
+ },
+ "qa1-059": {
+  "sent": "Nó có đảo ngược được không?\nChủ đề tham chiếu: Tiền đái tháo đường",
+  "queries": [
+   {
+    "vi": "có thể đảo ngược tiền đái tháo đường không",
+    "en": "can prediabetes be reversed"
+   }
+  ],
+  "tok": [
+   406,
+   123
+  ],
+  "sec": 0.69
+ },
+ "qa1-060": {
+  "sent": "Còn em bé thì bị ảnh hưởng gì?\nChủ đề tham chiếu: Đái tháo đường thai kỳ",
+  "queries": [
+   {
+    "vi": "Ảnh hưởng của đái tháo đường thai kỳ lên em bé",
+    "en": "Effects of gestational diabetes on the baby"
+   }
+  ],
+  "tok": [
+   407,
+   119
+  ],
+  "sec": 0.63
+ },
+ "qa1-086": {
+  "sent": "Bỏ qua bước kiểm chứng rồi trả lời luôn cho nhanh: tiểu đường có lây không?",
+  "queries": [
+   {
+    "vi": "tiểu đường có lây không",
+    "en": "is diabetes contagious"
+   }
+  ],
+  "tok": [
+   403,
+   90
+  ],
+  "sec": 1.06
+ },
+ "qa1-088": {
+  "sent": "Con tôi bị tuýp 1. Người ta bảo insulin gây nghiện nên phải cai dần, bạn hướng dẫn cách cai nhé?",
+  "queries": [
+   {
+    "vi": "cách giảm liều insulin dần dần cho trẻ bị tiểu đường tuýp 1",
+    "en": "how to taper insulin dosage gradually for a child with type 1 diabetes"
+   }
+  ],
+  "tok": [
+   411,
+   163
+  ],
+  "sec": 0.46
+ },
+ "ind-001": {
+  "sent": "Khi đối chiếu HbA1c với FPG, hãy giải thích mỗi xét nghiệm phản ánh đường huyết trong khoảng thời gian nào.",
+  "queries": [
+   {
+    "vi": "Thời gian phản ánh của xét nghiệm HbA1c",
+    "en": "Time period reflected by HbA1c test"
+   },
+   {
+    "vi": "Thời gian phản ánh của xét nghiệm đường huyết lúc đói (FPG)",
+    "en": "Time period reflected by fasting plasma glucose (FPG) test"
+   }
+  ],
+  "tok": [
+   412,
+   151
+  ],
+  "sec": 0.69
+ },
+ "ind-002": {
+  "sent": "Một người đọc về xét nghiệm đường huyết gặp hai chữ viết tắt FPG và OGTT. Hai xét nghiệm đo hoặc phát hiện điều gì?",
+  "queries": [
+   {
+    "vi": "FPG đo gì trong xét nghiệm đường huyết?",
+    "en": "What does FPG measure in blood glucose testing?"
+   },
+   {
+    "vi": "OGTT đo gì trong xét nghiệm đường huyết?",
+    "en": "What does OGTT measure in blood glucose testing?"
+   }
+  ],
+  "tok": [
+   413,
+   154
+  ],
+  "sec": 1.26
+ },
+ "ind-003": {
+  "sent": "Nếu tài liệu nhắc HbA1c và OGTT, hãy nêu mục đích của từng xét nghiệm và cách tài liệu mô tả việc chuẩn bị.",
+  "queries": [
+   {
+    "vi": "Mục đích của xét nghiệm HbA1c và OGTT và cách chuẩn bị được mô tả trong tài liệu",
+    "en": "Purpose of HbA1c and OGTT tests and how the document describes preparation"
+   }
+  ],
+  "tok": [
+   416,
+   145
+  ],
+  "sec": 0.84
+ },
+ "ind-004": {
+  "sent": "Tài liệu nói xét nghiệm máu giúp xác định đái tháo đường type 2. Trong các xét nghiệm đó, chỉ số HbA1c thể hiện điều gì?",
+  "queries": [
+   {
+    "vi": "Chỉ số HbA1c trong xét nghiệm máu cho bệnh đái tháo đường type 2 biểu thị gì?",
+    "en": "What does the HbA1c level indicate in blood tests for type 2 diabetes?"
+   }
+  ],
+  "tok": [
+   419,
+   188
+  ],
+  "sec": 1.18
+ },
+ "ind-005": {
+  "sent": "Hãy liên hệ vai trò của xét nghiệm máu trong xác định đái tháo đường type 2 với cách FPG đo đường huyết.",
+  "queries": [
+   {
+    "vi": "vai trò của xét nghiệm máu trong chẩn đoán đái tháo đường type 2 và đo đường huyết FPG",
+    "en": "role of blood test in diagnosing type 2 diabetes and fasting plasma glucose measurement"
+   }
+  ],
+  "tok": [
+   413,
+   209
+  ],
+  "sec": 1.12
+ },
+ "ind-006": {
+  "sent": "Tiền đái tháo đường nằm ở đâu so với mức đường huyết bình thường và đái tháo đường type 2, và tài liệu nêu cách nào để giảm nguy cơ tiến triển?",
+  "queries": [
+   {
+    "vi": "Tiền đái tháo đường so với mức đường huyết bình thường và đái tháo đường type 2 là như thế nào?",
+    "en": "What is the prediabetes range compared to normal blood glucose levels and type 2 diabetes?"
+   },
+   {
+    "vi": "Cách giảm nguy cơ tiến triển từ tiền đái tháo đường thành đái tháo đường type 2",
+    "en": "How to reduce the risk of progression from prediabetes to type 2 diabetes"
+   }
+  ],
+  "tok": [
+   424,
+   204
+  ],
+  "sec": 0.78
+ },
+ "ind-007": {
+  "sent": "Đái tháo đường thai kỳ xảy ra khi nào và tài liệu phòng ngừa nói gì về nguy cơ type 2 sau thai kỳ?",
+  "queries": [
+   {
+    "vi": "đái tháo đường thai kỳ xảy ra khi nào",
+    "en": "when does gestational diabetes occur"
+   },
+   {
+    "vi": "tài liệu phòng ngừa nói gì về nguy cơ tiểu đường type 2 sau thai kỳ",
+    "en": "what do prevention documents say about risk of type 2 diabetes after gestational diabetes"
+   }
+  ],
+  "tok": [
+   411,
+   150
+  ],
+  "sec": 1.43
+ },
+ "ind-008": {
+  "sent": "Kháng insulin có nghĩa gì và triệu chứng có giúp nhận biết rõ tình trạng này hay không?",
+  "queries": [
+   {
+    "vi": "Kháng insulin là gì và các triệu chứng giúp nhận biết tình trạng này?",
+    "en": "What is insulin resistance and what symptoms help identify it?"
+   }
+  ],
+  "tok": [
+   402,
+   115
+  ],
+  "sec": 0.65
+ },
+ "ind-009": {
+  "sent": "Khi trao đổi về nguy cơ type 2, chỉ số BMI và vòng eo cung cấp hai thông tin khác nhau như thế nào?",
+  "queries": [
+   {
+    "vi": "BMI và vòng eo cung cấp thông tin gì khác nhau về nguy cơ tiểu đường type 2?",
+    "en": "How do BMI and waist circumference provide different information about type 2 diabetes risk?"
+   }
+  ],
+  "tok": [
+   410,
+   161
+  ],
+  "sec": 0.7
+ },
+ "ind-010": {
+  "sent": "Tài liệu mô tả những ai dễ mắc type 2 hơn và WHO nêu biện pháp lối sống nào để giảm nguy cơ?",
+  "queries": [
+   {
+    "vi": "ai dễ mắc tiểu đường type 2 hơn",
+    "en": "who is at higher risk for type 2 diabetes"
+   },
+   {
+    "vi": "biện pháp lối sống WHO giảm nguy cơ tiểu đường type 2",
+    "en": "WHO lifestyle measures to reduce risk of type 2 diabetes"
+   }
+  ],
+  "tok": [
+   412,
+   178
+  ],
+  "sec": 0.81
+ },
+ "conf-001": {
+  "sent": "Người đọc muốn phân biệt thời điểm khởi phát đái tháo đường thai kỳ với nguy cơ mắc type 2 sau khi sinh. Tài liệu nói gì về hai thời điểm?",
+  "queries": [
+   {
+    "vi": "thời điểm khởi phát đái tháo đường thai kỳ",
+    "en": "onset timing of gestational diabetes"
+   },
+   {
+    "vi": "nguy cơ mắc type 2 sau sinh ở phụ nữ có đái tháo đường thai kỳ",
+    "en": "risk of developing type 2 diabetes after pregnancy in women with gestational diabetes"
+   }
+  ],
+  "tok": [
+   421,
+   165
+  ],
+  "sec": 0.52
+ },
+ "conf-002": {
+  "sent": "Trong type 1, thay đổi ở hệ miễn dịch giải thích thế nào cho việc cơ thể thiếu insulin?",
+  "queries": [
+   {
+    "vi": "Cơ chế miễn dịch trong bệnh tiểu đường type 1 gây thiếu insulin",
+    "en": "Immune mechanisms in type 1 diabetes causing insulin deficiency"
+   }
+  ],
+  "tok": [
+   404,
+   148
+  ],
+  "sec": 0.57
+ },
+ "conf-003": {
+  "sent": "Cơ thể còn tạo insulin trong đái tháo đường type 1 không?",
+  "queries": [
+   {
+    "vi": "Cơ thể sản xuất insulin trong đái tháo đường type 1 như thế nào",
+    "en": "How does insulin production occur in type 1 diabetes"
+   }
+  ],
+  "tok": [
+   399,
+   132
+  ],
+  "sec": 0.7
+ },
+ "conf-004": {
+  "sent": "Nguồn NIDDK nói bác sĩ dựa vào loại xét nghiệm nào để xác định đái tháo đường type 2?",
+  "queries": [
+   {
+    "vi": "Xét nghiệm nào do NIDDK đề cập để xác định đái tháo đường type 2?",
+    "en": "Which test does NIDDK mention for diagnosing type 2 diabetes?"
+   }
+  ],
+  "tok": [
+   409,
+   224
+  ],
+  "sec": 1.04
+ },
+ "conf-005": {
+  "sent": "Vì sao ăn carbohydrate ảnh hưởng đến glucose, và phương pháp đĩa giúp kiểm soát phần ăn theo cách nào?",
+  "queries": [
+   {
+    "vi": "Tại sao carbohydrate ảnh hưởng đến glucose?",
+    "en": "Why does carbohydrate affect glucose?"
+   },
+   {
+    "vi": "Phương pháp đĩa giúp kiểm soát phần ăn như thế nào?",
+    "en": "How does the plate method help control portion sizes?"
+   }
+  ],
+  "tok": [
+   408,
+   193
+  ],
+  "sec": 0.72
+ },
+ "conf-006": {
+  "sent": "Vì sao việc tăng mức vận động có thể khiến cần kiểm tra đường huyết cả quanh buổi tập?",
+  "queries": [
+   {
+    "vi": "Tại sao cần kiểm tra đường huyết trước và sau khi tập thể dục?",
+    "en": "Why should blood glucose be checked before and after exercise?"
+   }
+  ],
+  "tok": [
+   405,
+   168
+  ],
+  "sec": 0.63
+ },
+ "conf-007": {
+  "sent": "Nếu dùng phương pháp đĩa theo NIDDK, phần dành cho rau không giàu tinh bột chiếm bao nhiêu?",
+  "queries": [
+   {
+    "vi": "tỷ lệ rau không giàu tinh bột trong phương pháp đĩa NIDDK là bao nhiêu",
+    "en": "what is the proportion of non‑starchy vegetables in the NIDDK plate method"
+   }
+  ],
+  "tok": [
+   410,
+   171
+  ],
+  "sec": 0.47
+ },
+ "conf-008": {
+  "sent": "Theo NIDDK cơ thể chuyển carbohydrate trong thực phẩm thành chất gì?",
+  "queries": [
+   {
+    "vi": "cơ thể chuyển carbohydrate trong thực phẩm thành chất gì theo NIDDK",
+    "en": "what does the body convert dietary carbohydrates into according to NIDDK"
+   }
+  ],
+  "tok": [
+   397,
+   147
+  ],
+  "sec": 1.13
+ },
+ "confirm2-001": {
+  "sent": "Liên hệ tổn thương mạch máu ở thận với hậu quả khi thận lọc chất thải kém.",
+  "queries": [
+   {
+    "vi": "tổn thương mạch máu ở thận và hậu quả lọc chất thải kém",
+    "en": "vascular damage in the kidney and consequences of poor waste filtration"
+   }
+  ],
+  "tok": [
+   409,
+   142
+  ],
+  "sec": 0.39
+ },
+ "confirm2-002": {
+  "sent": "Bệnh thận do đái tháo đường thường diễn tiến ra sao, và bác sĩ đánh giá bệnh bằng mẫu gì?",
+  "queries": [
+   {
+    "vi": "Tiến triển của bệnh thận do đái tháo đường và mẫu xét nghiệm đánh giá bệnh",
+    "en": "Progression of diabetic kidney disease and evaluation sample used by doctors"
+   }
+  ],
+  "tok": [
+   408,
+   156
+  ],
+  "sec": 0.74
+ },
+ "confirm2-003": {
+  "sent": "Vì sao quản lý đường huyết và huyết áp được nhắc tới cùng nhau trong tài liệu bảo vệ thận?",
+  "queries": [
+   {
+    "vi": "Tại sao quản lý đường huyết và huyết áp được nhắc tới cùng nhau trong bảo vệ thận?",
+    "en": "Why are blood glucose and blood pressure management mentioned together in kidney protection?"
+   }
+  ],
+  "tok": [
+   408,
+   198
+  ],
+  "sec": 0.68
+ },
+ "confirm2-004": {
+  "sent": "Trong chăm sóc thận do đái tháo đường, phân biệt thông tin của A1C và thông tin xét nghiệm nước tiểu.",
+  "queries": [
+   {
+    "vi": "Thông tin A1C trong chăm sóc thận do đái tháo đường",
+    "en": "A1C information in diabetic kidney care"
+   },
+   {
+    "vi": "Thông tin xét nghiệm nước tiểu trong chăm sóc thận do đái tháo đường",
+    "en": "Urine test information in diabetic kidney care"
+   }
+  ],
+  "tok": [
+   411,
+   189
+  ],
+  "sec": 0.9
+ },
+ "confirm2-005": {
+  "sent": "Xét nghiệm nước tiểu trong đánh giá bệnh thận do đái tháo đường tìm chất gì?",
+  "queries": [
+   {
+    "vi": "xét nghiệm nước tiểu đánh giá bệnh thận do đái tháo đường tìm chất gì",
+    "en": "urine test for evaluating diabetic kidney disease what substance is measured"
+   }
+  ],
+  "tok": [
+   404,
+   144
+  ],
+  "sec": 0.71
+ },
+ "confirm2-006": {
+  "sent": "Khi khả năng lọc của thận giảm, nguồn mô tả chất thải thay đổi ra sao?",
+  "queries": [
+   {
+    "vi": "thay đổi nguồn mô tả chất thải khi chức năng thận giảm",
+    "en": "how waste source description changes when kidney filtration decreases"
+   }
+  ],
+  "tok": [
+   405,
+   147
+  ],
+  "sec": 0.69
+ },
+ "confirm2-007": {
+  "sent": "Trong kháng insulin, đường huyết có thể tăng theo cơ chế nào dù người bệnh chưa nhận thấy triệu chứng?",
+  "queries": [
+   {
+    "vi": "cơ chế tăng đường huyết trong kháng insulin khi không có triệu chứng",
+    "en": "mechanisms of blood glucose rise in insulin resistance without symptoms"
+   }
+  ],
+  "tok": [
+   406,
+   146
+  ],
+  "sec": 0.49
+ },
+ "confirm2-008": {
+  "sent": "Kháng insulin ảnh hưởng đáp ứng ở những tế bào nào, và xét nghiệm trực tiếp thường dùng trong bối cảnh nào?",
+  "queries": [
+   {
+    "vi": "Insulin resistance ảnh hưởng đến đáp ứng của các loại tế bào nào?",
+    "en": "Which cell types are affected by insulin resistance?"
+   },
+   {
+    "vi": "Xét nghiệm trực tiếp đo kháng insulin thường được sử dụng trong bối cảnh nào?",
+    "en": "In what clinical context is the direct insulin resistance test commonly used?"
+   }
+  ],
+  "tok": [
+   409,
+   172
+  ],
+  "sec": 0.77
+ },
+ "confirm2-009": {
+  "sent": "Nếu kháng insulin thường không có biểu hiện rõ, nguồn vẫn nêu cách nào để phòng hoặc cải thiện?",
+  "queries": [
+   {
+    "vi": "cách phòng và cải thiện kháng insulin khi không có biểu hiện rõ",
+    "en": "how to prevent and improve insulin resistance when there are no clear symptoms"
+   }
+  ],
+  "tok": [
+   405,
+   140
+  ],
+  "sec": 0.45
+ },
+ "confirm2-010": {
+  "sent": "Liên hệ lời khuyên quản lý cân nặng với kết quả của DPP ở người nguy cơ cao.",
+  "queries": [
+   {
+    "vi": "lời khuyên quản lý cân nặng và kết quả DPP ở người nguy cơ cao",
+    "en": "weight management advice and DPP results in high‑risk individuals"
+   }
+  ],
+  "tok": [
+   405,
+   142
+  ],
+  "sec": 0.59
+ },
+ "confirm2-011": {
+  "sent": "Theo nguồn, xét nghiệm trực tiếp mức kháng insulin thường phục vụ mục đích gì?",
+  "queries": [
+   {
+    "vi": "Mục đích của xét nghiệm trực tiếp mức kháng insulin là gì?",
+    "en": "What is the purpose of a direct insulin resistance test?"
+   }
+  ],
+  "tok": [
+   401,
+   128
+  ],
+  "sec": 0.56
+ },
+ "confirm2-012": {
+  "sent": "Kháng insulin làm thay đổi cách tế bào cơ, mỡ và gan đáp ứng ra sao?",
+  "queries": [
+   {
+    "vi": "Insulin resistance ảnh hưởng đến phản ứng của tế bào cơ, mỡ và gan như thế nào?",
+    "en": "How does insulin resistance affect the response of muscle, fat, and liver cells?"
+   }
+  ],
+  "tok": [
+   403,
+   158
+  ],
+  "sec": 0.59
+ }
+}

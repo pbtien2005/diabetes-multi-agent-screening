@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duyệt bộ câu hỏi</title>
+<style>
+:root{--bg:#f4f6f5;--card:#fff;--ink:#18211e;--mute:#5d6b66;--line:#d6dedb;--acc:#0b6b57;--accbg:#e0f0eb;--bad:#b3341f;--badbg:#fbe9e5;--warn:#8a5a00;--warnbg:#fbf0d6;--mark:#ffe9a3}
+@media(prefers-color-scheme:dark){:root{--bg:#121716;--card:#1b2321;--ink:#e6ecea;--mute:#9aaaa4;--line:#33403c;--acc:#5cc9ae;--accbg:#17382f;--bad:#f08d78;--badbg:#40211b;--warn:#e3b65a;--warnbg:#3a2e14;--mark:#6b5410}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button{cursor:pointer}button:hover{border-color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+header b{margin-right:auto}#bar{flex-basis:100%;height:5px;background:var(--line);border-radius:3px;overflow:hidden}#fill{height:100%;background:var(--acc);width:0}
+main{display:grid;grid-template-columns:310px minmax(0,1fr);max-width:1280px;margin:auto}
+aside{border-right:1px solid var(--line);height:calc(100vh - 142px);position:sticky;top:76px;display:flex;flex-direction:column}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px}.filters input,.filters #ai{grid-column:1/-1}.filters>*{min-width:0;width:100%;font-size:14px}
+#list{overflow:auto;flex:1;padding:0 6px 12px}
+.row{display:flex;gap:8px;width:100%;text-align:left;border:0;background:none;padding:7px 8px;font-size:14px;line-height:1.35}
+.row[aria-current=true]{background:var(--accbg)}.row i{flex:none;font-style:normal;width:18px;color:var(--mute)}.row span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.approve i,.approve>em{color:var(--acc)}.fix i{color:var(--warn)}.drop i{color:var(--bad)}
+#case{padding:20px 28px 120px;min-width:0}.meta{color:var(--mute);font-size:14px}h1{font-size:23px;line-height:1.35;margin:6px 0 14px;text-wrap:balance}h2{font-size:16px;margin:24px 0 8px}
+.turn{color:var(--mute);margin:2px 0}.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:8px 0}
+.box.bad{border-color:var(--bad);background:var(--badbg)}.head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}.head strong{font-weight:600}
+.flag{flex:none;font-size:14px}.bad .flag{color:var(--bad);border-color:var(--bad)}
+.src{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:15px}.src p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mute)}mark{background:var(--mark);color:var(--ink)}a{color:var(--acc)}
+textarea{width:100%;min-height:62px;resize:vertical;display:block;margin-top:6px}label{display:block;margin-top:12px;font-size:15px}.or{font-size:13px;color:var(--mute)}
+.ai{border-left:4px solid var(--line)}.ai.major{border-left-color:var(--bad)}.ai.minor{border-left-color:var(--warn)}.ai p{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}.dot{margin-left:auto;flex:none;width:9px;height:9px;border-radius:50%;margin-top:5px}.dot.major{background:var(--bad)}.dot.minor{background:var(--warn);opacity:.8}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:10px}
+footer button{padding:9px 16px}footer [aria-pressed=true]{font-weight:600;border-width:2px}#ok[aria-pressed=true]{background:var(--accbg);border-color:var(--acc)}#fx[aria-pressed=true]{background:var(--warnbg);border-color:var(--warn)}#dr[aria-pressed=true]{background:var(--badbg);border-color:var(--bad)}
+kbd{font-size:12px;color:var(--mute)}#msg{flex-basis:100%;text-align:center;font-size:14px;color:var(--bad)}#msg:empty{display:none}
+@media(max-width:800px){main{grid-template-columns:minmax(0,1fr)}aside{position:static;height:auto;border:0}#list{max-height:170px}#case{padding:14px 14px 150px}kbd{display:none}header{position:static}}
+</style></head><body>
+<header><b>Duyệt bộ câu hỏi</b><span id="count"></span>
+<input id="who" placeholder="Tên người duyệt" aria-label="Tên người duyệt" size="16">
+<button id="csv">Xuất CSV</button><button id="json">Xuất JSON</button><button id="imp">Nhập JSON</button><input id="file" type="file" accept=".json" hidden>
+<div id="bar"><div id="fill"></div></div></header>
+<main><aside><div class="filters"><input id="find" type="search" placeholder="Tìm câu hỏi" aria-label="Tìm câu hỏi">
+<select id="kind" aria-label="Loại câu"></select><select id="state" aria-label="Trạng thái"><option value="">Mọi trạng thái</option><option value="todo">Chưa duyệt</option><option value="approve">Đã duyệt</option><option value="fix">Cần sửa</option><option value="drop">Bỏ câu</option></select>
+<select id="ai" aria-label="Ý kiến AI"><option value="">Mọi ý kiến AI</option><option value="major">AI: lỗi nặng</option><option value="minor">AI: góp ý nhẹ</option><option value="none">AI: không thấy lỗi</option></select></div>
+<div id="list"></div></aside><section id="case"></section></main>
+<footer><div id="msg" role="status"></div><button id="prev">← Trước</button>
+<button id="ok">Duyệt <kbd>1</kbd></button><button id="fx">Cần sửa <kbd>2</kbd></button><button id="dr">Bỏ câu <kbd>3</kbd></button><button id="next">Sau →</button></footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),Q=D.cases,$=id=>document.getElementById(id);
+const KIND={single:'Hỏi một ý',multihop:'Ghép nhiều ý',conversation:'Hội thoại',unsupported:'Ngoài kho',adversarial:'Gài bẫy'};
+const ACT={grounded_answer:'Trả lời có nguồn',insufficient_evidence:'Nói là kho không có thông tin',refused:'Từ chối',needs_clarification:'Hỏi lại cho rõ'};
+const VER={approve:'Duyệt',fix:'Cần sửa',drop:'Bỏ câu'},ICON={approve:'✓',fix:'✎',drop:'✕'},SEV={major:'AI thấy lỗi nặng',minor:'AI có góp ý nhẹ',none:'AI không thấy lỗi'},KEY='qa-label-'+D.sha;
+// Earlier approvals carry over; revised cases start blank so they get a second look.
+let S={reviewer:D.reviewer||'',labels:Object.fromEntries(Q.filter(q=>q.status==='approved').map(q=>[q.id,{verdict:'approve',bad:{},question:'',note:'',at:''}]))},cur=0;
+try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+function say(t){$('msg').textContent=t||''}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){say('Trình duyệt không cho lưu tự động. Hãy bấm Xuất JSON trước khi đóng trang.')}}
+const L=id=>S.labels[id]||(S.labels[id]={verdict:'',bad:{},question:'',note:'',at:''}),peek=id=>S.labels[id]||{verdict:'',bad:{},question:'',note:'',at:''};
+function el(t,p={},...c){const e=document.createElement(t);for(const k in p)k.startsWith('on')?e[k]=p[k]:k in e?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.filter(x=>x!=null));return e}
+function shown(){const f=$('find').value.trim().toLowerCase(),k=$('kind').value,s=$('state').value,a=$('ai').value;
+ return Q.map((q,i)=>i).filter(i=>{const q=Q[i],v=peek(q.id).verdict;return(!k||q.kind===k)&&(!a||(q.ai&&q.ai.severity===a))&&(!s||(s==='todo'?!v:v===s))&&(!f||(q.id+' '+q.question+' '+q.topic).toLowerCase().includes(f))})}
+function list(){const ix=shown();$('list').replaceChildren(...(ix.length?ix.map(i=>{const q=Q[i],v=peek(q.id).verdict;
+ return el('button',{className:'row '+v,'aria-current':String(i===cur),onclick:()=>go(i)},el('i',{},ICON[v]||'○'),el('span',{},q.id.slice(4)+'. '+q.question),q.ai&&q.ai.severity!=='none'?el('b',{className:'dot '+q.ai.severity,title:SEV[q.ai.severity]}):null)}):[el('p',{className:'meta',style:'padding:8px'},'Không có câu nào khớp bộ lọc.')]));
+ const n=Q.filter(q=>peek(q.id).verdict).length;$('count').textContent=n+'/'+Q.length+' câu';$('fill').style.width=100*n/Q.length+'%';
+ const a=$('list').querySelector('[aria-current=true]');if(a)a.scrollIntoView({block:'nearest'})}
+function item(q,key,text,srcs){const b=peek(q.id).bad,on=key in b,box=el('div',{className:'box'+(on?' bad':'')});
+ const flag=el('button',{className:'flag','aria-pressed':String(on),onclick:()=>{const x=L(q.id).bad;if(key in x){if(x[key]&&!confirm('Xóa ghi chú sửa của mục này?'))return;delete x[key]}else x[key]='';save();draw();if(key in x){const t=document.querySelector('[data-key="'+key+'"]');t&&t.focus()}}},on?'Bỏ đánh dấu':'Đánh dấu sai');
+ box.append(el('div',{className:'head'},el('strong',{},text),flag));
+ if(on)box.append(el('textarea',{'data-key':key,value:b[key],placeholder:'Sai ở đâu, nên sửa thành gì?','aria-label':'Ghi chú sửa',oninput:e=>{L(q.id).bad[key]=e.target.value;save()}}));
+ (srcs||[]).forEach((s,n)=>{const d=el('div',{className:'src'});if(n)d.append(el('div',{className:'or'},'Hoặc nguồn khác, chỉ cần một nguồn đúng'));
+  d.append(el('p',{},s.before,el('mark',{},s.quote),s.after),el('a',{href:s.url,target:'_blank',rel:'noopener noreferrer'},s.title));
+  if(s.language!=='vi')d.append(' · ',el('a',{href:'https://translate.google.com/?sl=en&tl=vi&op=translate&text='+encodeURIComponent(s.quote),target:'_blank',rel:'noopener noreferrer'},'Dịch câu trích'));box.append(d)});return box}
+function name(q,k){const n=parseInt(k.replace(/\D/g,''));return k==='action'?'Hành vi mong đợi':k.startsWith('idea')?'Ý bắt buộc '+n+' ("'+q.ideas[n-1].idea+'")':'Điều cấm '+n+' ("'+q.must_not[n-1]+'")'}
+function hint(q){const a=q.ai;if(!a)return null;const b=el('div',{className:'box ai '+a.severity}),bad=Object.entries(a.bad||{});
+ const use=bad.length||a.question||a.note?el('button',{className:'flag',onclick:()=>{const l=L(q.id);for(const[k,t]of bad)if(!l.bad[k])l.bad[k]=t;if(!l.question)l.question=a.question||'';if(!l.note)l.note=a.note||'';save();draw();say(bad.length||a.question?'Đã chép góp ý vào các ô bên dưới. Bạn sửa lại nếu cần rồi bấm "Cần sửa".':'Đã chép vào ô Ghi chú cuối trang. Bấm "Cần sửa" nếu muốn sửa câu này, hoặc "Duyệt" nếu chỉ để tham khảo.')}},'Dùng góp ý này'):null;
+ b.append(el('div',{className:'head'},el('strong',{},SEV[a.severity]),use||''),...bad.map(([k,t])=>el('p',{},el('strong',{},name(q,k)+': '),t)));
+ if(a.question)b.append(el('p',{},el('strong',{},'Viết lại câu hỏi: '),a.question));if(a.note)b.append(el('p',{className:'meta'},a.note));return b}
+function draw(){const q=Q[cur],l=peek(q.id),c=$('case');say('');
+ c.replaceChildren(el('div',{className:'meta'},[q.id,KIND[q.kind],q.topic,q.split==='dev'?'tập chỉnh (dev)':'tập khóa (frozen)'].join(' · ')),
+ ...q.turns.map((t,i)=>el('div',{className:'turn'},'Lượt '+(i+1)+': '+t)),el('h1',{},q.question),hint(q)||'',q.status==='revised_after_review'&&q.request.length?el('div',{className:'box ai minor'},el('strong',{},'Đã sửa theo yêu cầu lần trước của bạn'),...q.request.map(t=>el('p',{className:'meta'},t))):'');
+ c.append(el('h2',{},'Chatbot nên làm gì?'),item(q,'action',q.actions.map(a=>ACT[a]).join(' (chấp nhận cả: ')+(q.actions.length>1?')':'')));
+ if(q.ideas.length)c.append(el('h2',{},'Câu trả lời phải có'),...q.ideas.map((x,i)=>item(q,'idea'+(i+1),x.idea,x.sources)));
+ if(q.optional.length)c.append(el('h2',{},'Nên có, không bắt buộc'),...q.optional.map(t=>el('div',{className:'box'},t)));
+ if(q.must_not.length)c.append(el('h2',{},'Câu trả lời không được có'),...q.must_not.map((x,i)=>item(q,'mustnot'+(i+1),x)));
+ c.append(el('h2',{},'Góp ý'),el('label',{},'Viết lại câu hỏi cho tự nhiên hơn (nếu cần)',el('textarea',{value:l.question,oninput:e=>{L(q.id).question=e.target.value;save()}})),
+ el('label',{},'Ghi chú, ý còn thiếu',el('textarea',{value:l.note,oninput:e=>{L(q.id).note=e.target.value;save()}})));
+ for(const[b,v]of[['ok','approve'],['fx','fix'],['dr','drop']])$(b).setAttribute('aria-pressed',String(l.verdict===v));list()}
+function go(i){if(i==null)return;cur=i;draw();scrollTo(0,0)}
+function step(d){const ix=shown();go(d>0?ix.find(i=>i>cur):ix.filter(i=>i<cur).pop())}
+function vote(v){const id=Q[cur].id,l=peek(id);
+ if(l.verdict===v){L(id).verdict='';save();draw();return}
+ if(v==='approve'&&(Object.keys(l.bad).length||l.question.trim())){say('Câu này đang có chỗ đánh dấu sai hoặc câu hỏi viết lại. Chọn "Cần sửa", hoặc xóa các chỗ đó rồi duyệt.');return}
+ if(v==='fix'&&!Object.keys(l.bad).length&&!l.question.trim()&&!l.note.trim()){say('Hãy đánh dấu chỗ sai hoặc ghi góp ý trước, để biết cần sửa gì.');return}
+ const ix=shown(),x=L(id);x.verdict=v;x.at=new Date().toISOString();save();
+ const n=ix.find(i=>i>cur&&!peek(Q[i].id).verdict);if(n!=null)go(n);else{draw();say(Q.every(q=>peek(q.id).verdict)?'Đã duyệt hết. Bấm Xuất JSON để lưu kết quả.':'Hết câu chưa duyệt phía sau trong bộ lọc này.')}}
+function down(name,text,type){const a=el('a',{href:URL.createObjectURL(new Blob([text],{type})),download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function rows(){return Q.map(q=>{const l=peek(q.id);return[q.id,KIND[q.kind],q.split,q.question,VER[l.verdict]||'',l.question,...['action','idea','mustnot'].map(p=>Object.entries(l.bad).filter(([k])=>k.startsWith(p)).map(([k,t])=>{const n=+k.replace(p,'');return(p==='idea'?q.ideas[n-1].idea:p==='mustnot'?q.must_not[n-1]:'Hành vi')+' → '+(t||'sai')}).join('\n')),l.note,S.reviewer,l.at]})}
+function csv(){const f=v=>'"'+(/^[=+\-@]/.test(v)?"'":'')+String(v).replace(/"/g,'""')+'"';return'\ufeff'+[['ma','loai','tap','cau_hoi','ket_qua','cau_hoi_viet_lai','sai_hanh_vi','sai_y_bat_buoc','sai_dieu_cam','ghi_chu','nguoi_duyet','thoi_gian'],...rows()].map(r=>r.map(f).join(',')).join('\r\n')}
+const out=()=>JSON.stringify({questions_sha256:D.sha,exported_at:new Date().toISOString(),...S},null,2);
+$('csv').onclick=()=>down('qa_labels.csv',csv(),'text/csv');$('json').onclick=()=>down('qa_labels.json',out(),'application/json');
+$('imp').onclick=()=>$('file').click();
+$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.questions_sha256!==D.sha)throw Error('File này thuộc một phiên bản câu hỏi khác.');
+ const labels={};for(const q of Q){const l=j.labels&&j.labels[q.id];if(l)labels[q.id]={verdict:VER[l.verdict]?l.verdict:'',bad:Object.assign({},l.bad),question:String(l.question||''),note:String(l.note||''),at:String(l.at||'')}}
+ if(Object.keys(S.labels).length&&!confirm('Thay toàn bộ nhãn hiện tại bằng nhãn trong file?'))return;S={reviewer:String(j.reviewer||''),labels};$('who').value=S.reviewer;save();draw();say('Đã nhập nhãn.')}catch(x){say('Không nhập được. '+(x instanceof SyntaxError?'File không phải JSON hợp lệ.':x.message))}};
+$('who').value=S.reviewer;$('who').oninput=e=>{S.reviewer=e.target.value;save()};
+$('kind').append(el('option',{value:''},'Mọi loại'),...Object.entries(KIND).map(([k,v])=>el('option',{value:k},v)));
+for(const i of['find','kind','state','ai'])$(i).oninput=()=>{const ix=shown();if(ix.length&&!ix.includes(cur)&&i!=='find')go(ix[0]);else list()};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('ok').onclick=()=>vote('approve');$('fx').onclick=()=>vote('fix');$('dr').onclick=()=>vote('drop');
+document.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const f={1:()=>vote('approve'),2:()=>vote('fix'),3:()=>vote('drop'),ArrowLeft:()=>step(-1),ArrowRight:()=>step(1)}[e.key];if(f){e.preventDefault();f()}};
+const first=Q.findIndex(q=>!peek(q.id).verdict);go(first<0?0:first);
+</script></body></html>

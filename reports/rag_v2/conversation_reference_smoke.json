@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "first_sources": [
+        "niddk_type1",
+        "niddk_cgm",
+        "niddk_management",
+        "who_vi_diabetes"
+      ],
+      "followup_sources": [
+        "niddk_cgm",
+        "niddk_type1",
+        "niddk_management"
+      ],
+      "followup_status": "partial",
+      "question": "CGM theo dõi đại lượng nào?",
+      "shares_cited_source": true
+    },
+    {
+      "first_sources": [
+        "who_vi_diabetes",
+        "niddk_dental",
+        "niddk_complications",
+        "niddk_type2"
+      ],
+      "followup_sources": [
+        "niddk_complications",
+        "who_vi_diabetes",
+        "niddk_dental",
+        "niddk_neuropathy"
+      ],
+      "followup_status": "partial",
+      "question": "Đái tháo đường có thể ảnh hưởng đến miệng như thế nào?",
+      "shares_cited_source": true
+    },
+    {
+      "first_sources": [
+        "who_vi_diabetes",
+        "niddk_eye",
+        "niddk_type1"
+      ],
+      "followup_sources": [
+        "niddk_complications",
+        "niddk_eye",
+        "who_vi_diabetes",
+        "niddk_management"
+      ],
+      "followup_status": "partial",
+      "question": "Bệnh võng mạc đái tháo đường là gì?",
+      "shares_cited_source": true
+    }
+  ],
+  "scope": "three local fallback probes without Gemini",
+  "version": "v2-vi-reviewed4"
+}

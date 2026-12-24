@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "local Streamlit with the Docker API",
+  "corpus_version": "v2-initial",
+  "exact_edge_selected": true,
+  "node_label_color_verified": true,
+  "screenshot": "05_kg_explorer.png"
+}

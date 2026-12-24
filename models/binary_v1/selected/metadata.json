@@ -1,0 +1,52 @@
+{
+  "model_id": "hgb_balanced",
+  "family": "hgb",
+  "config": {
+    "id": "hgb_balanced",
+    "family": "hgb",
+    "balanced": true,
+    "seed": 2025
+  },
+  "selection_eligible": true,
+  "threshold": 0.5419791222881479,
+  "seconds": 1.5925310999737121,
+  "validation": {
+    "ap": 0.41691295694627484,
+    "roc_auc": 0.8127741566158458,
+    "brier": 0.1831502853872592,
+    "accuracy": 0.7271471471471471,
+    "recall": 0.7501648858989579,
+    "precision": 0.32642635747904947,
+    "specificity": 0.723028629422455,
+    "flag_rate": 0.3487887887887888,
+    "false_alarms_per_100": 23.493493493493492,
+    "confusion": [
+      [
+        30634,
+        11735
+      ],
+      [
+        1894,
+        5687
+      ]
+    ]
+  },
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "EXERANY2",
+    "SMOKE100",
+    "CVDINFR4",
+    "CVDCRHD4",
+    "CVDSTRK3"
+  ],
+  "target_definition": {
+    "1": "DIABETE4=1",
+    "0": "DIABETE4 in [3,4]"
+  },
+  "score_type": "uncalibrated_model_score"
+}

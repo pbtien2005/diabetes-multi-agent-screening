@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scenario": "fresh API process without Neo4j",
+  "components": {
+    "model": "ready",
+    "knowledge": "ready",
+    "gemini": "unavailable",
+    "neo4j": "unavailable"
+  },
+  "assessment_status": "partial",
+  "model_id": "clinical12_hgb_v1",
+  "numeric_contract": true,
+  "evidence_backend": "local",
+  "evidence_count": 8,
+  "published_ports": [],
+  "existing_stack_restarted": false
+}

@@ -1,0 +1,1052 @@
+[
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "xet_nghiem",
+    "id": "ind-001",
+    "kind": "multihop",
+    "question": "Khi đối chiếu HbA1c với FPG, hãy giải thích mỗi xét nghiệm phản ánh đường huyết trong khoảng thời gian nào.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1294,
+            "source_id": "niddk_management",
+            "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+            "start": 1154
+          }
+        ],
+        "requirement": "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4110,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 3887
+          }
+        ],
+        "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "xet_nghiem",
+    "id": "ind-002",
+    "kind": "multihop",
+    "question": "Một người đọc về xét nghiệm đường huyết gặp hai chữ viết tắt FPG và OGTT. Hai xét nghiệm đo hoặc phát hiện điều gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4110,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 3887
+          }
+        ],
+        "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 6151,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5912
+          }
+        ],
+        "requirement": "OGTT là xét nghiệm gì và được thực hiện như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "xet_nghiem",
+    "id": "ind-003",
+    "kind": "multihop",
+    "question": "Nếu tài liệu nhắc HbA1c và OGTT, hãy nêu mục đích của từng xét nghiệm và cách tài liệu mô tả việc chuẩn bị.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4392,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 4178
+          }
+        ],
+        "requirement": "Xét nghiệm A1C có cần nhịn ăn không?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 6151,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5912
+          }
+        ],
+        "requirement": "OGTT là xét nghiệm gì và được thực hiện như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "xet_nghiem",
+    "id": "ind-004",
+    "kind": "multihop",
+    "question": "Tài liệu nói xét nghiệm máu giúp xác định đái tháo đường type 2. Trong các xét nghiệm đó, chỉ số HbA1c thể hiện điều gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1294,
+            "source_id": "niddk_management",
+            "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+            "start": 1154
+          }
+        ],
+        "requirement": "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2728,
+            "source_id": "niddk_type2",
+            "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+            "start": 2579
+          }
+        ],
+        "requirement": "Các xét nghiệm máu có vai trò gì trong xác định đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "xet_nghiem",
+    "id": "ind-005",
+    "kind": "multihop",
+    "question": "Hãy liên hệ vai trò của xét nghiệm máu trong xác định đái tháo đường type 2 với cách FPG đo đường huyết.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4110,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 3887
+          }
+        ],
+        "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2728,
+            "source_id": "niddk_type2",
+            "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+            "start": 2579
+          }
+        ],
+        "requirement": "Các xét nghiệm máu có vai trò gì trong xác định đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "nguy_co",
+    "id": "ind-006",
+    "kind": "multihop",
+    "question": "Tiền đái tháo đường nằm ở đâu so với mức đường huyết bình thường và đái tháo đường type 2, và tài liệu nêu cách nào để giảm nguy cơ tiến triển?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2403,
+            "source_id": "niddk_overview",
+            "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+            "start": 2175
+          }
+        ],
+        "requirement": "Tiền đái tháo đường có nghĩa là gì?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1349,
+            "source_id": "niddk_prevention",
+            "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+            "start": 1134
+          }
+        ],
+        "requirement": "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "nguy_co",
+    "id": "ind-007",
+    "kind": "multihop",
+    "question": "Đái tháo đường thai kỳ xảy ra khi nào và tài liệu phòng ngừa nói gì về nguy cơ type 2 sau thai kỳ?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1993,
+            "source_id": "niddk_overview",
+            "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+            "start": 1845
+          }
+        ],
+        "requirement": "Đái tháo đường thai kỳ là gì?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3673,
+            "source_id": "niddk_prevention",
+            "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+            "start": 3525
+          }
+        ],
+        "requirement": "Sau tiền sử đái tháo đường thai kỳ, có thể làm gì để giảm khả năng đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "nguy_co",
+    "id": "ind-008",
+    "kind": "multihop",
+    "question": "Kháng insulin có nghĩa gì và triệu chứng có giúp nhận biết rõ tình trạng này hay không?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 801,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 658
+          }
+        ],
+        "requirement": "Kháng insulin là gì?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3973,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3811
+          }
+        ],
+        "requirement": "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "nguy_co",
+    "id": "ind-009",
+    "kind": "multihop",
+    "question": "Khi trao đổi về nguy cơ type 2, chỉ số BMI và vòng eo cung cấp hai thông tin khác nhau như thế nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2346,
+            "source_id": "niddk_risk",
+            "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+            "start": 2150
+          }
+        ],
+        "requirement": "BMI được dùng như thế nào khi xem xét nguy cơ đái tháo đường type2?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3055,
+            "source_id": "niddk_risk",
+            "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+            "start": 2755
+          }
+        ],
+        "requirement": "Vòng eo có ý nghĩa gì khi xem xét nguy cơ đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "nguy_co",
+    "id": "ind-010",
+    "kind": "multihop",
+    "question": "Tài liệu mô tả những ai dễ mắc type 2 hơn và WHO nêu biện pháp lối sống nào để giảm nguy cơ?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 701,
+            "source_id": "niddk_risk",
+            "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+            "start": 546
+          }
+        ],
+        "requirement": "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5148,
+            "source_id": "who_diabetes",
+            "source_text_sha256": "51e4e0934919b21bb2328ff459fe866b70aead2df7fb833f54f0612a6ef1f9f2",
+            "start": 4806
+          }
+        ],
+        "requirement": "Theo WHO, các biện pháp lối sống nào giúp phòng ngừa đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than",
+    "id": "ind-011",
+    "kind": "multihop",
+    "question": "Giải thích bệnh thận đái tháo đường là gì rồi cho biết vì sao cần kiểm tra thay vì chờ có triệu chứng.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1073,
+            "source_id": "niddk_complications",
+            "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+            "start": 878
+          }
+        ],
+        "requirement": "Bệnh thận đái tháo đường còn được gọi bằng tên nào khác?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2597,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 2446
+          }
+        ],
+        "requirement": "Bác sĩ sử dụng những xét nghiệm nào để kiểm tra tổn thương thận do đái tháo đường?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than",
+    "id": "ind-012",
+    "kind": "multihop",
+    "question": "Đường huyết cao làm hại thận theo cơ chế nào, và xét nghiệm đóng vai trò gì khi tổn thương chưa có dấu hiệu rõ?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1591,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1439
+          }
+        ],
+        "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2597,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 2446
+          }
+        ],
+        "requirement": "Bác sĩ sử dụng những xét nghiệm nào để kiểm tra tổn thương thận do đái tháo đường?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than",
+    "id": "ind-013",
+    "kind": "multihop",
+    "question": "Bệnh thận do đái tháo đường còn được gọi là gì và vì sao kiểm soát huyết áp có liên quan đến việc bảo vệ thận?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1073,
+            "source_id": "niddk_complications",
+            "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+            "start": 878
+          }
+        ],
+        "requirement": "Bệnh thận đái tháo đường còn được gọi bằng tên nào khác?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4296,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 4163
+          }
+        ],
+        "requirement": "Kiểm soát huyết áp giúp bảo vệ thận khi có đái tháo đường ra sao?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than",
+    "id": "ind-014",
+    "kind": "multihop",
+    "question": "Hai yếu tố đường huyết cao và huyết áp cao tác động thế nào đến thận theo các đoạn nguồn?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1591,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1439
+          }
+        ],
+        "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4296,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 4163
+          }
+        ],
+        "requirement": "Kiểm soát huyết áp giúp bảo vệ thận khi có đái tháo đường ra sao?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than",
+    "id": "ind-015",
+    "kind": "multihop",
+    "question": "So sánh mạch máu ở tim và thận có thể bị ảnh hưởng thế nào bởi đường huyết cao.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1201,
+            "source_id": "niddk_heart",
+            "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+            "start": 1031
+          }
+        ],
+        "requirement": "Đái tháo đường liên quan đến bệnh tim và đột quỵ như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1591,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1439
+          }
+        ],
+        "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "mat",
+    "id": "ind-016",
+    "kind": "multihop",
+    "question": "Đái tháo đường có thể ảnh hưởng đến thị lực ra sao, và những tổn thương đầu tiên có luôn làm người bệnh nhận ra không?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1517,
+            "source_id": "niddk_complications",
+            "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+            "start": 1330
+          }
+        ],
+        "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 6448,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 6257
+          }
+        ],
+        "requirement": "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "mat",
+    "id": "ind-017",
+    "kind": "multihop",
+    "question": "Võng mạc có chức năng gì và tài liệu nêu các chỉ số nào cần theo dõi để bảo vệ mắt?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2818,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2651
+          }
+        ],
+        "requirement": "Bệnh võng mạc đái tháo đường là gì?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 11086,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 10869
+          }
+        ],
+        "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "mat",
+    "id": "ind-018",
+    "kind": "multihop",
+    "question": "Nếu tổn thương mắt do đái tháo đường chưa làm thay đổi thị lực, tài liệu nêu điều gì về việc kiểm soát nguy cơ?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 6448,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 6257
+          }
+        ],
+        "requirement": "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 11086,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 10869
+          }
+        ],
+        "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "mat",
+    "id": "ind-019",
+    "kind": "multihop",
+    "question": "Từ vai trò của võng mạc, hãy giải thích vì sao biến chứng mắt do đái tháo đường có thể ảnh hưởng đáng kể đến thị lực.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1517,
+            "source_id": "niddk_complications",
+            "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+            "start": 1330
+          }
+        ],
+        "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2818,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2651
+          }
+        ],
+        "requirement": "Bệnh võng mạc đái tháo đường là gì?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "mat",
+    "id": "ind-020",
+    "kind": "multihop",
+    "question": "Nêu hậu quả có thể xảy ra ở mắt và các biện pháp quản lý nguy cơ tương ứng được tài liệu đề cập.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1517,
+            "source_id": "niddk_complications",
+            "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+            "start": 1330
+          }
+        ],
+        "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 11086,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 10869
+          }
+        ],
+        "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than_kinh",
+    "id": "ind-021",
+    "kind": "multihop",
+    "question": "Giải thích bệnh thần kinh do đái tháo đường rồi nối với thay đổi cảm giác có thể xuất hiện ở bàn chân.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 618,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 393
+          }
+        ],
+        "requirement": "Bệnh thần kinh do đái tháo đường là gì?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 934,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 639
+          }
+        ],
+        "requirement": "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than_kinh",
+    "id": "ind-022",
+    "kind": "multihop",
+    "question": "Tổn thương thần kinh ngoại biên thường ở đâu và vì sao người bệnh vẫn cần quan sát chân dù không thấy đau?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 852,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 682
+          }
+        ],
+        "requirement": "Bệnh thần kinh ngoại biên do đái tháo đường thường ảnh hưởng vùng nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2396,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 2253
+          }
+        ],
+        "requirement": "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than_kinh",
+    "id": "ind-023",
+    "kind": "multihop",
+    "question": "Phân biệt thần kinh ngoại biên với thần kinh tự chủ theo vị trí hoặc chức năng bị ảnh hưởng.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 852,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 682
+          }
+        ],
+        "requirement": "Bệnh thần kinh ngoại biên do đái tháo đường thường ảnh hưởng vùng nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1186,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 933
+          }
+        ],
+        "requirement": "Bệnh thần kinh tự chủ do đái tháo đường ảnh hưởng các chức năng nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than_kinh",
+    "id": "ind-024",
+    "kind": "multihop",
+    "question": "Vì sao mất cảm giác ở bàn chân khiến khuyến cáo mang giày và tất trong tài liệu trở nên có ý nghĩa?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 934,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 639
+          }
+        ],
+        "requirement": "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5495,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 5394
+          }
+        ],
+        "requirement": "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "than_kinh",
+    "id": "ind-025",
+    "kind": "multihop",
+    "question": "Nếu không cảm thấy đau ở bàn chân, hai việc quan sát chân và mang giày tất được mô tả ra sao?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2396,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 2253
+          }
+        ],
+        "requirement": "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5495,
+            "source_id": "niddk_foot",
+            "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+            "start": 5394
+          }
+        ],
+        "requirement": "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "insulin_va_theo_doi",
+    "id": "ind-026",
+    "kind": "multihop",
+    "question": "Nối cơ chế tự miễn trong type 1 với việc cơ thể tạo ít hoặc không tạo insulin.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3944,
+            "source_id": "niddk_symptoms",
+            "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+            "start": 3801
+          }
+        ],
+        "requirement": "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 771,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 566
+          }
+        ],
+        "requirement": "Điều gì xảy ra với quá trình tạo insulin trong đái tháo đường type1?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "insulin_va_theo_doi",
+    "id": "ind-027",
+    "kind": "multihop",
+    "question": "Điều gì xảy ra với tế bào tụy trong type 1 và xét nghiệm tự kháng thể giúp làm rõ kiểu bệnh ra sao?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3944,
+            "source_id": "niddk_symptoms",
+            "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+            "start": 3801
+          }
+        ],
+        "requirement": "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 8684,
+            "source_id": "niddk_type1",
+            "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+            "start": 8567
+          }
+        ],
+        "requirement": "Xét nghiệm tự kháng thể hỗ trợ nhận diện đái tháo đường type1 như thế nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "insulin_va_theo_doi",
+    "id": "ind-028",
+    "kind": "multihop",
+    "question": "Tài liệu mô tả vai trò của insulin trong type 2 thế nào, xét cả lượng tạo ra và khả năng cơ thể đáp ứng?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4930,
+            "source_id": "niddk_symptoms",
+            "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+            "start": 4721
+          }
+        ],
+        "requirement": "Kháng insulin và di truyền liên quan thế nào đến đái tháo đường type2?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 736,
+            "source_id": "niddk_type2",
+            "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+            "start": 514
+          }
+        ],
+        "requirement": "Cơ thể sử dụng insulin như thế nào trong đái tháo đường type2?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "insulin_va_theo_doi",
+    "id": "ind-029",
+    "kind": "multihop",
+    "question": "So sánh thông tin theo thời gian của CGM với mục đích kiểm tra đường huyết tại nhà được nêu trong hướng dẫn quản lý.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1400,
+            "source_id": "niddk_cgm",
+            "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+            "start": 1255
+          }
+        ],
+        "requirement": "Thiết bị theo dõi đường huyết liên tục hoạt động như thế nào?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5701,
+            "source_id": "niddk_management",
+            "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+            "start": 5449
+          }
+        ],
+        "requirement": "Có những cách nào để kiểm tra đường huyết tại nhà?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_composition_of_document_anchors",
+    "expected_action": "grounded_answer",
+    "family": "insulin_va_theo_doi",
+    "id": "ind-030",
+    "kind": "multihop",
+    "question": "Nếu đọc cảnh báo hạ đường huyết khi dùng thuốc, hãy nối nguyên nhân liên quan thuốc với kiểu xuất hiện của triệu chứng.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3881,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 3695
+          }
+        ],
+        "requirement": "Những nguyên nhân nào có thể gây hạ đường huyết khi có đái tháo đường?"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2100,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 1947
+          }
+        ],
+        "requirement": "Hạ đường huyết có thể gây các triệu chứng nào?"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  }
+]

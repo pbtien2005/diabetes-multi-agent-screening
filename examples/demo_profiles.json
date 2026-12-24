@@ -1,0 +1,355 @@
+{
+  "synthetic": true,
+  "clinical_ground_truth": null,
+  "profiles": [
+    {
+      "id": "demo01",
+      "title": "52 tuổi, BMI29,4, tăng huyết áp",
+      "profile": {
+        "_AGE80": 52,
+        "BMI": 29.4,
+        "SEXVAR": 1,
+        "GENHLTH": 3,
+        "BPHIGH6": 1,
+        "TOLDHI3": 1,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 2,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 0,
+        "ALC_DAYS": 4,
+        "BLIND": 2,
+        "EMPLOY1": 1,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 3,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo02",
+      "title": "28 tuổi, vận động thường xuyên",
+      "profile": {
+        "_AGE80": 28,
+        "BMI": 22.1,
+        "SEXVAR": 2,
+        "GENHLTH": 2,
+        "BPHIGH6": 3,
+        "TOLDHI3": 2,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 2,
+        "EXERANY2": 1,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 3,
+        "ALC_DAYS": 2,
+        "BLIND": 2,
+        "EMPLOY1": 1,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 4,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo03",
+      "title": "35 tuổi, BMI34, ít vận động",
+      "profile": {
+        "_AGE80": 35,
+        "BMI": 34.2,
+        "SEXVAR": 1,
+        "GENHLTH": 3,
+        "BPHIGH6": 4,
+        "TOLDHI3": 1,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 2,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 8,
+        "ALC_DAYS": 6,
+        "BLIND": 2,
+        "EMPLOY1": 2,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 1,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo04",
+      "title": "67 tuổi, có bệnh thận theo tự khai",
+      "profile": {
+        "_AGE80": 67,
+        "BMI": 31.8,
+        "SEXVAR": 2,
+        "GENHLTH": 4,
+        "BPHIGH6": 1,
+        "TOLDHI3": 1,
+        "CHCKDNY2": 1,
+        "CHECKUP1": 1,
+        "EXERANY2": 2,
+        "CVDINFR4": 2,
+        "DIFFWALK": 1,
+        "MENTHLTH": 4,
+        "ALC_DAYS": 0,
+        "BLIND": 2,
+        "EMPLOY1": 7,
+        "CHCCOPD3": 2,
+        "HAVARTH": 1,
+        "_SMOKER3": 3,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": true,
+        "gestational_diabetes": false,
+        "glucose_test": "normal_over_3y"
+      }
+    },
+    {
+      "id": "demo05",
+      "title": "74 tuổi, tiền sử nhồi máu cơ tim",
+      "profile": {
+        "_AGE80": 74,
+        "BMI": 26.5,
+        "SEXVAR": 1,
+        "GENHLTH": 4,
+        "BPHIGH6": 1,
+        "TOLDHI3": 1,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 1,
+        "CVDINFR4": 1,
+        "DIFFWALK": 1,
+        "MENTHLTH": 0,
+        "ALC_DAYS": 1,
+        "BLIND": 2,
+        "EMPLOY1": 7,
+        "CHCCOPD3": 1,
+        "HAVARTH": 1,
+        "_SMOKER3": 3,
+        "CVDCRHD4": 1
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "normal_over_3y"
+      }
+    },
+    {
+      "id": "demo06",
+      "title": "45 tuổi, thiếu hai câu trả lời",
+      "profile": {
+        "_AGE80": 45,
+        "BMI": 27.6,
+        "SEXVAR": 2,
+        "GENHLTH": 3,
+        "BPHIGH6": 3,
+        "TOLDHI3": null,
+        "CHCKDNY2": null,
+        "CHECKUP1": 2,
+        "EXERANY2": 1,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 2,
+        "ALC_DAYS": 3,
+        "BLIND": 2,
+        "EMPLOY1": 1,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 4,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo07",
+      "title": "Thiếu thông tin, cần bổ sung",
+      "profile": {
+        "_AGE80": 52,
+        "BMI": 29.4
+      }
+    },
+    {
+      "id": "demo08",
+      "title": "80 tuổi trở lên, còn vận động",
+      "profile": {
+        "_AGE80": 80,
+        "BMI": 24.3,
+        "SEXVAR": 2,
+        "GENHLTH": 3,
+        "BPHIGH6": 3,
+        "TOLDHI3": 2,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 1,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 0,
+        "ALC_DAYS": 0,
+        "BLIND": 2,
+        "EMPLOY1": 7,
+        "CHCCOPD3": 2,
+        "HAVARTH": 1,
+        "_SMOKER3": 4,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "normal_over_3y"
+      }
+    },
+    {
+      "id": "demo09",
+      "title": "40 tuổi, tăng huyết áp chỉ khi mang thai",
+      "profile": {
+        "_AGE80": 40,
+        "BMI": 25.7,
+        "SEXVAR": 2,
+        "GENHLTH": 2,
+        "BPHIGH6": 2,
+        "TOLDHI3": 2,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 1,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 1,
+        "ALC_DAYS": 1,
+        "BLIND": 2,
+        "EMPLOY1": 5,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 4,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo10",
+      "title": "60 tuổi, chưa từng khám định kỳ, thiếu hai câu trả lời",
+      "profile": {
+        "_AGE80": 60,
+        "BMI": 33.1,
+        "SEXVAR": 1,
+        "GENHLTH": 4,
+        "BPHIGH6": 1,
+        "TOLDHI3": null,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 8,
+        "EXERANY2": 2,
+        "CVDINFR4": 2,
+        "DIFFWALK": 1,
+        "MENTHLTH": 15,
+        "ALC_DAYS": 8,
+        "BLIND": 2,
+        "EMPLOY1": 4,
+        "CHCCOPD3": 2,
+        "HAVARTH": 1,
+        "_SMOKER3": 1,
+        "CVDCRHD4": null
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "never"
+      }
+    },
+    {
+      "id": "demo11",
+      "title": "48 tuổi, vừa xét nghiệm đường huyết bình thường",
+      "profile": {
+        "_AGE80": 48,
+        "BMI": 25.4,
+        "SEXVAR": 2,
+        "GENHLTH": 2,
+        "BPHIGH6": 3,
+        "TOLDHI3": 2,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 1,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 2,
+        "ALC_DAYS": 1,
+        "BLIND": 2,
+        "EMPLOY1": 1,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 4,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": false,
+        "gestational_diabetes": false,
+        "glucose_test": "normal_within_1y"
+      }
+    },
+    {
+      "id": "demo12",
+      "title": "55 tuổi, lần xét nghiệm trước cao hơn bình thường",
+      "profile": {
+        "_AGE80": 55,
+        "BMI": 28.7,
+        "SEXVAR": 1,
+        "GENHLTH": 3,
+        "BPHIGH6": 1,
+        "TOLDHI3": 1,
+        "CHCKDNY2": 2,
+        "CHECKUP1": 1,
+        "EXERANY2": 2,
+        "CVDINFR4": 2,
+        "DIFFWALK": 2,
+        "MENTHLTH": 1,
+        "ALC_DAYS": 5,
+        "BLIND": 2,
+        "EMPLOY1": 1,
+        "CHCCOPD3": 2,
+        "HAVARTH": 2,
+        "_SMOKER3": 3,
+        "CVDCRHD4": 2
+      },
+      "answers": {
+        "diagnosed": false,
+        "relative_diabetes": true,
+        "gestational_diabetes": false,
+        "glucose_test": "above_normal"
+      }
+    }
+  ]
+}

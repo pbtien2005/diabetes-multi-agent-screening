@@ -1,0 +1,106 @@
+{
+  "path": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS",
+    "BLIND",
+    "EMPLOY1",
+    "CHCCOPD3",
+    "EDUCA",
+    "POORHLTH",
+    "CVDCRHD4",
+    "SMOKE100"
+  ],
+  "steps": [
+    {
+      "inputs": 12,
+      "added": "(clinical12)",
+      "cv_ap": 0.42007048056749224
+    },
+    {
+      "inputs": 13,
+      "added": "ALC_DAYS",
+      "cv_ap": 0.4294389703655401,
+      "gain": 0.009368489798047755,
+      "worst_fold_gain": 0.008618426568717974,
+      "states_improved": 0.9722222222222222,
+      "rescored": 35
+    },
+    {
+      "inputs": 14,
+      "added": "BLIND",
+      "cv_ap": 0.431057156486277,
+      "gain": 0.001618186120736979,
+      "worst_fold_gain": 0.001057145042541896,
+      "states_improved": 0.6944444444444444,
+      "rescored": 4
+    },
+    {
+      "inputs": 15,
+      "added": "EMPLOY1",
+      "cv_ap": 0.43217685404544665,
+      "gain": 0.001119697559169593,
+      "worst_fold_gain": 0.00042477452148298456,
+      "states_improved": 0.6388888888888888,
+      "rescored": 4
+    },
+    {
+      "inputs": 16,
+      "added": "CHCCOPD3",
+      "cv_ap": 0.4329825212701217,
+      "gain": 0.0008056672246750848,
+      "worst_fold_gain": 0.00047011767327559406,
+      "states_improved": 0.75,
+      "rescored": 4
+    },
+    {
+      "inputs": 17,
+      "added": "EDUCA",
+      "cv_ap": 0.4335760227839665,
+      "gain": 0.0005935015138448149,
+      "worst_fold_gain": 0.00017900006674759217,
+      "states_improved": 0.6944444444444444,
+      "rescored": 8
+    },
+    {
+      "inputs": 18,
+      "added": "POORHLTH",
+      "cv_ap": 0.43404306790681324,
+      "gain": 0.00046704512284673205,
+      "worst_fold_gain": -0.00015227168437753624,
+      "states_improved": 0.6388888888888888,
+      "rescored": 4
+    },
+    {
+      "inputs": 19,
+      "added": "CVDCRHD4",
+      "cv_ap": 0.4343251409316804,
+      "gain": 0.00028207302486712066,
+      "worst_fold_gain": 6.204464113823693e-05,
+      "states_improved": 0.5555555555555556,
+      "rescored": 4
+    },
+    {
+      "inputs": 20,
+      "added": "SMOKE100",
+      "cv_ap": 0.43470086866958163,
+      "gain": 0.000375727737901288,
+      "worst_fold_gain": -7.199879176306156e-05,
+      "states_improved": 0.6944444444444444,
+      "rescored": 4
+    }
+  ],
+  "all_inputs": 47,
+  "all_inputs_cv_ap": 0.4367173774215383,
+  "holdouts_read": false
+}

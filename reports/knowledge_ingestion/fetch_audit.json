@@ -1,0 +1,150 @@
+[
+  {
+    "source_id": "cdc_type2",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_type1",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_testing",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_symptoms",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_risk",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_prediabetes",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_prevention",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_kidney",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_heart",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_meal",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_activity",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "cdc_food_security",
+    "status": "missing_snapshot"
+  },
+  {
+    "source_id": "niddk_overview",
+    "status": "cached",
+    "title": "What Is Diabetes?"
+  },
+  {
+    "source_id": "niddk_symptoms",
+    "status": "cached",
+    "title": "Symptoms & Causes of Diabetes"
+  },
+  {
+    "source_id": "niddk_tests",
+    "status": "cached",
+    "title": "Diabetes Tests & Diagnosis"
+  },
+  {
+    "source_id": "niddk_prediabetes",
+    "status": "cached",
+    "title": "Insulin Resistance & Prediabetes"
+  },
+  {
+    "source_id": "niddk_risk",
+    "status": "cached",
+    "title": "Risk Factors for Type 2 Diabetes"
+  },
+  {
+    "source_id": "niddk_prevention",
+    "status": "cached",
+    "title": "Preventing Type 2 Diabetes"
+  },
+  {
+    "source_id": "niddk_diet_activity",
+    "status": "cached",
+    "title": "Healthy Living with Diabetes"
+  },
+  {
+    "source_id": "niddk_management",
+    "status": "cached",
+    "title": "Managing Diabetes"
+  },
+  {
+    "source_id": "niddk_complications",
+    "status": "cached",
+    "title": "Preventing Diabetes Problems"
+  },
+  {
+    "source_id": "niddk_type1",
+    "status": "cached",
+    "title": "Type 1 Diabetes"
+  },
+  {
+    "source_id": "niddk_type2",
+    "status": "cached",
+    "title": "Type 2 Diabetes"
+  },
+  {
+    "source_id": "niddk_kidney",
+    "status": "cached",
+    "title": "Diabetic Kidney Disease"
+  },
+  {
+    "source_id": "niddk_heart",
+    "status": "cached",
+    "title": "Diabetes, Heart Disease, & Stroke"
+  },
+  {
+    "source_id": "niddk_neuropathy",
+    "status": "cached",
+    "title": "Diabetic Neuropathy"
+  },
+  {
+    "source_id": "niddk_foot",
+    "status": "cached",
+    "title": "Diabetes & Foot Problems"
+  },
+  {
+    "source_id": "niddk_eye",
+    "status": "cached",
+    "title": "Diabetic Eye Disease"
+  },
+  {
+    "source_id": "niddk_dental",
+    "status": "cached",
+    "title": "Diabetes, Gum Disease, & Other Dental Problems"
+  },
+  {
+    "source_id": "niddk_hypoglycemia",
+    "status": "cached",
+    "title": "Low Blood Glucose (Hypoglycemia)"
+  },
+  {
+    "source_id": "niddk_cgm",
+    "status": "cached",
+    "title": "Continuous Glucose Monitoring"
+  },
+  {
+    "source_id": "who_diabetes",
+    "status": "cached",
+    "title": "Diabetes"
+  }
+]

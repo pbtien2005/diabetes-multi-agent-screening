@@ -1,0 +1,1136 @@
+[
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-001",
+    "kind": "multihop",
+    "question": "Liên hệ tổn thương mạch máu ở thận với hậu quả khi thận lọc chất thải kém.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1688,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1439
+          }
+        ],
+        "idea": "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1055,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 934
+          }
+        ],
+        "idea": "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-002",
+    "kind": "multihop",
+    "question": "Bệnh thận do đái tháo đường thường diễn tiến ra sao, và bác sĩ đánh giá bệnh bằng mẫu gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1180,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1108
+          }
+        ],
+        "idea": "Tổn thương thận do đái tháo đường thường diễn tiến qua nhiều năm"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2836,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 2598
+          }
+        ],
+        "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-003",
+    "kind": "multihop",
+    "question": "Vì sao quản lý đường huyết và huyết áp được nhắc tới cùng nhau trong tài liệu bảo vệ thận?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1688,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 1439
+          }
+        ],
+        "idea": "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3172,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 3045
+          }
+        ],
+        "idea": "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-004",
+    "kind": "multihop",
+    "question": "Trong chăm sóc thận do đái tháo đường, phân biệt thông tin của A1C và thông tin xét nghiệm nước tiểu.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3446,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 3304
+          },
+          {
+            "end": 4281,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 4178
+          }
+        ],
+        "idea": "A1C phản ánh trung bình đường huyết trong ba tháng"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2836,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 2598
+          }
+        ],
+        "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-005",
+    "kind": "single",
+    "question": "Xét nghiệm nước tiểu trong đánh giá bệnh thận do đái tháo đường tìm chất gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2836,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 2598
+          }
+        ],
+        "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "kidney_followup",
+    "id": "confirm2-006",
+    "kind": "single",
+    "question": "Khi khả năng lọc của thận giảm, nguồn mô tả chất thải thay đổi ra sao?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1055,
+            "source_id": "niddk_kidney",
+            "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+            "start": 934
+          }
+        ],
+        "idea": "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-007",
+    "kind": "multihop",
+    "question": "Trong kháng insulin, đường huyết có thể tăng theo cơ chế nào dù người bệnh chưa nhận thấy triệu chứng?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4305,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3974
+          }
+        ],
+        "idea": "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3883,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3811
+          }
+        ],
+        "idea": "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-008",
+    "kind": "multihop",
+    "question": "Kháng insulin ảnh hưởng đáp ứng ở những tế bào nào, và xét nghiệm trực tiếp thường dùng trong bối cảnh nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4072,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3974
+          }
+        ],
+        "idea": "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4752,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 4613
+          }
+        ],
+        "idea": "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-009",
+    "kind": "multihop",
+    "question": "Nếu kháng insulin thường không có biểu hiện rõ, nguồn vẫn nêu cách nào để phòng hoặc cải thiện?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3883,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3811
+          }
+        ],
+        "idea": "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+      },
+      {
+        "any_of": [
+          {
+            "end": 6884,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 6770
+          }
+        ],
+        "idea": "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-010",
+    "kind": "multihop",
+    "question": "Liên hệ lời khuyên quản lý cân nặng với kết quả của DPP ở người nguy cơ cao.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 6884,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 6770
+          }
+        ],
+        "idea": "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+      },
+      {
+        "any_of": [
+          {
+            "end": 8126,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 7873
+          }
+        ],
+        "idea": "DPP quan sát giảm nguy cơ ở nhóm nguy cơ cao khi giảm 5% đến 7% cân nặng ban đầu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-011",
+    "kind": "single",
+    "question": "Theo nguồn, xét nghiệm trực tiếp mức kháng insulin thường phục vụ mục đích gì?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4752,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 4613
+          }
+        ],
+        "idea": "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "insulin_response",
+    "id": "confirm2-012",
+    "kind": "single",
+    "question": "Kháng insulin làm thay đổi cách tế bào cơ, mỡ và gan đáp ứng ra sao?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4072,
+            "source_id": "niddk_prediabetes",
+            "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+            "start": 3974
+          }
+        ],
+        "idea": "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+      }
+    ],
+    "resolved_question": null,
+    "split": "dev",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-013",
+    "kind": "multihop",
+    "question": "Nối việc đường huyết cao làm tổn thương mạch phía sau mắt với vai trò của võng mạc trong thị giác.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2144,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2038
+          }
+        ],
+        "idea": "Đường huyết cao kéo dài có thể làm tổn thương các mạch nhỏ phía sau mắt"
+      },
+      {
+        "any_of": [
+          {
+            "end": 2818,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2651
+          }
+        ],
+        "idea": "Võng mạc cảm nhận ánh sáng và gửi tín hiệu để não xử lý"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-014",
+    "kind": "multihop",
+    "question": "Vì sao chưa thấy mắt thay đổi vẫn có ý nghĩa khi bác sĩ khám mắt sau giãn đồng tử?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1393,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 1293
+          }
+        ],
+        "idea": "Tổn thương mắt ban đầu thường không có dấu hiệu báo trước"
+      },
+      {
+        "any_of": [
+          {
+            "end": 7319,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 7061
+          }
+        ],
+        "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-015",
+    "kind": "multihop",
+    "question": "Mạch ở võng mạc có thể thay đổi gì trong giai đoạn không tăng sinh, và giãn đồng tử giúp bác sĩ quan sát tổn thương như thế nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3057,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2909
+          }
+        ],
+        "idea": "Mạch có thể yếu, phình hoặc rò trong giai đoạn không tăng sinh"
+      },
+      {
+        "any_of": [
+          {
+            "end": 7319,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 7061
+          }
+        ],
+        "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-016",
+    "kind": "multihop",
+    "question": "So sánh vai trò xử lý ánh sáng của võng mạc với những việc cần vùng hoàng điểm.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 2818,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 2651
+          }
+        ],
+        "idea": "Võng mạc cảm nhận ánh sáng và gửi tín hiệu để não xử lý"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3523,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 3424
+          }
+        ],
+        "idea": "Hoàng điểm cần cho đọc, lái xe và nhận diện khuôn mặt"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-017",
+    "kind": "single",
+    "question": "Điều gì xảy ra với các mạch mới trong bệnh võng mạc đái tháo đường tăng sinh?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3257,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 3058
+          }
+        ],
+        "idea": "Khi bệnh nặng hơn, một số mạch đóng lại và mạch mới mọc"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "retina_progression",
+    "id": "confirm2-018",
+    "kind": "single",
+    "question": "Giãn đồng tử giúp bác sĩ quan sát phần nào của mắt?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 7319,
+            "source_id": "niddk_eye",
+            "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+            "start": 7061
+          }
+        ],
+        "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-019",
+    "kind": "multihop",
+    "question": "Giải thích yếu tố chuyển hóa nào có thể làm hại thần kinh, rồi nêu vùng thường bị ảnh hưởng trong thể ngoại biên.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 618,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 393
+          }
+        ],
+        "idea": "Theo thời gian đường huyết và một số chất béo trong máu cao có thể làm tổn thương thần kinh"
+      },
+      {
+        "any_of": [
+          {
+            "end": 812,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 682
+          }
+        ],
+        "idea": "Thần kinh ngoại biên thường ảnh hưởng bàn chân, chân và đôi khi tay"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-020",
+    "kind": "multihop",
+    "question": "So sánh nơi bị ảnh hưởng ở thể thần kinh ngoại biên với chức năng bị ảnh hưởng ở thể tự chủ.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 812,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 682
+          }
+        ],
+        "idea": "Thần kinh ngoại biên thường ảnh hưởng bàn chân, chân và đôi khi tay"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1132,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 933
+          }
+        ],
+        "idea": "Thần kinh tự chủ điều khiển nội tạng, nhịp tim và huyết áp"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-021",
+    "kind": "multihop",
+    "question": "Thể khu trú và thể đoạn gần khác nhau thế nào về dây thần kinh hoặc vùng cơ thể liên quan?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1319,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 1187
+          }
+        ],
+        "idea": "Thể khu trú thường ảnh hưởng một dây thần kinh"
+      },
+      {
+        "any_of": [
+          {
+            "end": 1662,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 1474
+          }
+        ],
+        "idea": "Thể đoạn gần ảnh hưởng hông, mông hoặc đùi và thường ở một bên"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-022",
+    "kind": "multihop",
+    "question": "Liên hệ tổn thương thần kinh tự chủ với khả năng nhận ra đường huyết thấp và ảnh hưởng khi điều đó xảy ra lúc ngủ.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1186,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 933
+          }
+        ],
+        "idea": "Tổn thương tự chủ có thể gây khó nhận ra đường huyết thấp"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3057,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 2890
+          }
+        ],
+        "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-023",
+    "kind": "single",
+    "question": "Thể thần kinh đoạn gần thường biểu hiện ở hông, mông hoặc đùi theo phân bố nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1662,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 1474
+          }
+        ],
+        "idea": "Thể đoạn gần ảnh hưởng hông, mông hoặc đùi và thường ở một bên"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "nerve_types",
+    "id": "confirm2-024",
+    "kind": "single",
+    "question": "Nguồn dùng đặc điểm nào để mô tả tổn thương thần kinh khu trú?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1319,
+            "source_id": "niddk_neuropathy",
+            "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+            "start": 1187
+          }
+        ],
+        "idea": "Thể khu trú thường ảnh hưởng một dây thần kinh"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-025",
+    "kind": "multihop",
+    "question": "Bác sĩ cần so sánh xét nghiệm đường huyết lúc đói với xét nghiệm ngẫu nhiên khi người bệnh có triệu chứng. Khâu chuẩn bị khác ra sao?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4110,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 3887
+          }
+        ],
+        "idea": "FPG đo tại một thời điểm sau ít nhất tám giờ nhịn ăn"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5430,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5216
+          }
+        ],
+        "idea": "Có triệu chứng thì xét nghiệm glucose huyết tương ngẫu nhiên có thể dùng mà không chờ nhịn ăn"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-026",
+    "kind": "multihop",
+    "question": "A1C và FPG khác nhau thế nào về khoảng thời gian phản ánh đường huyết và việc nhịn ăn?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4432,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 4178
+          }
+        ],
+        "idea": "A1C phản ánh trung bình ba tháng và cho phép ăn uống trước xét nghiệm"
+      },
+      {
+        "any_of": [
+          {
+            "end": 4110,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 3887
+          }
+        ],
+        "idea": "FPG đo tại một thời điểm sau ít nhất tám giờ nhịn ăn"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-027",
+    "kind": "multihop",
+    "question": "So sánh thời điểm lấy mẫu và việc nhịn ăn giữa glucose challenge thai kỳ với OGTT.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5765,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5431
+          }
+        ],
+        "idea": "Sàng lọc glucose thai kỳ lấy mẫu một giờ sau uống glucose và không cần nhịn ăn"
+      },
+      {
+        "any_of": [
+          {
+            "end": 6441,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 6152
+          }
+        ],
+        "idea": "OGTT có bước nhịn ăn và lấy mẫu lần sau hai giờ"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-028",
+    "kind": "multihop",
+    "question": "Vì sao một lần tự đo ở nhà không thay vai trò chẩn đoán của xét nghiệm glucose huyết tương ngẫu nhiên mà bác sĩ chỉ định?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 782,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 597
+          }
+        ],
+        "idea": "Máy đo đường huyết mua dùng tại nhà không thể chẩn đoán đái tháo đường"
+      },
+      {
+        "any_of": [
+          {
+            "end": 5430,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5216
+          }
+        ],
+        "idea": "Có triệu chứng thì xét nghiệm glucose huyết tương ngẫu nhiên có thể dùng mà không chờ nhịn ăn"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-029",
+    "kind": "single",
+    "question": "Máy đo đường huyết tự mua có xác định chẩn đoán đái tháo đường được không?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 782,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 597
+          }
+        ],
+        "idea": "Máy đo đường huyết mua dùng tại nhà không thể chẩn đoán đái tháo đường"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "test_preparation",
+    "id": "confirm2-030",
+    "kind": "single",
+    "question": "Xét nghiệm glucose challenge thai kỳ lấy mẫu bao lâu sau khi uống dung dịch glucose?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 5765,
+            "source_id": "niddk_tests",
+            "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+            "start": 5431
+          }
+        ],
+        "idea": "Sàng lọc glucose thai kỳ lấy mẫu một giờ sau uống glucose và không cần nhịn ăn"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-031",
+    "kind": "multihop",
+    "question": "Nguồn phân biệt hạ đường huyết nặng bằng khả năng tự xử trí ra sao, và glucagon làm gì trong bối cảnh đó?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1485,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 1359
+          }
+        ],
+        "idea": "Hạ đường huyết nặng là mức người bệnh không thể tự xử trí"
+      },
+      {
+        "any_of": [
+          {
+            "end": 8584,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 8381
+          }
+        ],
+        "idea": "Glucagon là hormone làm tăng đường huyết và được dùng trong hạ đường huyết nặng"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-032",
+    "kind": "multihop",
+    "question": "Vì sao người dùng một số thuốc có thể hạ đường huyết, và nguồn nêu theo dõi đường huyết lúc nào quanh buổi vận động?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3832,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 3695
+          }
+        ],
+        "idea": "Insulin và một số thuốc làm tăng insulin có thể hạ đường huyết"
+      },
+      {
+        "any_of": [
+          {
+            "end": 9572,
+            "source_id": "niddk_diet_activity",
+            "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+            "start": 9424
+          }
+        ],
+        "idea": "Hoạt động thể lực thường hạ đường huyết và nguồn nêu theo dõi trước, trong và ngay sau vận động"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-033",
+    "kind": "multihop",
+    "question": "Giải thích vì sao một đợt đường huyết thấp có thể ảnh hưởng giấc ngủ dù người bệnh không nhận ra, và nêu vai trò của insulin trong nguy cơ hạ đường huyết.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3057,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 2890
+          }
+        ],
+        "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+      },
+      {
+        "any_of": [
+          {
+            "end": 3832,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 3695
+          }
+        ],
+        "idea": "Insulin và một số thuốc làm tăng insulin có thể hạ đường huyết"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-034",
+    "kind": "multihop",
+    "question": "So sánh ảnh hưởng của tăng vận động đối với đường huyết với hướng tác dụng của glucagon trong tình huống nặng.",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 4914,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 4745
+          }
+        ],
+        "idea": "Tăng vận động ngoài mức thường ngày có thể hạ đường huyết trong thời gian sau đó"
+      },
+      {
+        "any_of": [
+          {
+            "end": 8584,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 8381
+          }
+        ],
+        "idea": "Glucagon là hormone làm tăng đường huyết và được dùng trong hạ đường huyết nặng"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-035",
+    "kind": "single",
+    "question": "Nguồn định nghĩa hạ đường huyết nặng dựa vào tiêu chí nào?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 1485,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 1359
+          }
+        ],
+        "idea": "Hạ đường huyết nặng là mức người bệnh không thể tự xử trí"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  },
+  {
+    "annotation_origin": "authored_from_document_spans",
+    "expected_action": "grounded_answer",
+    "family": "hypoglycemia_education",
+    "id": "confirm2-036",
+    "kind": "single",
+    "question": "Nguồn nói hạ đường huyết khi ngủ có thể ảnh hưởng gì nếu người bệnh không thức dậy?",
+    "required_evidence": [
+      {
+        "any_of": [
+          {
+            "end": 3057,
+            "source_id": "niddk_hypoglycemia",
+            "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+            "start": 2890
+          }
+        ],
+        "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+      }
+    ],
+    "resolved_question": null,
+    "split": "frozen",
+    "turns": []
+  }
+]

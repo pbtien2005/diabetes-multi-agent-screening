@@ -1,0 +1,15 @@
+{
+  "name": "lifestyle20",
+  "features": 20,
+  "recall": 0.8038517345996571,
+  "precision": 0.31058559706436983,
+  "young_recall": 0.41696750902527074,
+  "young_precision": 0.20515097690941386,
+  "brier": 0.10547654688360385,
+  "constant_brier": 0.12874540730701722,
+  "brier_gain": 0.02326886042341339,
+  "threshold": 0.4973810570498471,
+  "precision_at_80": 0.3121205885379154,
+  "recall_at_40": 0.565756496504419,
+  "locked_threshold": 0.4934983591131057
+}

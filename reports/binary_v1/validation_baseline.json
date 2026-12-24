@@ -1,0 +1,21 @@
+{
+  "ap": 0.15177177177177179,
+  "roc_auc": 0.5,
+  "brier": 0.12874540730701722,
+  "accuracy": 0.8482282282282282,
+  "recall": 0.0,
+  "precision": 0.0,
+  "specificity": 1.0,
+  "flag_rate": 0.0,
+  "false_alarms_per_100": 0.0,
+  "confusion": [
+    [
+      42369,
+      0
+    ],
+    [
+      7581,
+      0
+    ]
+  ]
+}

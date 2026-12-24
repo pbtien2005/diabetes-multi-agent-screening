@@ -1,0 +1,2349 @@
+{
+  "cases": 20,
+  "status": {
+    "complete": 16,
+    "partial": 4,
+    "unavailable": 0
+  },
+  "shown_with_errors": 0,
+  "median_seconds": 14.915,
+  "max_seconds": 23.03,
+  "rows": [
+    {
+      "factors": [
+        "bmi",
+        "inactivity"
+      ],
+      "status": "complete",
+      "seconds": 12.97,
+      "claims": [
+        "Thừa cân và ít vận động là những yếu tố nguy cơ kết hợp gây đái tháo đường típ 2.",
+        "Bạn có thể giảm nguy cơ mắc bệnh bằng cách giảm cân 5‑7 % so với cân nặng hiện tại.",
+        "Bạn nên hoạt động thể lực ít nhất 30 phút, 5 ngày mỗi tuần.",
+        "Tăng hoạt động thể lực là điều bạn có thể thay đổi, vì nguồn cho thấy việc này có thể làm giảm đáng kể nguy cơ mắc đái tháo đường típ 2."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "kcb_vi_activity_prevention:0:7a4aad630dcea359"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 6,
+        "max_calls": 12,
+        "seconds": 12.969325699959882,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1874,
+            "output_tokens": 527,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 1.1445783000672236
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12474589992780238,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3267,
+            "output_tokens": 1029,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.036777999950573
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12693270004820079,
+            "recovered": true
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4168,
+            "output_tokens": 1300,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.935700900037773
+          },
+          {
+            "call": 6,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1568,
+            "output_tokens": 194,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.5935099000344053
+          }
+        ],
+        "input_tokens": 10877,
+        "output_tokens": 3050
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "smoking"
+      ],
+      "status": "complete",
+      "seconds": 9.84,
+      "claims": [
+        "Thừa cân và hút thuốc đều làm tăng nguy cơ đái tháo đường típ 2.",
+        "Bạn có thể ngăn ngừa hoặc trì hoãn đái tháo đường típ 2 bằng cách giảm 5‑7 % cân nặng ban đầu.",
+        "Bạn có thể giữ cân nặng bình thường và ngừng hút thuốc lá, vì đây là những cách giúp phòng ngừa hoặc trì hoãn đái tháo đường típ 2."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "mlp_genetics_type2:4152:09269b012168da98"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 6,
+        "max_calls": 12,
+        "seconds": 9.835661899996921,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1810,
+            "output_tokens": 679,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "normalized_edits": 5,
+            "seconds": 1.2316809999756515
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.17188560008071363,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3079,
+            "output_tokens": 815,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.088225100073032
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.17014910001307726,
+            "recovered": true
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3869,
+            "output_tokens": 676,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.7510536999907345
+          },
+          {
+            "call": 6,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1452,
+            "output_tokens": 137,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.41686299990396947
+          }
+        ],
+        "input_tokens": 10210,
+        "output_tokens": 2307
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "hypertension"
+      ],
+      "status": "partial",
+      "seconds": 6.14,
+      "claims": [
+        "Thừa cân và tăng huyết áp là các yếu tố nguy cơ gây đái tháo đường típ 2.",
+        "Bạn có thể ngăn ngừa hoặc hoãn đái tháo đường típ 2 bằng cách giảm 5‑7 % cân nặng ban đầu."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 1,
+        "errors": [
+          "semantic_support_rejected"
+        ]
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 6.139790199929848,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1700,
+            "output_tokens": 550,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "normalized_edits": 4,
+            "seconds": 0.9665630999952555
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13630909996572882,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 2767,
+            "output_tokens": 722,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.093677400029264
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1899,
+            "output_tokens": 516,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "normalized_edits": 1,
+            "seconds": 0.9371784999966621
+          }
+        ],
+        "input_tokens": 6366,
+        "output_tokens": 1788
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "cholesterol"
+      ],
+      "status": "complete",
+      "seconds": 18.42,
+      "claims": [
+        "Thừa cân là một yếu tố nguy cơ của đái tháo đường típ 2, và bạn có thể giảm nguy cơ này bằng cách giảm cân rồi giữ cân nặng ổn định.",
+        "Cholesterol cao có thể được hạ xuống bằng các bước cụ thể, nên đây là yếu tố bạn có thể thay đổi cùng với cân nặng.",
+        "Nguồn cho biết bạn có thể phòng hoặc trì hoãn đái tháo đường típ 2 bằng cách giảm khoảng 5 đến 7 phần trăm cân nặng ban đầu."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "mlp_cholesterol:1506:d5abe82d08c6f0a0"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 18.418031400069594,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12708830006886274,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3509,
+            "output_tokens": 2274,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 10.330065099988133
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1342818000121042,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3008,
+            "output_tokens": 733,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.4351498000323772
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12725829996634275,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3916,
+            "output_tokens": 853,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.89784290001262
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1462,
+            "output_tokens": 127,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.3599349999567494
+          }
+        ],
+        "input_tokens": 11895,
+        "output_tokens": 3987
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "family"
+      ],
+      "status": "complete",
+      "seconds": 11.19,
+      "claims": [
+        "Thừa cân và tiền sử gia đình có đái tháo đường là các yếu tố nguy cơ kết hợp gây đái tháo đường típ 2.",
+        "Bạn có thể thay đổi cân nặng, vì giữ cân nặng khỏe mạnh giúp tránh một số yếu tố nguy cơ.",
+        "Bước đầu tiên bạn có thể thử là giảm 5 đến 7 phần trăm cân nặng hiện tại và giữ cân nặng đó."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_risk:100:9133afd155289a6a"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 11.191406700061634,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1392713999375701,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3344,
+            "output_tokens": 1421,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 8.00566909997724
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12490010005421937,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 2927,
+            "output_tokens": 647,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.9188686000416055
+          }
+        ],
+        "input_tokens": 6271,
+        "output_tokens": 2068
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "gestational"
+      ],
+      "status": "complete",
+      "seconds": 18.86,
+      "claims": [
+        "Thừa cân và tiền sử đái tháo đường thai kỳ là hai yếu tố nguy cơ có thể kết hợp với nhau, làm tăng nguy cơ đái tháo đường típ 2 của bạn.",
+        "Giảm khoảng 5 đến 7 phần trăm cân nặng hiện tại có thể giúp bạn phòng hoặc trì hoãn đái tháo đường.",
+        "Dù đái tháo đường thai kỳ đã hết, bạn vẫn có nguy cơ cao hơn bị đái tháo đường típ 2 trong vòng 5 đến 10 năm sau.",
+        "Cân nặng là yếu tố bạn có thể thay đổi, và việc giữ cân nặng sau khi giảm là điều quan trọng."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "niddk_prevention:3525:2fef1516e7a1a8f1"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 8,
+        "max_calls": 12,
+        "seconds": 18.85589120001532,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12618190003558993,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3511,
+            "output_tokens": 1564,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 6.372431399999186
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12532059999648482,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3229,
+            "output_tokens": 909,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.1551459999755025
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1264338999753818,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4196,
+            "output_tokens": 1105,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.105850200052373
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12502329994458705,
+            "recovered": true
+          },
+          {
+            "call": 8,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 2919,
+            "output_tokens": 532,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.7140033000614494
+          }
+        ],
+        "input_tokens": 13855,
+        "output_tokens": 4110
+      }
+    },
+    {
+      "factors": [
+        "inactivity",
+        "smoking"
+      ],
+      "status": "complete",
+      "seconds": 9.94,
+      "claims": [
+        "Ít vận động và hút thuốc đều là lối sống làm tăng nguy cơ mắc đái tháo đường típ 2.",
+        "Bạn có thể thay đổi cả hai yếu tố này bằng cách tăng hoạt động thể lực đều đặn và tránh sử dụng thuốc lá, vì những thói quen này giúp phòng ngừa hoặc trì hoãn khởi phát bệnh.",
+        "Bước đầu tiên hợp lý là bắt đầu chậm và tăng dần mức độ hoạt động thể lực để đạt mục tiêu."
+      ],
+      "citations": [
+        [
+          "mlp_genetics_type2:4152:09269b012168da98"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 9.941313299932517,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.7155644999584183,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3612,
+            "output_tokens": 1340,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 6.07464699994307
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13640299998223782,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3143,
+            "output_tokens": 676,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.0113724000984803
+          }
+        ],
+        "input_tokens": 6755,
+        "output_tokens": 2016
+      }
+    },
+    {
+      "factors": [
+        "inactivity",
+        "age"
+      ],
+      "status": "complete",
+      "seconds": 10.15,
+      "claims": [
+        "Tuổi cao và ít vận động là hai yếu tố nguy cơ có thể kết hợp với nhau làm tăng nguy cơ đái tháo đường típ 2, và nguy cơ thường tăng khi tuổi lớn hơn.",
+        "Bạn có thể thay đổi mức độ vận động của mình; tăng hoạt động thể chất là một thay đổi hành vi có thể làm giảm đáng kể nguy cơ đái tháo đường típ 2.",
+        "Bạn nên bắt đầu chậm rồi tăng dần để đạt ít nhất 30 phút hoạt động thể chất, 5 ngày mỗi tuần."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "niddk_risk:546:4106a952bd27bd06"
+        ],
+        [
+          "kcb_vi_activity_prevention:0:7a4aad630dcea359"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 10.15142010001,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13009159988723695,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3474,
+            "output_tokens": 1480,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 6.260486999992281
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1255423000548035,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3229,
+            "output_tokens": 708,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.6321822999743745
+          }
+        ],
+        "input_tokens": 6703,
+        "output_tokens": 2188
+      }
+    },
+    {
+      "factors": [
+        "inactivity",
+        "hypertension"
+      ],
+      "status": "complete",
+      "seconds": 10.16,
+      "claims": [
+        "Ít vận động và tăng huyết áp đều nằm trong nhóm các yếu tố nguy cơ kết hợp gây đái tháo đường típ 2.",
+        "Bạn có thể thay đổi mức vận động của mình, vì tăng hoạt động thể lực là một thay đổi hành vi có thể làm giảm đáng kể nguy cơ đái tháo đường típ 2. Mục tiêu tham khảo là ít nhất 30 phút vận động 5 ngày mỗi tuần.",
+        "Bạn nên bắt đầu chậm rồi tăng dần mức vận động để đạt mục tiêu."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "kcb_vi_activity_prevention:0:7a4aad630dcea359",
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 10.156418500002474,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.22589160001371056,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3460,
+            "output_tokens": 1307,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.989261399954557
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12896729994099587,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3147,
+            "output_tokens": 797,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.8088867999613285
+          }
+        ],
+        "input_tokens": 6607,
+        "output_tokens": 2104
+      }
+    },
+    {
+      "factors": [
+        "smoking",
+        "cholesterol",
+        "heart"
+      ],
+      "status": "complete",
+      "seconds": 20.66,
+      "claims": [
+        "Hút thuốc, cholesterol cao và bệnh tim mạch đều được nêu là yếu tố liên quan đến nguy cơ đái tháo đường típ 2.",
+        "Bạn có thể thay đổi việc hút thuốc; tránh thuốc lá giúp phòng ngừa hoặc trì hoãn khởi phát típ 2.",
+        "Nếu bạn có cholesterol cao, bạn có thể thực hiện các bước để giảm cholesterol, và đây là một thay đổi bạn có thể chủ động làm."
+      ],
+      "citations": [
+        [
+          "mlp_genetics_type2:4152:09269b012168da98",
+          "mlp_a1c_test:2360:534fc6b93e69f221",
+          "who_hearts_d_pdf:0:dc918db58d4b42f3"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0"
+        ],
+        [
+          "mlp_cholesterol:1506:d5abe82d08c6f0a0"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 20.658530599903315,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12607640004716814,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3362,
+            "output_tokens": 2747,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 11.827934099943377
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12443669990170747,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3162,
+            "output_tokens": 650,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.105645200004801
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1264385998947546,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3807,
+            "output_tokens": 1040,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.818916799966246
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1414,
+            "output_tokens": 160,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.5236862000310794
+          }
+        ],
+        "input_tokens": 11745,
+        "output_tokens": 4597
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "age",
+        "family"
+      ],
+      "status": "partial",
+      "seconds": 17.42,
+      "claims": [
+        "Thừa cân, tuổi cao và tiền sử gia đình có đái tháo đường là các yếu tố nguy cơ kết hợp gây đái tháo đường típ 2 đối với bạn.",
+        "Bạn có thể bắt đầu bằng việc giảm 5 đến 7 phần trăm cân nặng ban đầu, điều này có thể giúp phòng ngừa hoặc trì hoãn đái tháo đường."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "partially_supported",
+        "dropped_claims": 1,
+        "errors": [
+          "semantic_support_rejected"
+        ]
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 17.418221100000665,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1795,
+            "output_tokens": 626,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "normalized_edits": 1,
+            "seconds": 1.0343241998925805
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1256522999610752,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3043,
+            "output_tokens": 1051,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.861778800026514
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12475550000090152,
+            "recovered": true
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4192,
+            "output_tokens": 1534,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 6.733973399968818
+          },
+          {
+            "call": 6,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.17735290003474802,
+            "recovered": true
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3098,
+            "output_tokens": 940,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.355502400081605
+          }
+        ],
+        "input_tokens": 12128,
+        "output_tokens": 4151
+      }
+    },
+    {
+      "factors": [
+        "smoking",
+        "age",
+        "kidney"
+      ],
+      "status": "complete",
+      "seconds": 17.07,
+      "claims": [
+        "Hút thuốc và tuổi cao làm tăng nguy cơ đái tháo đường típ 2, còn đái tháo đường có thể gây biến chứng cho thận.",
+        "Bạn có thể giảm nguy cơ bằng cách ngừng hút thuốc, duy trì chế độ ăn lành mạnh và tập thể dục thường xuyên."
+      ],
+      "citations": [
+        [
+          "mlp_genetics_type2:4152:09269b012168da98",
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "bvnt_screening_day:0:a50f64d64570dc62"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 17.070266399998218,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1706,
+            "output_tokens": 663,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 1.0805956000695005
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12606589996721596,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3116,
+            "output_tokens": 653,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.08322919998318
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12790800002403557,
+            "recovered": true
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3946,
+            "output_tokens": 1854,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 8.223286799970083
+          },
+          {
+            "call": 6,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.20628279994707555,
+            "recovered": true
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 2753,
+            "output_tokens": 557,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.218563200091012
+          }
+        ],
+        "input_tokens": 11521,
+        "output_tokens": 3727
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "above_normal"
+      ],
+      "status": "complete",
+      "seconds": 17.13,
+      "claims": [
+        "Đường huyết cao hơn bình thường làm tăng nguy cơ mắc đái tháo đường típ 2 trong tương lai.",
+        "Thừa cân là một yếu tố nguy cơ kết hợp gây đái tháo đường típ 2, nên giảm cân nặng dư thừa là điều bạn có thể thay đổi. Giảm 5 đến 7% cân nặng ban đầu có thể giúp phòng ngừa hoặc trì hoãn bệnh.",
+        "Bạn nên bắt đầu bằng việc giữ mức cân nặng đã giảm được lâu dài, không chỉ giảm tạm thời."
+      ],
+      "citations": [
+        [
+          "niddk_overview:2175:ee36dddfef9f7410"
+        ],
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 17.129716599942185,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1908566999481991,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3407,
+            "output_tokens": 1638,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 7.422047500032932
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12573520001024008,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3070,
+            "output_tokens": 745,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.700580200063996
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.3331316999392584,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3854,
+            "output_tokens": 947,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.635475100018084
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1393,
+            "output_tokens": 170,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.7167657000245526
+          }
+        ],
+        "input_tokens": 11724,
+        "output_tokens": 3500
+      }
+    },
+    {
+      "factors": [
+        "inactivity",
+        "above_normal",
+        "family"
+      ],
+      "status": "complete",
+      "seconds": 15.72,
+      "claims": [
+        "Bạn đang ít vận động, và đường huyết từng cao hơn bình thường; cả hai đều làm tăng nguy cơ mắc đái tháo đường típ 2 trong tương lai.",
+        "Bạn có người thân mắc đái tháo đường, và tiền sử gia đình là một yếu tố nguy cơ kết hợp gây đái tháo đường típ 2.",
+        "Bạn có thể thay đổi hoạt động thể lực: mục tiêu là ít nhất 30 phút, 5 ngày mỗi tuần, và nên bắt đầu từ từ rồi tăng dần."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "niddk_overview:2175:ee36dddfef9f7410"
+        ],
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 8,
+        "max_calls": 12,
+        "seconds": 15.720214299974032,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13158090005163103,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3655,
+            "output_tokens": 467,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.5247818999923766
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13530100008938462,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3258,
+            "output_tokens": 751,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.7115534000331536
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.23878839996177703,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4274,
+            "output_tokens": 1106,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.395377499982715
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12974350003059953,
+            "recovered": true
+          },
+          {
+            "call": 8,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3037,
+            "output_tokens": 698,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.4473384999437258
+          }
+        ],
+        "input_tokens": 14224,
+        "output_tokens": 3022
+      }
+    },
+    {
+      "factors": [
+        "smoking",
+        "hypertension",
+        "age"
+      ],
+      "status": "partial",
+      "seconds": 8.44,
+      "claims": [
+        "Hút thuốc, tăng huyết áp và tuổi cao đều làm tăng nguy cơ đái tháo đường típ 2.",
+        "Bạn có thể giảm nguy cơ bằng cách ngừng hút thuốc, ăn uống lành mạnh và tăng hoạt động thể lực."
+      ],
+      "citations": [
+        [
+          "mlp_genetics_type2:4152:09269b012168da98",
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0",
+          "mlp_genetics_type2:4152:09269b012168da98"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 1,
+        "errors": [
+          "semantic_support_rejected"
+        ]
+      },
+      "usage": {
+        "calls": 5,
+        "max_calls": 12,
+        "seconds": 8.436219199909829,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 1747,
+            "output_tokens": 706,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 1.0268291999818757
+          },
+          {
+            "call": 2,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1275832001119852,
+            "recovered": true
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3103,
+            "output_tokens": 539,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.7071415000827983
+          },
+          {
+            "call": 4,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.3972430999856442,
+            "recovered": true
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3686,
+            "output_tokens": 733,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.1717315999558195
+          }
+        ],
+        "input_tokens": 8536,
+        "output_tokens": 1978
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "inactivity",
+        "gestational"
+      ],
+      "status": "complete",
+      "seconds": 6.12,
+      "claims": [
+        "Thừa cân, ít vận động và tiền sử đái tháo đường thai kỳ là các yếu tố nguy cơ có thể kết hợp với nhau làm tăng nguy cơ đái tháo đường típ 2.",
+        "Bạn có thể giảm nguy cơ bằng cách giảm 5 đến 7 phần trăm cân nặng ban đầu và giữ cân nặng ổn định.",
+        "Bạn nên bắt đầu bằng việc tập thể dục ở mức nhẹ rồi tăng dần, với mục tiêu ít nhất 30 phút mỗi ngày, 5 ngày mỗi tuần."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 4,
+        "max_calls": 12,
+        "seconds": 6.116790400003083,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12578760005999357,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3838,
+            "output_tokens": 550,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.508346199989319
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.1716654000338167,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3509,
+            "output_tokens": 731,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.3080362000036985
+          }
+        ],
+        "input_tokens": 7347,
+        "output_tokens": 1281
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "inactivity",
+        "smoking",
+        "cholesterol"
+      ],
+      "status": "partial",
+      "seconds": 22.29,
+      "claims": [
+        "Thừa cân và ít vận động đều là yếu tố nguy cơ của đái tháo đường típ 2, và hút thuốc cũng được nêu là yếu tố làm tăng nguy cơ này.",
+        "Bạn có thể bắt đầu bằng cách tập thể dục nhẹ rồi tăng dần đến mục tiêu 30 phút mỗi lần, 5 ngày mỗi tuần.",
+        "Bạn có thể giảm nguy cơ bằng cách giảm cân, tránh thuốc lá và tăng hoạt động thể lực, vì đây là những cách được khuyến cáo để phòng ngừa hoặc trì hoãn đái tháo đường típ 2."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "mlp_genetics_type2:4152:09269b012168da98"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0",
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "partially_supported",
+        "dropped_claims": 1,
+        "errors": [
+          "semantic_support_rejected"
+        ]
+      },
+      "usage": {
+        "calls": 8,
+        "max_calls": 12,
+        "seconds": 22.289048199891113,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.6075436000246555,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4042,
+            "output_tokens": 575,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.6673745000734925
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12399059999734163,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3714,
+            "output_tokens": 890,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.3353265998885036
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.21794880006927997,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4824,
+            "output_tokens": 2256,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 9.867706999997608
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13606609997805208,
+            "recovered": true
+          },
+          {
+            "call": 8,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3645,
+            "output_tokens": 907,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.327123799943365
+          }
+        ],
+        "input_tokens": 16225,
+        "output_tokens": 4628
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "hypertension",
+        "cholesterol",
+        "age"
+      ],
+      "status": "complete",
+      "seconds": 23.03,
+      "claims": [
+        "Thừa cân, tăng huyết áp, cholesterol cao và tuổi cao đều được nêu là yếu tố nguy cơ đái tháo đường típ 2, và nguy cơ tăng theo tuổi.",
+        "Bạn có thể giảm 5 đến 7% cân nặng ban đầu để giúp ngăn ngừa hoặc trì hoãn đái tháo đường típ 2.",
+        "Nếu cholesterol cao, bạn có thể thực hiện các bước để giảm cholesterol."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9",
+          "mlp_a1c_test:2360:534fc6b93e69f221",
+          "niddk_risk:546:4106a952bd27bd06"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "mlp_cholesterol:1506:d5abe82d08c6f0a0"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 8,
+        "max_calls": 12,
+        "seconds": 23.031185399973765,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12593600002583116,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3610,
+            "output_tokens": 2191,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 9.559435899951495
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12218639999628067,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3287,
+            "output_tokens": 924,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 4.458729700068943
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12794069992378354,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4316,
+            "output_tokens": 1172,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 5.855898100067861
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13699200004339218,
+            "recovered": true
+          },
+          {
+            "call": 8,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 2891,
+            "output_tokens": 495,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.638995400047861
+          }
+        ],
+        "input_tokens": 14104,
+        "output_tokens": 4782
+      }
+    },
+    {
+      "factors": [
+        "inactivity",
+        "hypertension",
+        "heart",
+        "age",
+        "kidney"
+      ],
+      "status": "complete",
+      "seconds": 14.11,
+      "claims": [
+        "Bệnh tim mạch và tuổi cao là các yếu tố nguy cơ liên quan đến đái tháo đường típ 2.",
+        "Ít vận động là yếu tố bạn có thể thay đổi, và tăng hoạt động thể lực giúp giảm nguy cơ típ 2.",
+        "Bạn nên bắt đầu bằng cách vận động nhẹ rồi tăng dần cho đến khi đạt mục tiêu."
+      ],
+      "citations": [
+        [
+          "who_hearts_d_pdf:0:dc918db58d4b42f3",
+          "niddk_risk:546:4106a952bd27bd06"
+        ],
+        [
+          "kcb_vi_activity_prevention:0:7a4aad630dcea359",
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 14.107224600040354,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13821380003355443,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3817,
+            "output_tokens": 1548,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 7.069756399956532
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12642870005220175,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3544,
+            "output_tokens": 752,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.615948799997568
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 2263,
+            "output_tokens": 817,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "normalized_edits": 5,
+            "seconds": 1.2518667000113055
+          },
+          {
+            "call": 6,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12730349996127188,
+            "recovered": true
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3079,
+            "output_tokens": 290,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 1.7710771999554709
+          }
+        ],
+        "input_tokens": 12703,
+        "output_tokens": 3407
+      }
+    },
+    {
+      "factors": [
+        "bmi",
+        "inactivity",
+        "smoking",
+        "hypertension",
+        "cholesterol",
+        "age",
+        "family"
+      ],
+      "status": "complete",
+      "seconds": 16.41,
+      "claims": [
+        "Thừa cân, ít vận động, tăng huyết áp và tuổi cao là các yếu tố nguy cơ kết hợp gây đái tháo đường típ 2.",
+        "Cholesterol cao và hút thuốc cũng là các yếu tố làm tăng nguy cơ đái tháo đường típ 2.",
+        "Bạn có thể bắt đầu bằng việc vận động ít nhất 30 phút, 5 ngày mỗi tuần, rồi tăng dần cường độ để đạt mục tiêu.",
+        "Bạn có thể giảm nguy cơ bằng cách giữ cân nặng hợp lý và vận động thể lực thường xuyên; tránh thuốc lá cũng góp phần phòng ngừa típ 2."
+      ],
+      "citations": [
+        [
+          "kcb_vi_risk:324:4c00f297f3adbac9"
+        ],
+        [
+          "mlp_a1c_test:2360:534fc6b93e69f221",
+          "mlp_genetics_type2:4152:09269b012168da98"
+        ],
+        [
+          "niddk_prevention:1134:688625822e1511a5"
+        ],
+        [
+          "who_diabetes:0:26146be3892ef8d0"
+        ]
+      ],
+      "errors": [],
+      "verification": {
+        "numeric_contract": true,
+        "citation_ids_valid": true,
+        "claim_support": "llm_verified",
+        "semantic_llm_verification": "supported",
+        "dropped_claims": 0,
+        "errors": []
+      },
+      "usage": {
+        "calls": 7,
+        "max_calls": 12,
+        "seconds": 16.406732099945657,
+        "events": [
+          {
+            "call": 1,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13881489995401353,
+            "recovered": true
+          },
+          {
+            "call": 2,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4236,
+            "output_tokens": 427,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 2.130468999966979
+          },
+          {
+            "call": 3,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.12872509995941073,
+            "recovered": true
+          },
+          {
+            "call": 4,
+            "role": "VerificationAgent",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 3633,
+            "output_tokens": 820,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 3.9236023999983445
+          },
+          {
+            "call": 5,
+            "role": "SummaryWriter",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "failed",
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "thought_tokens": 0,
+            "http_status": 429,
+            "failure_kind": "quota",
+            "seconds": 0.13061969995032996,
+            "recovered": true
+          },
+          {
+            "call": 6,
+            "role": "SummaryWriter",
+            "requested_model": "claude-haiku-5-5",
+            "status": "completed",
+            "input_tokens": 4834,
+            "output_tokens": 2111,
+            "thought_tokens": 0,
+            "returned_model": "claude-haiku-5-5",
+            "seconds": 9.034868799964897
+          },
+          {
+            "call": 7,
+            "role": "VerificationAgent",
+            "requested_model": "openai/gpt-oss-120b",
+            "status": "completed",
+            "input_tokens": 2172,
+            "output_tokens": 374,
+            "thought_tokens": 0,
+            "returned_model": "openai/gpt-oss-120b",
+            "seconds": 0.9126825999701396
+          }
+        ],
+        "input_tokens": 14875,
+        "output_tokens": 3732
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "outer_fold": 4,
+  "fit_states": [
+    2,
+    5,
+    9,
+    10,
+    12,
+    13,
+    15,
+    17,
+    18,
+    20,
+    22,
+    23,
+    24,
+    26,
+    29,
+    34,
+    35,
+    37,
+    38,
+    39,
+    45,
+    48,
+    50,
+    53,
+    54,
+    56,
+    66,
+    72
+  ],
+  "held_states": [
+    11,
+    19,
+    33,
+    41,
+    42,
+    49,
+    51,
+    55
+  ],
+  "fit_rows": 653668,
+  "held2025_rows": 51873,
+  "calibration_rows": 200495,
+  "calibration_years": [
+    2025
+  ],
+  "winner": {
+    "config": {
+      "id": "catboost_d6",
+      "family": "catboost",
+      "depth": 6
+    },
+    "threshold": 0.5127118440889572,
+    "precision": 0.3060532013218034,
+    "recall": 0.8001919957628522,
+    "ap": 0.4225840097721497
+  },
+  "best_per_family": {
+    "lr": "lr_c1",
+    "hgb": "hgb_l31",
+    "catboost": "catboost_d6",
+    "mlp": "mlp_128_64"
+  },
+  "inner_selection": [
+    {
+      "config": {
+        "id": "lr_c0.1",
+        "family": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.48388152443318594,
+      "precision": 0.30085014749996886,
+      "recall": 0.8000926876096528,
+      "ap": 0.4045857953960777
+    },
+    {
+      "config": {
+        "id": "lr_c1",
+        "family": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.4838122250807365,
+      "precision": 0.3008900230285679,
+      "recall": 0.800158893045119,
+      "ap": 0.40460865639649246
+    },
+    {
+      "config": {
+        "id": "hgb_l31",
+        "family": "hgb",
+        "leaves": 31
+      },
+      "threshold": 0.5122008139451336,
+      "precision": 0.30556960105172676,
+      "recall": 0.8001919957628522,
+      "ap": 0.42065950597052926
+    },
+    {
+      "config": {
+        "id": "hgb_l63",
+        "family": "hgb",
+        "leaves": 63
+      },
+      "threshold": 0.5101022140782722,
+      "precision": 0.3048698964469054,
+      "recall": 0.8001257903273858,
+      "ap": 0.42075195023604745
+    },
+    {
+      "config": {
+        "id": "catboost_d4",
+        "family": "catboost",
+        "depth": 4
+      },
+      "threshold": 0.5107442697226526,
+      "precision": 0.30572281536204016,
+      "recall": 0.8000264821741865,
+      "ap": 0.4221148519747591
+    },
+    {
+      "config": {
+        "id": "catboost_d6",
+        "family": "catboost",
+        "depth": 6
+      },
+      "threshold": 0.5127118440889572,
+      "precision": 0.3060532013218034,
+      "recall": 0.8001919957628522,
+      "ap": 0.4225840097721497
+    },
+    {
+      "config": {
+        "id": "mlp_64_32",
+        "family": "mlp",
+        "hidden": [
+          64,
+          32
+        ]
+      },
+      "threshold": 0.5158295631408691,
+      "precision": 0.3041344774654621,
+      "recall": 0.800158893045119,
+      "ap": 0.41985186489141274
+    },
+    {
+      "config": {
+        "id": "mlp_128_64",
+        "family": "mlp",
+        "hidden": [
+          128,
+          64
+        ]
+      },
+      "threshold": 0.5150962471961975,
+      "precision": 0.3044020404307576,
+      "recall": 0.8000264821741865,
+      "ap": 0.4206739547544894
+    }
+  ]
+}

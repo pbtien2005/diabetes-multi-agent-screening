@@ -1,0 +1,539 @@
+{
+  "annotation_status": "authored_question_pairs_pending_clinical_review",
+  "gemini": "gemini-3.1-flash-lite",
+  "implementation_hashes": {
+    "experiments/evaluate_rag_v2.py": "393c154911e4b6b31eef94ab3ff84e25f2d5ae4d69d5318fd338856b6bb140a1",
+    "src/agents/workflow.py": "6b7dcbc34f4a49d824b2a2b97faf0f7053e8e97d24ba5d7ef13e9e91e59e4061",
+    "src/retrieval/retrieval_v2.py": "63db7996501a665e72a0e103be9f6cf5be7f44d1e5cfcebd1c9b8e542de815f4",
+    "src/service.py": "427776ba2b32782dfa4554faf0f0b976a45e758384f0b5d5c04e3ade79c5211c"
+  },
+  "requested_cases": 6,
+  "rerank_limit": null,
+  "retrieval_conversation_scope": "Resolved questions for retrieval-only. Live invokes actual follow-up routing.",
+  "split": "frozen",
+  "split_cases": 20,
+  "status": "complete",
+  "strategies": {
+    "hybrid_kg": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:1313:c833bbdd5d8f0fd3",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-011",
+          "kind": "multihop",
+          "live": {
+            "all_cited": false,
+            "answer_seconds": 5.441637800002354,
+            "answer_status": "complete",
+            "citations": [
+              "niddk_kidney:1313:c833bbdd5d8f0fd3",
+              "niddk_kidney:2446:fb495854a91334aa",
+              "niddk_kidney:474:bdccb29f08faa675"
+            ],
+            "claims": 3,
+            "conversation_seconds": 5.441669499996351,
+            "exact_quote_check": false,
+            "llm_usage": {
+              "calls": 2,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 1666,
+                  "output_tokens": 444,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.924025400003302,
+                  "status": "completed",
+                  "thought_tokens": 115
+                },
+                {
+                  "call": 2,
+                  "input_tokens": 2035,
+                  "output_tokens": 200,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 2.3822518000088166,
+                  "status": "completed",
+                  "thought_tokens": 108
+                }
+              ],
+              "input_tokens": 3701,
+              "max_calls": 6,
+              "output_tokens": 644,
+              "seconds": 5.4391808999935165
+            },
+            "semantic_verification": "supported",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11408099999243859
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-012",
+          "kind": "multihop",
+          "live": {
+            "all_cited": true,
+            "answer_seconds": 5.458623800004716,
+            "answer_status": "complete",
+            "citations": [
+              "niddk_kidney:1439:cb6f2b92008b62da",
+              "niddk_kidney:2446:fb495854a91334aa"
+            ],
+            "claims": 3,
+            "conversation_seconds": 5.458656100003282,
+            "exact_quote_check": false,
+            "llm_usage": {
+              "calls": 2,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 1809,
+                  "output_tokens": 444,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 3.3329582000005757,
+                  "status": "completed",
+                  "thought_tokens": 130
+                },
+                {
+                  "call": 2,
+                  "input_tokens": 2187,
+                  "output_tokens": 181,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 1.989468100000522,
+                  "status": "completed",
+                  "thought_tokens": 140
+                }
+              ],
+              "input_tokens": 3996,
+              "max_calls": 6,
+              "output_tokens": 625,
+              "seconds": 5.456800500003737
+            },
+            "semantic_verification": "supported",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12371169999823906
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-013",
+          "kind": "multihop",
+          "live": {
+            "all_cited": true,
+            "answer_seconds": 5.047795899998164,
+            "answer_status": "partial",
+            "citations": [
+              "niddk_complications:878:23b50bcfb6a5c5d7",
+              "niddk_kidney:4163:b53507880b222cfc",
+              "who_vi_diabetes:0:45b68f96168bf370"
+            ],
+            "claims": 4,
+            "conversation_seconds": 5.047855700002401,
+            "exact_quote_check": true,
+            "llm_usage": {
+              "calls": 2,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 2110,
+                  "output_tokens": 327,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.3361576000024797,
+                  "status": "completed",
+                  "thought_tokens": 130
+                },
+                {
+                  "call": 2,
+                  "input_tokens": 2118,
+                  "output_tokens": 321,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.4970201999967685,
+                  "status": "completed",
+                  "thought_tokens": 102
+                }
+              ],
+              "input_tokens": 4228,
+              "max_calls": 6,
+              "output_tokens": 648,
+              "seconds": 5.045958400005475
+            },
+            "semantic_verification": "not_run",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.1774377999972785
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_heart:5771:87db2753bfad3854"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-014",
+          "kind": "multihop",
+          "live": {
+            "all_cited": false,
+            "answer_seconds": 4.895728800009238,
+            "answer_status": "complete",
+            "citations": [
+              "niddk_heart:5771:87db2753bfad3854",
+              "niddk_kidney:1439:cb6f2b92008b62da"
+            ],
+            "claims": 2,
+            "conversation_seconds": 4.895762900006957,
+            "exact_quote_check": true,
+            "llm_usage": {
+              "calls": 2,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 1737,
+                  "output_tokens": 299,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.682835600004182,
+                  "status": "completed",
+                  "thought_tokens": 127
+                },
+                {
+                  "call": 2,
+                  "input_tokens": 1975,
+                  "output_tokens": 200,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 2.0409662000020035,
+                  "status": "completed",
+                  "thought_tokens": 107
+                }
+              ],
+              "input_tokens": 3712,
+              "max_calls": 6,
+              "output_tokens": 499,
+              "seconds": 4.89332750000176
+            },
+            "semantic_verification": "supported",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.1627026000060141
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_kidney:1747:7c0f99cf29c45515"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-015",
+          "kind": "multihop",
+          "live": {
+            "all_cited": false,
+            "answer_seconds": 10.487807400000747,
+            "answer_status": "complete",
+            "citations": [
+              "niddk_kidney:1439:cb6f2b92008b62da",
+              "who_vi_diabetes:0:45b68f96168bf370",
+              "who_vi_diabetes:1654:f7e8b26834a6eed3"
+            ],
+            "claims": 3,
+            "conversation_seconds": 10.48784629999136,
+            "exact_quote_check": true,
+            "llm_usage": {
+              "calls": 4,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 1943,
+                  "output_tokens": 448,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 3.0935584000108065,
+                  "status": "completed",
+                  "thought_tokens": 113
+                },
+                {
+                  "call": 2,
+                  "failure_kind": "invalid_response",
+                  "input_tokens": 2290,
+                  "output_tokens": 250,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 2.456354800000554,
+                  "status": "failed",
+                  "thought_tokens": 144
+                },
+                {
+                  "call": 3,
+                  "input_tokens": 1949,
+                  "output_tokens": 408,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.9795926000078907,
+                  "status": "completed",
+                  "thought_tokens": 82
+                },
+                {
+                  "call": 4,
+                  "input_tokens": 2285,
+                  "output_tokens": 195,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 1.8361456999991788,
+                  "status": "completed",
+                  "thought_tokens": 132
+                }
+              ],
+              "input_tokens": 8467,
+              "max_calls": 6,
+              "output_tokens": 1301,
+              "seconds": 10.485648199988646
+            },
+            "semantic_verification": "supported",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10929860000032932
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:4193:0c56a05f55dc8c3e"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-016",
+          "kind": "multihop",
+          "live": {
+            "all_cited": false,
+            "answer_seconds": 7.71775450000132,
+            "answer_status": "complete",
+            "citations": [
+              "niddk_eye:1512:183ce3294123cae6",
+              "niddk_eye:3827:f6cc97ef53a9c554",
+              "niddk_eye:4193:0c56a05f55dc8c3e",
+              "who_vi_diabetes:1654:f7e8b26834a6eed3"
+            ],
+            "claims": 4,
+            "conversation_seconds": 7.717787000001408,
+            "exact_quote_check": true,
+            "llm_usage": {
+              "calls": 3,
+              "events": [
+                {
+                  "call": 1,
+                  "input_tokens": 1709,
+                  "output_tokens": 591,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.964146400001482,
+                  "status": "completed",
+                  "thought_tokens": 110
+                },
+                {
+                  "call": 2,
+                  "input_tokens": 1717,
+                  "output_tokens": 582,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 2.6861691999947652,
+                  "status": "completed",
+                  "thought_tokens": 119
+                },
+                {
+                  "call": 3,
+                  "input_tokens": 2200,
+                  "output_tokens": 210,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "returned_model": "gemini-3.1-flash-lite",
+                  "role": "VerificationAgent",
+                  "seconds": 1.9024187000031816,
+                  "status": "completed",
+                  "thought_tokens": 100
+                }
+              ],
+              "input_tokens": 5626,
+              "max_calls": 6,
+              "output_tokens": 1383,
+              "seconds": 7.715156200007186
+            },
+            "semantic_verification": "supported",
+            "service_status": "degraded"
+          },
+          "requires_evidence": true,
+          "retrieval_seconds": 0.16341119998833165
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 6,
+          "candidate_complete": 6,
+          "cases": 6,
+          "context_complete": 4,
+          "live_cases": 6,
+          "live_complete": 5,
+          "live_p50_seconds": 5.450130800003535,
+          "live_p95_seconds": 9.79529417500089,
+          "live_status_counts": {
+            "complete": 5,
+            "partial": 1
+          },
+          "retrieval_p50_seconds": 0.14320715000212658,
+          "retrieval_p95_seconds": 0.17393114999504178
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 6,
+          "candidate_complete": 6,
+          "cases": 6,
+          "context_complete": 4,
+          "live_cases": 6,
+          "live_complete": 5,
+          "live_p50_seconds": 5.450130800003535,
+          "live_p95_seconds": 9.79529417500089,
+          "live_status_counts": {
+            "complete": 5,
+            "partial": 1
+          },
+          "retrieval_p50_seconds": 0.14320715000212658,
+          "retrieval_p95_seconds": 0.17393114999504178
+        },
+        "single": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    }
+  },
+  "suite_hash": "897cdbcf2e71c62e576a539cfc5e33100b4e07be46860fd64c1065393e04fc81",
+  "version": "v2-vi"
+}

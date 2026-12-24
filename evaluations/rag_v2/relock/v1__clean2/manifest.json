@@ -1,0 +1,34 @@
+{
+  "annotation_status": "relocked_regression_not_a_fresh_frozen_set",
+  "corpus_hashes": {
+    "chunks.json": "55adacf3cb584b9d9ed3158c6d8f24320eae90335bb09358ebb24a6cc3590940",
+    "documents.json": "2e3f1f9ee1989134760dd23ffd0a939fde9b12099364f39bd323fba961e9f1a9",
+    "graph.json": "13b6785603ec1ddf722b4c5a49db87852c269e3bb1983bc1cc08d0979214bf0c",
+    "vectors.npy": "8a500030bbd81d525a35f08539c0e1defda7164bd35bc07b8de7bc2977d7992d"
+  },
+  "corpus_version": "v2-clean2",
+  "counts": {
+    "adversarial": 30,
+    "conversation": 40,
+    "multihop": 60,
+    "single": 80,
+    "unsupported": 30
+  },
+  "questions_sha256": "837976da6e1a411e20857ff6ec8bac4ee63cbdd11e65c4e2c6792d0cf4377260",
+  "relocked_from": {
+    "annotation_status": "source_projected_pending_independent_review",
+    "corpus_hashes": {
+      "chunks.json": "86ee29dc6d94865e62aac026e0f8bde47ebd7ecc125882fc001af23ee43083e4",
+      "documents.json": "4c5e16ee8db779c176799dabe193e856a9bf8b159cb8a2ae45c56c923a93a7b2",
+      "graph.json": "57bcd4c324453ec29d48e0162f5413cd9ef0e58ccb8975b73bb453c55da12097",
+      "vectors.npy": "e59cf8f5ee43a365ed97f55f89dc5490f842fcaecfb248378ebeb953359bdf0c"
+    },
+    "corpus_version": "v2-vi",
+    "suite": "v1"
+  },
+  "seed": 2025,
+  "splits": {
+    "dev": 88,
+    "frozen": 152
+  }
+}

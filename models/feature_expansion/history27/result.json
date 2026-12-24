@@ -1,0 +1,15 @@
+{
+  "name": "history27",
+  "features": 27,
+  "recall": 0.8084685397704788,
+  "precision": 0.31921875,
+  "young_recall": 0.43862815884476536,
+  "young_precision": 0.21990950226244343,
+  "brier": 0.10373326211698551,
+  "constant_brier": 0.12874540730701722,
+  "brier_gain": 0.025012145190031716,
+  "threshold": 0.5075290727065398,
+  "precision_at_80": 0.3233459508450179,
+  "recall_at_40": 0.5925339664951853,
+  "locked_threshold": 0.49744163114232537
+}

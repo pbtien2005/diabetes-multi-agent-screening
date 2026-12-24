@@ -1,0 +1,4265 @@
+{
+  "instruction_sha256": "f99df5ee190607d0007c5716393d0957c8dc77cd226394e32e7c10fcbf6f715a",
+  "verdicts": {
+    "005e0c3ab71f6c2617df": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "00ed1985804f82504888": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "010b4bdcbf9bba43ca64": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "01dbaeccd91e9f802410": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "01dd2e9207b7fffd7e12": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0265ac815c35379c9395": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0265d179df5cd0765204": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "028e1311efec69a9f903": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "032671a0b3af55c948e6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "032f1b8893f7a5424109": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0390cab0c545d41f63a5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "043c675da10a225d59c3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0496fca6a3b616348280": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "052bf94503e445a00b46": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "058126e25e580c4de6e8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "05b8f51bd61257b5f508": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "061c231612b4b19506f8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "06228b90781fc698e7d5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "062d9bace0329969cc49": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "069ccac59412abf73da5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "06db8fb9a961af67d5c9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "07aff685c541aec7b792": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "083a5e1f08a40598bc47": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "08730af6cff0fd00726a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "08a422b208ea274b4d72": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "08eee3856fe531645687": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0920aa060a11b8ea843a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0947b3184ff1b150c742": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0950e0ac517a6cd4435f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0a0f36cc779ffe68db36": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0a376c1609267a289596": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0b7bc6d838eedc180b8f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0c3996294e610142f387": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0cedcffa4f4ae2ac44bc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0da76016474dd74d196c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0da864180a8ec9e6b5ba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0deea68c979730806420": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0e79a9e25accd9500b6d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0e7fc530371ef137796a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0eb6b13a573f4d9d0636": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0f4eb10dcd875956179b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0f66cc66865a516e2668": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0f766d663901ea7967e5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0fd42d225e13c3a98acd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "0fe3ebebc9fed2e5bce1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1089d70d29c95267525f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1091fb2904b968ed93e1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "10969b615ec4e0956754": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "10b9e6d6ebf4c68b2f5c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "10ff1a469a5be3e4aa2f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "110d6e82108a67b4eccf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1191049bfece87c02a05": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "119e12ad22b82a81ebbf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "12836fa5cef1a23ef429": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "128a45db2a549c93f345": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "12e191c1f4d5239306d2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1362de17c8e79e86a391": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1385330d496c99c5062e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "139162ed30b91216ff87": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "146b7e61b5c259e250f6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "14c377efd87a235d45d7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "14cae31c6cf694a5e0a6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "14eb2beff4e494e66eaa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1550efd657e642dfe9a9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15897994b1fa9adb7b59": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15b04b7c0cf6d6a37976": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15b630b5cbe912cc396e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15b97db79b92cd15fb04": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15c2423afe9462069b72": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15d0c2d1d5779cc536ed": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15d17bb4ab5b28c38120": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15d25b89aabe20e82d9a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15ee2944721fbfe0e14c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "15ee3983c029745e2338": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1605def49036958b5e7b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1629814cd31d19dd9223": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "fast heartbeat not mentioned in quote",
+      "supported": false
+    },
+    "1659d6d4181bec6ae222": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "166ed44731ed2cd097b8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "168699e266e9c9fa2fdc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "172a1909d522f49b7937": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1787897b759bc01b7ebc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "17cafcd130bc86066061": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "17e352628fc473680091": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "18058c66fa766b9910ac": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "192e0cd2bed99d3d1620": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1946bc6f0eb74fc608bf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "198aea08b9d897e57011": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "19c43dcb5fade8b0e692": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "19df6892521ef609d6f4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1a05d8ce6bbdda9a6c43": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1a3401f16c990571c18d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1a360630f4af70b1a617": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1a76ac57fb2714ae2560": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1a8bc40aec980c088a58": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1b14fe42d3dc25eceb01": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1b221327a6574d4ed713": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1b6add8a5673a790742e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1bf87e87b539c628134b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1c4232e6b4c9c3d3bdd5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1c5d762c21cd5984c31d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1d01dc6731208905397d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1d4951170886a5790218": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1d6517529888eda88e68": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1d7ee3c320f4a28f1716": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1db072a48e60647b67e3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1dcdc5c7cbecab481df8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1dd26256ffcbaf2e7b7a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1e317e5a4915948c29fa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1e922b5e816cf098631d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1ecfe3f209c95284ef96": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1f252daa0ab789fb8b94": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1f2ec8ab8c099d364737": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1f8f8800f0a78be0f8ed": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "1faba2e9ee6202ea3a95": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "201252483dd55db43bd8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "201c76ac2b501d31cf3d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "202fe7a74d9106a1b05d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "206b0783d4491a20034d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "20c07b772fc8b1ccf192": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "20cb53fe8c6950ad37c5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "20da97961792ad7a6ae0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "22383740614060e7bd0a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "223eaec11e985a9d52c7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "236e6c14e07fffb2d104": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "239c686f427912176151": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "24397ef59e54f71f1eda": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "24bc2ffe489ae0b5a355": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "24c094a2d57dd78efc11": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2500a87f3fdecfe6ab32": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "25423017f9ee17aeb98c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "254c298b70bd61ae8394": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2561583025e91996c6b8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2572ec43f910d1fea304": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2580e8d580730f414771": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "261bbb8635f0f5cb3e0f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "262241551355de1d0214": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "263822c3abe6ccf8e3fd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2672ac3920d3d917cff5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "26b09c46b2f308c272f2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "26b836f71fc6b6d194e2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "26d2d4f665b2669d07b1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "271d37c38ac913cbc79e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2785c8656df94d15976b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "28166b04d1094de0d617": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2821b3a42f6025dd42fd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "288033b3aace5151c0c5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "290b6e409f0b2185a2c6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "291a6b7ec754b1bbb835": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2938f0ec318cebec5573": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "299f1161d1f1df27061f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "29db999c8d2d8da0ceaa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2aa6aacee0a429541057": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2af9d9abab9ed16b030a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2b7639e9097b18ebee9e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2bcbad660ddce4937719": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2be9202237557fae0d08": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2c0a04db63484afc9917": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2c1014e70340812e936e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2c401c22df6afdd3de8f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2c64ced481e21d3be248": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2c822504acaea4187b1f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2ca1f53de5a9ad0f2c72": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2cf5ad584dca8ac2c352": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2d232282c4c1dcdb61b0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2d71315fd9ca234e8b65": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2d88ca151acaa23f06f8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2d925e9fe012087fb772": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2e0715a82418eb59ef72": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2e6246195950b8e54b00": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2eab6d1330d05c81f469": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2eba8b40bb44c76980dc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2ed339ea6b0e7f1fea98": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2eed16d6a415934c58ae": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "fall injuries not mentioned",
+      "supported": false
+    },
+    "2f7ac36c3228124a29de": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "2faa4fe989113a1a1230": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "30d86e0226bdcab3d9da": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "30dd68ac5ec22b12f85a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "30e1016f84c23f181165": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "31fa3b848fff5800ae74": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "327aadad8e2f0866d38c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "331747308b13c0de5bac": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3318cde4762ec5459cb0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "33389ec23818b886761c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "33cae5a255ab8519d3c5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "33ef0d7494852b4ff5ff": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "34c875af4c51f2b3d919": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "350db6b5e9a043725d1d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "35387167fb902094d471": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "353eb60fb7292518c8db": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3562cac04a758ce0701b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3601d71e704964e204de": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3636140cd96861a4f8aa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3655df6132adcefdf238": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "36917a3ec25ea9dbe653": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "36a96c6a193503fdc1dd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "399a9351bd0fce286be2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "39c9fb077ffca1281f32": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "39da601ecd0386efdbea": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3a1b5f947e93fc017792": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3a65f0ed15c981220b6c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3ab09a492dcb73655e38": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3addfacc6fec40ae697a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3ba4194d54bd99a8f076": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3c02777809d137d64929": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3c2d8e0dd70f0d328ead": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3c64a28c7762d8b646fe": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3c94659f982d11d3b4ef": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3caa2107e022d915c6ea": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3cbbf32b2ee4a39bd2f3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3ce6f0c64746bc441fad": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3d6e6bae6296220198c1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3e1ec305ac04ba2c5e76": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3ee091b5de24dd2ab4e6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3f14780e8e361cc00836": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "3f9fe99788312ce32272": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "407f8a7bc1016578bd8a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "409862638ac649710c4a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "40dcc4f84f8ca36052e8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "41992dc06aefae0187e1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "427f2c791e7e321c9099": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "42c3ea3b1bd6cf7fc554": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "42f0590f4083993a1811": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "42f61ef8d8bb531ce74f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "43420600e90bdcbf8718": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4405d15d86a475b73819": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "44778301f8c8d53e3cfc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "447c2879af70e9208b80": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "44b1039021ed249e6253": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "44f386f79ac3c559afc3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "452fe454e3ad5179ea23": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "45a0c8e3300478b6f954": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "45b988e6e564a2994062": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "45ece95524f4b4aff8fa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4610df5de44310394abf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4672d3a31d3f5ed51a6f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "473a413c63c1becce2fe": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "474d2a192039f40413a3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "478a063d2d392bad162d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "47b3dc748768d1441d3c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "481597ac51209eba8f82": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "481c4371c01789beb3cc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "48dcab58336c89028279": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "49772c71653c0c626d43": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "49b4d111fd3ad7f760ce": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4aa9b553576f6b10d072": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4adf4f3d7965f4b1095a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4b554c3aea98bda5fbaa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4b9d6e27e4f22923381e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4bb8deab771792f66313": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4c1e24929e1bf4c4216b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4c4118cd0ef4d09a682f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4c60bd952e78819b0758": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4c7cbaf6b0ea2b5e435f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4cacca9e3c3b2ae85711": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4cdf4bdff49045de1c4b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4d3023f935a5c9b812d5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4ddd454b78f5bc70acaa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4e0ba4becf50a2eaf7e8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4ecdb22a3780651f0b7c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4eff536cc42d4606c831": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4f3bc53f5f50123f1df8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4f47b0e1f375da3bcb7f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4f938b68d5fbd77754ad": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4fc1e775dc9172b94053": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4fc6adc8679ed25520d1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4fd06cc7a070e24aafde": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "4ffb8b5f8c4c2242eafe": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "502d5e79432859077e49": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "508e7db2ed4b801a4cbf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "50a2f1cf5f693b02252b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "50d5ebe94e0efa615b22": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "51787e3e59c9a4235c0f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "518fa7f3ccb60a05ccb8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "51f662f17e98fb8b24ee": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "52a5c138e78a67f1044d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "52af8becdf92042da57f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "52d0486552315b0997d3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote mentions saturated fat but not trans fats",
+      "supported": false
+    },
+    "53357a01b679a4e417e7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "53c4f7e110ae72cd0bda": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "53dd1db285c516b01aa4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5406d0da435b72182d06": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "541d4c3998a60c174d2d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "542dfe3ec5be169dc354": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5448ca4d720e3707e38f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5479203b80a493a9f617": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5498066465a97219fa88": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "54ac6b79b8e4ca04e54b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5525935007cc1acb3d7b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "55ea9b8fb26cd795ac46": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "565239b5ea55d676c67c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "567ca8462c5c03adf4bf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "57e975504f0f72c468ef": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "581aae14eca1d0b9a7d0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5892c318a5915d850d0c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "58bd4fa7c2502f8297aa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "58bea87c0f6039b7049c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "590c6d6d86c2c9e96e86": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5947cf8c7fa15f71711c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote does not state CGM measures variability",
+      "supported": false
+    },
+    "5975bb66ba987ae24642": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5a02488bf23afdd3b9de": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5a19810dcd7b7c7d9c34": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5aca06fc2b5a552ac037": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5b4b613d6e4988374370": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5b4fd6021ad1009b4cd5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5bc2c572683dbb10c349": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5c2e47e27a052241cf81": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5d633cbcca757216143b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5e2dc8a7f0f9bbf7b480": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5e645cfff3dedaa3fa04": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5e6ff5b5d08a0196d5a7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5e7c0f42c3aa58eacc7b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5f7736c468970cfad5c3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5f9bda8ab02ce370f508": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "5fb6ffc91b25ba90c558": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "601e8a7078461cc0ef8c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "60270e1f8852a15afe79": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "602ddd3435709e69260e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "60a8bb84dd6da3dfc8a6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "60ab68961bb208b25911": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "60b2e411a8f4cd5f0475": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "613799174e7c1ebf2e67": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "61615397c2f7d98e672a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6180e2be220b63d50852": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "61c93097d95a810ee28b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6226d3b80157b570c175": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "62b5beffda57f3a3cf69": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "62b97541c18503124cee": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "63084daadd8208b0cc06": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6308f59efdc26e7b518d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "631e2308faa64b01e8eb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "632ea5b9d53bf3fdc575": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "634a4d464b6d946f5115": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6373c9c14d0b3baf5132": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "63969a033a49ab212b93": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "643b4772df3da5edec75": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6442003bd1e9f8309e8b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "648e1591d90a0adcb239": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6508f224e8370cef6790": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "652edc66075e420b1bfa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "65366ee31080574835d8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "65accde42ad45afe2e50": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "662784a41179fd34fdfc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6656e0790202be2d04de": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6660d16a911af2d7ed5f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "67691bd5315d34b833d7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "676ec521f3c1780857a5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "68a3c00465b66befac23": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "68dbe8ef9988d2a3116f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "68e4bce7d87cd9382083": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "68e8abdc1d60c4aff9d8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "68f937111a91ef547e1b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "691653c186f9424d2e8b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6939aa474f8e99af8547": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "69c54542c3bc7132d157": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6a2222e18ea6653c7518": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6a96e1ba9a2ada4b195d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6ad6c101a91e179629e4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6b05153951ceda3befdf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6b18bd47d1e4d43b2bb0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6b204e2109cc00a9dc37": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6ba5ac873822ad14f806": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6c1e515370b2bc8175be": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6c7f08fbe2a83fdf6ee1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6ce2d13ddd0a8abf411c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6cf53a97e4be3725bbfc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6e5b2ee0fffee55923d9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6e67249c7d3e8852044a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6ea23e12142e1c93f66f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6ebe99687a0f824f4094": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6efb08252af978d945dd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6f0bd0709f89f2bcb039": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "6f86b71b5414445dad80": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "70240e6aba57049f4ac4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "705c1e441e88c7d7d453": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "705e7eb14353fdbac45b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7143faf5344d43b1e8ec": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7157d071b0262e3b5aa1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "only nausea mentioned, vomiting not present",
+      "supported": false
+    },
+    "71cf099dda2c98ebf03e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7200138a49f4d1c4867a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "72169fb1528cfb72e7eb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "72526b596c6ee041b673": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "728df0f9da4f116e5166": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "72bb48e90f21fd0c5ab0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "73274fa57e8c1b1daef6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7353837cacec41364e59": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "745c43ff03c95b7e6f35": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "74c273edc75c52ef95da": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "75383a119f7d05d98b53": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7565842ab1c27fcd6d95": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7577741868e41b301475": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "75b61e6d7c86cf206e26": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "75ccda89538089ff7a0e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "75f2e2998c5effc7178a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "772ebc29089e52969203": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "77d860639ef5d2ccae86": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "784860fa865e6cf33989": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "796f3f5462b3ba2bc48a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "79bc0a7d2e519036e495": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "79d37fd2f3fbfa52a289": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "79f786af40e2fd4eee6d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7a8a4e94897858ceefed": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7a929bbc20fba1985a1e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7ad10f96cc657a5b005b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7b8f9888a40f7ec853b4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7bfa7a39d9c3e426b8e5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7c4d3e95ac3d7212b118": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7c4e91af5831bda4afa4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7cb7aa7a4e277f4325e1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7d9694e606eefb5218cf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7dc8e95f366c2bd8c3ff": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7dee9bb915eb292fe3b3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7e0a9b55b58a4d1d2323": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7ea116ebf2d9e7a7df0c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7ea5c20d0587aac6500f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7f6eb647b42fe14974c1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7f9988b3da4bea8da276": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "7fae3358bdc1af090b5a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "814020cd71d2a09d8db3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "81634a1e447420e59707": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "819c535b773cd26e08f8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "81ae490137d7b53a1139": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote describes postpartum testing, not management of gestational diabetes",
+      "supported": false
+    },
+    "81d7538475c0dcf34ddb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "821abe8d9b8fc3012e87": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "823d4c4bbbe89787db83": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8267abe34cbe7d2b6b7c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "82e2bb35ca67b3422a48": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "83910e367cb694456a8f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8417de61a45f20e497dc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "84a77f3013435177c7f3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "84bd314556199172c2b3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "86760b19d718b5ca87cc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "86a82853c8db29e1bdc8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "87db172c59084165b908": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "886fb3dcbf60afa3ff07": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "887098b7ab09a87092c8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "88737145931469745ef7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "889015bd6509164391c3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "892bad177d433afae449": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8995b27fbb6c344d4fb3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "89b45c6a329a716eb9d2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "89b6ae0147430598d4bb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "89ded473565eb8392ee6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "89ef38a506e4d4b2d5da": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8ad027f05f25d247ef8b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8b007196adbc686a2a5e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8b05d49708b2ff363867": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8c21ace8d9d1fdd06b1f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8c93b58f7d821a6bf324": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8cbfa73954b77ab4c161": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8d2344c70dc7377488e6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8d873e2f221a978e51bd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8da995d4582e150d9a2c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8e1cb4bc54ec7e2c4a66": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8e4d1f8b8429a3ec1ff5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8e66b9e6406b61db0b60": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8f380f538d6f4e1b884c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "8fbd5e9b5ba6aa3eca4b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9011b128581f14aca742": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "fast heartbeat not mentioned",
+      "supported": false
+    },
+    "9034bfdd629134977104": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "904492adb8a01585b773": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "90a2d59579d98ad22cbd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "90c6a83a28df277428c1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "90c7f3d87ea945a4ce83": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "90ebd18b7a9694870014": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "91010a92b4a46bbf001a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "911de652b06524c6472c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "912cc59b8f545d8197fd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "913d6a0f695c37da963b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "91540c04ba57e8301882": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9164fe7832754882f10b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "91c817699eceff5607ef": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "91f2797691b09b44d742": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "92e0d9bd30b4e4d2f600": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9304a04885510db4f49b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "93420c50825995aa4e85": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "93bc80b033925758d92e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "93cf500eddaeddd42d1e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "93d365aa262014e35e7f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "940c85bd158cded8d347": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "942a8164000eee727bdd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "945afa4e3c3c40da2c70": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "94c5cf4adb859f4101ab": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "94cbc28beff674baaae1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "94d408349e2bd5b53315": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "94edbf2a68212bea7cf1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "952ca95b7c45dec006a6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "960f39a9d5c7dfd7505c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9612937ed765bee2464a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "97312ee27179b344ebb0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "984fea139da06879e994": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "98c3d32ad9f15e78eacf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "98f6ac168dd841002d4e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "991dc7c89805ab969428": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "994b535b97c49f404bcd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "99748c96bf11032d894c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "99e7bd1e54d867379700": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9a0af4cf10a64cc49116": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9a31381428ccd7ff4586": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9a4de1db6186d4d26e2c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9b4bccb5cee1ffba286c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9b926af21285e23fc67f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9c039fd78f221eb82ba3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9c10c2e5710137024674": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9c205bb869bd3e922757": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9c81045e3ec67743d601": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9ce480a076d159002a12": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d196d9b8aa4dafb638a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d3beb4593507a46df25": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d4bca78e4a0a675328f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d50bcce88ac0333378f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d6ff2c27e2cce22af92": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9d74ef985cb24190a29e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9df4594927b6dcde8ccb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9e1f2aae4fd8f72534d9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9ecb919ae121c9b4592e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9f38b0fce815467f170f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9f4c74c1b529e912a283": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9f8066f2022099ef7194": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "9fdb7f055ac54b45a8dc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a07acd46c991c2479247": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a0a32594b87f320fa57f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a0e46e1a20a44d8ce01c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a136b0772412b031e8d7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a14a1cbf777364f66b59": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a17c0ae5b543fe7e5501": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a1b2728e49d9318e5a11": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a1c47c30a2e54a52429c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a241e0b41dd34759b619": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a2617822568e760db7b7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a2b723381cd159972b9c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a2d8c2d476c28a896739": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a333d1990b42139f928f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a34d4e2286a92f015f94": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a35d82cc28ee680748d9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a3aebf7b084a42fd8198": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a3cd78ac9054c6cf4e47": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a3f4b3df9c651343a836": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a42fafbaf8dd01518665": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a431a4f3907ac8699862": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a45b668604adbb866f6e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a5d9db9fd5a1bb54bf0c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a5f8b407f71b7d75da62": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a69c6a1d7bd322f677c3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a6b3cae8e7c18b2c0845": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a6e7f17f47dc247e4ee5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a6ea3d50e0aaee736215": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a70192fc148b556a0ec1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a72b1cd8c1a8730693ed": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a8d3bc4200b14e557daa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a8ecc43230e581c80932": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "a9ea3fa543076c8a3f6b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ab137428259c21b0b4ce": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ab2a4ae6025b3c90e2b3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ac5859692c563f09215d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ac5ec884d4c96ddc4070": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ac83de4862ce00cde335": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ac9167b529511c0393fc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ad29520bc53e9b02f555": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ad6defa69f43c5e6284c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "adb96d692a5b9d90dc48": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "adda69fae072af66f3eb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ae26b3fda9c44a7ce909": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ae26fc15745787ad1fed": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ae3a6bb7d64e7e85f84c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ae884df3a5c0f2d07713": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "af17391933066cab241e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "af53140a3c49ad08a5d6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "afc1a1c77cb5066db44b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b020ecc8d3dc246ca1ba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b0aa74c14f5b334c2d66": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b0ac3e1db5d6870c049e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b0ecf1725da88318f414": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b12f360f4e3955cf3fa1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b1d610be0a35a458e333": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b1d769d54ed1dbd5943b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b1f0b35693fb598a9bdb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b3b49197dea71e97b8c9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b483a8d80459f7817f66": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b4850225bcccab6ad695": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b505b4338d0c640a3de5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b5503b452dbdaf1b65e3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b5623243b3c328063acd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b5a0ace454dd3b17af78": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b5b58ed6c8696d9fe96a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b60a8456cc6d1a3332d1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b6d27c5551e1d20b15a9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b704a2dbe1f4d3268504": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b72d95b12168511453ef": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b76a6e7f206879b8e295": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b788f4578b9b4d4f85b5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b87f5dda8f919406ddcf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b89e15beb16b6ab1db40": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b8c4743e18b704c82b6f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b8f470f5a089c67d7c42": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b921da5511d0be1ea4da": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b9422308b87dbe5d87aa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b967782cebb21408871f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b98f4f08b6b21767fd5a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b9af1d8a89b796bedfad": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b9c27893d87d9d68e435": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "b9eddf54a54af8b96124": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ba18670aa349067e1b8f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ba2d7900cbe0a86eb8cf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ba329dfe6b8f398dde39": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ba7698631314309723f6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ba8ac7a96683722d5793": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bb595bb58c7cbb09b6a5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote indicates urine glucose does not directly measure blood glucose",
+      "supported": false
+    },
+    "bb9b51569d6bde79b440": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bc7fad0c4426d78de991": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bcd10e4f2e778604d5c7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bd13a499483007a74d43": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bd44cd050d4b9a506882": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bd67557391df7687b55f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bd8e1c0a617d82bcf64a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bdb14ed18acc13ebab6f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bdbfaa011a6b7ccafff1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "be38e699e591300f2932": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "be499472fc4a7e8775c3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "be4f293ca040a2c36ff4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "be9d7900631450019de9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bf0164d9b37184b3fd09": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bf234f0e9ba98faa84b9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "bf33efc57e8d2525d7bf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c03fe0e29a252774e649": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c0d39c2b12195fc83dd7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c1ac19d0afa78dc45c26": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c2036925dd7640e512e5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c261365442abc8509c6a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c300b915c0749c8090ab": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c3813d3043c633446e9a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c46b1c1306b3e7f5de15": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c48fec2d8026fb5de33f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c49db7ea50fd68673f06": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c4d3ddaacfd74ceff9ae": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c52288b7cd5dd0a88b59": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c55d1ee27623cd2c4e6c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c599516f1a974c29cdb9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c61101b4f6cb1b9ffc24": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c663721235398ed6de40": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c66697a84b8c080592dc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c66ab103260510539f78": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c6915e19705c2b66f19e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c710d8ff803375969ab4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c73a5b026ec8871a68a7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c778dad20b91ceee1362": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c7a8c30b97c63611aaee": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c7b107c6a39c701e08b6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c7f019b9e231b9249bba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c80ebd75f93cb86936f2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c84a1d2a2ebd94ffd847": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "c9cb476af172d82505a0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ca55177c21c72c87e328": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ca67a8799b962855651c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "only general consciousness decline, not explicit cognitive impairment",
+      "supported": false
+    },
+    "ca767974f886c05d46eb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ca86a96bc05a93b7e36a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cabc3d2f1615b681fe5d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cad1ba8066cae808dc1a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cb74b2eebbfdaf4f0ace": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cbbab16957e3ec42b243": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cc0cc83e228ff8ab22e6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cc55185bc5f834250e6d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cc67ac32b162f3b6443f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cd6c5e605523ec739061": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cdfb89a874f8b661053c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ce9275bac0827a01f15d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cf04caa178386a353034": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cf24cd1089adc731c1ba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cf50e4cdae864d2949a6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cf76c7b8ef860c447d40": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cfaf7af8ed719ef532b6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "cfb8d5db836d7cfb48dc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d084e0968e189687720f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d085b1a07439bee4c1c1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d093becea89298818a58": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d0a507cee7fd52837400": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d2143183f103cb8cde67": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d240d213609b1a5fd6cc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d2df670f68960d17c8ef": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d2e824edfcbb0d2d2005": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d38bb95cf60b89657c9f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d39467aeb69c80285b54": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d399108c6c5e0621d0df": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d3b8a554ec3431f58ae8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d434a45393f7a2180d70": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d4568f13dca18e54d0d8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d4f48b41610db58168cc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d519a9a780cf2c22b97e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d530d0fb1d3987603e31": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d5f2d4a39a21d2f9611d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d63df2675d13ba9ecda7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d63f7d5195045be9242b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d6c69c63b8f803bd4baf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d6ede4f36c8599ed0a60": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d71de537b795c7526d95": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d76a23d9e698afe94421": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d7918243fb97d9846427": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d7afb19aff60f64a02bc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d7cf59c82efd4b05d306": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d8147741de7e1544c4cb": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d870155969bcb1d42cb4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d885f0c5d151b583c6af": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d98da60a35662f2edc6e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "d9b3efbbffb59dcc1495": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "da8207955c7b37562dec": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "daae92ccbc29507f03b8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dae5adf196b8fd54e287": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc32ff6d4d2a2a3c533d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc4f10861418ffc17914": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc64eca825311ceb5f6d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc70de4882fbec77456a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc732f8c0ab70b9beb0d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dc9ef921f2055b0356fc": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dca72d5e47e5ceb32c5e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dcc4f3a24aa0857eaa16": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dcf2c4b6ea2ad0c560cf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dd8333b19df55ae08e75": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "de28f887e163075a9352": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "de85c814ea81bbbbdd64": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "debc1f8b92a6b45da2d5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dec29e958cf271fb0293": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "df2a845e2307d38de620": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote describes a complication (fall risk) rather than a symptom",
+      "supported": false
+    },
+    "df84823543eba3f8a773": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "df893421e2277abfa922": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dfb53d20b74e45b686e1": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "dff713a69d287ae4ea1e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e0c4f9e505a4def0f4a7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e0c763428018e2200fe8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e110896493832af5e8c0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e158b5075757167952fe": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e16e984456610b5902e4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e180736288e2c6916efd": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e1c715bc34cf5e58356e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e21714a5c16489fd60ac": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e220e858e3fec0c5919c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e24b682e9f3520f04814": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e25aa5a6da24757d53ec": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e277cbac226edc6bd101": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e27a846249fd41996d8f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e2c0999d0f26cf51c08b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e2c850bcac4eaf740ef9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e3b6f02f4f13b097d4bf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e3bd60b55e5701702069": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e3bf7f57139d4deb849e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e3ff80a4b60240ba30aa": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e41bdeccb73d73bd6c6f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e50d74dab448cb05a5c4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e5e539c4d22725e6c31d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e61a9a693ea4f08f5508": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "quote mentions irregular heartbeat, not fast heartbeat",
+      "supported": false
+    },
+    "e67fb44adad63ca5ff32": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e6b68f9454cc075a8e36": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e70132d118aa3a1bc479": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e7073d69c63889ce29d0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e7f1fcb954636c65b2a7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e8119d7d486105df4e57": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e863f69eb839884c9f5c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e86de02befe6ea1bd0f6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e8a66b2c952a1e9f9f0a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e930cf3ee80262aa4f3a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e9df9066495ff022cf05": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "e9ed4b21135b05e6972f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ea03c5433d9f6807773f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ea0ade174ba9fdc8ee14": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eaa8a560d714457964df": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eab5117a6532d02a721b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eb60eb98f2bf9ba436ea": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ebb1f37732ddbbcc3834": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ebcd52173e9d73be77ba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ec10936b8578f64b6f7b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ec948fd2af2918bbb56a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ecd818f1cb2eb680cf1e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "fruit not mentioned in quote",
+      "supported": false
+    },
+    "ed142efe85fbe69a7395": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ed1585915868167cef88": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ed20f56474a791405755": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ed93546f65baa3c92215": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eda2dbba59ebad477ed6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "edf3575f0efb3cc791b7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "edf434025a893bf7e553": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ee4d9eb34e9d9bcc2cc9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eee626b856509d5a6d02": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "eeee949958642aa53a7c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ef07c1f7eaeb76dd3aa4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ef28eef9ed0a53a40b4b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ef57b55041fda703873e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ef7ea5296db7685d22c0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "efbd5738c8a8e3f8d79c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "efee56d53703c7a2765d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f003f700aec76311209b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f08787d782fad9a77317": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f0a8d548d0348aecf611": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f0b2260045588bfc09ac": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f1105540aafd472460e2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f1336d69ee5cba8d52d3": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f16a83406bbe79aec2c6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f1a467edb390cf8f0f48": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f1adbec619bef1d75d46": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f1c72c6c274087c2f629": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f2acce3d0bdc0cbc6834": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f2e1f1e1f40f9a576f2d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f3726059efb58d4b8a85": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f39576f7f391cd7ebbbf": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f39b438927e8538ef36f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f3b144c42ec22dea0b34": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f41cae9193584d167cf4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f46d4272982d8c366c71": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f484877a3430c3051fec": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f493ff9309d2e62289a7": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f4cf6e19d629f9f95455": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f57381e882ceb265058c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f58085d67afb6b732b8b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f58dcd9912dff4dc2615": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f628d213f45e3618052a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f6ec97a6dd5d30984992": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f71be2ae82c34a8be73a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f71d34f7acfc2bdeb404": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f78246d54917cdb2f055": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f79e4e9fa07fedf8dc6e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f7c1a92df993bbdd6ae2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f7fa7319abddff48ac5c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f8261a0d0a1db43c6072": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f832066d2559bc9c149e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f83969cfc3c69c750125": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f851b93bfe58d7ae062d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f8b87acd03825abd5a8a": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f9497d40396aa08336ba": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f94ac4975d3be649439c": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f96611c69968fa0dbb45": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f9a26f996dab020211d8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "f9b9f0464c6b571cad48": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fa4aeb37a2914dfe3381": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fa57ddc4d9585cbf82b5": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fa68ac437dfce78f1220": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "faded1e4611da52fa0f6": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fb3d50336683d386a9e8": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fb44d7f6ac4311d4174d": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fb6c8974829540df52db": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fb8dd4005b5209f235d9": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fc0a00eafd479580c643": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fc0e897ed9517717a25e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fc5eefb04a16c77b4826": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fc799c4a7b3043d56538": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fda75a95ae02ddfc81b4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fdaf27a585a0c1ecbf34": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fdbe8ff0519c13a14ef4": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fde2721b8e09867a6489": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fe044ccfbfa162dd970e": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fe4c2ced08abbdf6947f": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "fe5ba34d88c111a6c2b2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "feb5d6de6f00846ac2f2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ff453489039b5360d1d2": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ff5e59b3e89b94dad25b": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ffadfdb153ae03f2f8c0": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    },
+    "ffdf3db213f840d427be": {
+      "model": "openai/gpt-oss-120b",
+      "reason": "",
+      "supported": true
+    }
+  }
+}

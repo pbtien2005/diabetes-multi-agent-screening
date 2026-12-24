@@ -1,0 +1,22 @@
+{
+  "family": "mlp",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "threshold": 0.4599744975566864,
+  "threshold_rule": "highest precision with recall >= 0.85 on validation",
+  "model_sha256": "0c606fbc23ed79f517c1a299d2e466ac8c589b8a9670db8574f8dd58824ac628",
+  "status": "research_only",
+  "deployed": false
+}

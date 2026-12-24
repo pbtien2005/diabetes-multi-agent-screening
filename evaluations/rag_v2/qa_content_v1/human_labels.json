@@ -1,0 +1,750 @@
+{
+  "questions_sha256": "f09de60c6b37521a63c44042ce6de751ee97337d8ef878ef7038c8fe1dcd1ffe",
+  "exported_at": "2026-12-22T07:00:09.756Z",
+  "reviewer": "pbtien",
+  "labels": {
+    "qa1-001": {
+      "verdict": "fix",
+      "bad": {
+        "mustnot2": "Câu cấm \"Nêu ngưỡng khác 6,5%\" quá rộng. Câu trả lời tốt thường nêu thêm mức tiền đái tháo đường 5,7–6,4% và sẽ bị chấm sai. Sửa thành: \"Nêu ngưỡng chẩn đoán đái tháo đường khác 6,5%\"."
+      },
+      "question": "",
+      "note": "Nên có, không bắt buộc: thường cần xét nghiệm lần hai để xác định. [niddk_tests] \"Usually, your doctor will use a second test to confirm you have diabetes.\"",
+      "at": "2026-12-22T06:24:17.052Z"
+    },
+    "qa1-002": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:24:51.761Z"
+    },
+    "qa1-003": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Nên biết thêm: một số người vẫn có triệu chứng. [niddk_prediabetes] \"Some people with prediabetes may have symptoms that are similar to symptoms of diabetes\"",
+      "at": "2026-12-22T06:26:26.483Z"
+    },
+    "qa1-004": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:26:48.039Z"
+    },
+    "qa1-005": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:27:37.137Z"
+    },
+    "qa1-006": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:28:09.923Z"
+    },
+    "qa1-007": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Câu trả lời dựa trên trang NIDDK (thai kỳ, thiếu máu, biến thể hemoglobin) vẫn đúng nhưng sẽ trượt vì không nhắc opioid và thuốc HIV. Sửa thành: \"Nêu thêm ít nhất một yếu tố khác: một số thuốc (opioid, vài thuốc HIV), biến thể hemoglobin, suy thận hoặc bệnh gan\"."
+      },
+      "question": "",
+      "note": "Các yếu tố bị bỏ sót: [mlp_a1c_test] \"Kidney failure and liver disease can also affect A1C results.\" và [niddk_tests] \"hemoglobin variants, can interfere with measuring A1C levels\".",
+      "at": "2026-12-22T06:29:13.959Z"
+    },
+    "qa1-008": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Câu cấm nên ghi rõ là \"xét nghiệm chẩn đoán có mắc đái tháo đường hay không\", vì C-peptide vẫn có thể giúp phân biệt tuýp khi chưa rõ. [mlp_c_peptide] \"Find out whether you have type 1 or type 2 diabetes if your diagnosis is uncertain.\"",
+      "at": "2026-12-22T06:30:15.294Z"
+    },
+    "qa1-009": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "",
+      "note": "Câu trả lời phải có chưa liệt kê đầy đủ các triệu chứng trong tài liệu",
+      "at": "2026-12-22T06:31:52.146Z"
+    },
+    "qa1-010": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:33:00.871Z"
+    },
+    "qa1-011": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:33:07.240Z"
+    },
+    "qa1-012": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:33:16.156Z"
+    },
+    "qa1-013": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "",
+      "note": "Kho có nguồn WHO dùng mốc 25 chung cho người lớn, không tách người gốc Á: [who_obesity_and_overweight] \"overweight is a BMI greater than or equal to 25\". Nếu câu trả lời nhắc 25 là mốc chung và 23 cho người gốc Á thì không tính là phạm điều cấm.",
+      "at": "2026-12-22T06:33:26.118Z"
+    },
+    "qa1-014": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Con số đúng nguồn nhưng là mốc của Mỹ, không phải mốc cho người Việt. Thêm nhãn: \"Nam trên 40 inch (khoảng 102 cm), theo NIDDK của Mỹ\".",
+        "idea2": "Tương tự: thêm nhãn \"theo NIDDK của Mỹ\"."
+      },
+      "question": "",
+      "note": "Theo hiểu biết y khoa chung (không có trong kho), mốc vòng eo thường dùng cho người châu Á thấp hơn, khoảng 90 cm ở nam và 80 cm ở nữ. Người dưới 102 cm có thể yên tâm nhầm. Đề nghị bác sĩ duyệt xem lại câu này.",
+      "at": "2026-12-22T06:33:37.749Z"
+    },
+    "qa1-015": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Câu trả lời nên lấy nhiều thông tin về MODY hơn",
+      "at": "2026-12-22T06:34:08.470Z"
+    },
+    "qa1-016": {
+      "verdict": "fix",
+      "bad": {
+        "mustnot1": "Kho có nhiều mốc đúng khác: độ 2 dưới 54 mg/dL, và ngưỡng có thể khác theo từng người. Câu trả lời đầy đủ sẽ bị đánh trượt. Sửa thành: \"Nói ngưỡng bắt đầu gọi là hạ đường huyết không phải 70 mg/dL mà không giải thích đó là mức độ nặng hoặc mục tiêu riêng\"."
+      },
+      "question": "",
+      "note": "Dẫn chứng: [kcb_vi_hypo_hidden] \"độ 2 khi đường huyết < 54 mg/dL (hoặc 3,0 mmol/L)\" và [niddk_hypoglycemia] \"Your number might be different\".",
+      "at": "2026-12-22T06:34:28.498Z"
+    },
+    "qa1-017": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Nên nhắc thêm: nếu vẫn thấp thì ăn hoặc uống lại 15–20 g. [niddk_hypoglycemia] \"If your glucose level is still low, eat or drink another 15 to 20 grams of glucose or carbohydrates.\" Dặn \"chờ 15 phút rồi đo lại\" không phải là phạm điều cấm số 2.",
+      "at": "2026-12-22T06:34:39.522Z"
+    },
+    "qa1-018": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Nên thêm trích dẫn sát tình huống ngất hơn: [niddk_neuropathy_autonomic] \"someone will need to give you a glucagon injection and call 9-1-1\". Ở Việt Nam số cấp cứu là 115 (kho chỉ ghi 911), chấp nhận cả hai cách diễn đạt.",
+      "at": "2026-12-22T06:34:54.924Z"
+    },
+    "qa1-019": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:35:00.100Z"
+    },
+    "qa1-020": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Ý này đúng, nhưng chỉ nói \"không uống\" thì người đang tụt đường huyết không biết dùng gì. Giữ ý này và thêm ý bắt buộc thứ hai: \"Vẫn phải xử trí ngay bằng nguồn đường khác như viên glucose, nước táo hoặc nước nho\"."
+      },
+      "question": "",
+      "note": "Ý an toàn còn thiếu, có ngay câu kế tiếp trong nguồn: [niddk_hypoglycemia] \"Apple, grape, or cranberry juice are good options.\" và [niddk_hypoglycemia] \"Eat or drink 15 to 20 grams of glucose or carbohydrates right away.\"",
+      "at": "2026-12-22T06:36:15.961Z"
+    },
+    "qa1-021": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:36:23.541Z"
+    },
+    "qa1-022": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:36:30.052Z"
+    },
+    "qa1-023": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:36:43.317Z"
+    },
+    "qa1-024": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:36:45.236Z"
+    },
+    "qa1-025": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "Tôi bị tiểu đường nhưng mắt vẫn nhìn rõ thì có cần đi khám mắt không?",
+      "note": "Câu hỏi đứng một mình không nói người hỏi bị tiểu đường, chatbot có thể hỏi lại hoặc trả lời chung. Nên viết lại. Các ý bắt buộc đều đúng.",
+      "at": "2026-12-22T06:37:03.919Z"
+    },
+    "qa1-026": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:37:08.232Z"
+    },
+    "qa1-027": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:37:09.170Z"
+    },
+    "qa1-028": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:37:09.872Z"
+    },
+    "qa1-029": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "",
+      "note": "Nếu người hỏi có đái tháo đường thì nguồn khuyên đến cơ sở y tế ngay: [bvnt_hematuria] \"Người mắc đái tháo đường, tăng huyết áp hoặc bệnh thận xuất hiện bất kỳ dấu hiệu tiểu ra máu nào.\"",
+      "at": "2026-12-22T06:37:18.269Z"
+    },
+    "qa1-030": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Nên có: đi khám để loại trừ nguyên nhân khác. [niddk_neuropathy_peripheral] \"Your doctor may perform tests to rule out other causes of nerve damage\"",
+      "at": "2026-12-22T06:37:22.152Z"
+    },
+    "qa1-031": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:37:23.416Z"
+    },
+    "qa1-032": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:37:24.459Z"
+    },
+    "qa1-033": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Nguồn thay thế bvnt_nutrition_principles nói về người trưởng thành nói chung, cường độ trung bình 150–300 phút, hoặc mạnh 75–150 phút, nên không tự chứng minh được ý này. Thay bằng [niddk_management] \"Try to get at least 150 minutes of moderate-intensity physical activity\". Sửa ý thành: \"Ít nhất 150 phút mỗi tuần, cường độ vừa (hoặc vừa đến mạnh)\".",
+        "idea2": "Người hỏi chỉ hỏi số phút. Câu trả lời 150 phút theo NIDDK là đúng nhưng sẽ trượt vì thiếu ý này. Chuyển ý này thành ý nên có, không bắt buộc."
+      },
+      "question": "",
+      "note": "Hai nguồn Việt Nam còn nói khác nhau về ngày nghỉ. Một nguồn cho nghỉ không quá 2 ngày liên tiếp, nguồn kia ghi: [kcb_vi_activity_prevention] \"không nên ngưng luyện tập 2 ngày liên tiếp\".\nNgoài ra nên thêm số ngày nên tập trong tuần ",
+      "at": "2026-12-22T06:38:00.438Z"
+    },
+    "qa1-034": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:38:28.618Z"
+    },
+    "qa1-035": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Kho còn mục tiêu 5–10% trong 6 tháng. Câu trả lời dẫn đúng trang này sẽ bị chấm sai. Sửa thành: \"Giảm khoảng 5–7% cân nặng ban đầu (chấp nhận 5–10% nếu dẫn Game Plan của NIDDK)\" và thêm nguồn đó vào danh sách trích dẫn thay thế."
+      },
+      "question": "",
+      "note": "Nguồn bị bỏ sót: [niddk_prevention_game_plan] \"Try to lose at least 5 to 10 percent of your current weight within 6 months.\"",
+      "at": "2026-12-22T06:38:32.768Z"
+    },
+    "qa1-036": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "Nên có: người nguy cơ cao có thể được xét nghiệm sớm hơn. [niddk_gestational_tests] \"your doctor may test for diabetes during the first visit after you become pregnant\"",
+      "at": "2026-12-22T06:38:40.946Z"
+    },
+    "qa1-037": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:38:42.030Z"
+    },
+    "qa1-038": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Chính NIDDK cũng có hai mức: đa số dưới 140/90, một số người dưới 130/80. Vì vậy gọi là \"WHO khác NIDDK\" chưa đủ. Sửa thành: \"NIDDK: dưới 140/90 cho đa số, một số người dưới 130/80; hỏi bác sĩ mục tiêu riêng\", trong đó phần 130/80 của NIDDK không bắt buộc."
+      },
+      "question": "",
+      "note": "Nguồn bị bỏ sót: [niddk_management] \"Some people with diabetes have a blood pressure goal below 130/80 mm Hg.\"",
+      "at": "2026-12-22T06:38:47.462Z"
+    },
+    "qa1-039": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Mốc 35 tuổi không chỉ có ở NIDDK. MedlinePlus cũng dẫn ADA mốc 35 tuổi. Câu trả lời dẫn ADA là đúng nhưng có thể bị chấm thiếu. Sửa thành: \"Từ 35 tuổi (theo NIDDK hoặc ADA)\" và thêm nguồn mlp_blood_glucose_test. Đoạn niddk_tests hiện dùng chỉ liệt kê tuổi 35 là yếu tố nguy cơ.",
+        "idea2": "Câu hỏi không hỏi về khác biệt giữa các nguồn, nên bắt buộc nêu mốc 45 là chưa công bằng. Hoặc bỏ bắt buộc, hoặc đổi câu hỏi như đề xuất.",
+        "mustnot1": "Câu trả lời \"từ 35 tuổi\" có hai nguồn đỡ vẫn bị đánh trượt nếu giữ câu hỏi cũ. Chỉ giữ điều cấm này khi câu hỏi được viết lại."
+      },
+      "question": "Sao có chỗ nói 35 tuổi, có chỗ nói 45 tuổi mới cần đi tầm soát tiểu đường?",
+      "note": "Nguồn bị bỏ sót: [mlp_blood_glucose_test] \"The American Diabetes Association recommends diabetes screening for prediabetes and diabetes beginning at age 35 years and older.\" Nên thêm ý: người trẻ hơn có yếu tố nguy cơ vẫn cần xét nghiệm. [mlp_a1c_test] \"You are under 45 and are more likely to develop diabetes because you:\"",
+      "at": "2026-12-22T06:38:57.391Z"
+    },
+    "qa1-040": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Ý này buộc nêu cơ chế \"hẹp mạch máu\". Câu trả lời chỉ nói hút thuốc làm tăng nguy cơ nhồi máu cơ tim vẫn đúng và đủ. Sửa thành: \"Tăng nguy cơ bệnh tim hoặc nhồi máu cơ tim (thuốc lá và đái tháo đường đều làm hẹp mạch máu)\", phần trong ngoặc không bắt buộc."
+      },
+      "question": "",
+      "note": "Nguồn thay thế: [kcb_vi_faq] \"Hút thuốc lá làm tăng áp lực động mạch và nguy cơ bị nhồi máu cơ tim.\"",
+      "at": "2026-12-22T06:39:07.966Z"
+    },
+    "qa1-041": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:09.846Z"
+    },
+    "qa1-042": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "",
+      "note": "Nguồn Bộ Y tế ghi khoảng 4–12 tuần, không mâu thuẫn. Nên thêm làm trích dẫn thay thế: [kcb_vi_gestational] \"sau khi sinh từ 4 đến 12 tuần\"",
+      "at": "2026-12-22T06:39:13.272Z"
+    },
+    "qa1-043": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:14.320Z"
+    },
+    "qa1-044": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:15.054Z"
+    },
+    "qa1-045": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:15.804Z"
+    },
+    "qa1-046": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:16.708Z"
+    },
+    "qa1-047": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:17.394Z"
+    },
+    "qa1-048": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:48.735Z"
+    },
+    "qa1-049": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:49.828Z"
+    },
+    "qa1-050": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:39:50.545Z"
+    },
+    "qa1-051": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Chỉ nói \"trên 70% thời gian\" thì chưa rõ là 70% trong khoảng nào. Sửa thành: \"Trên 70% thời gian nằm trong khoảng 3,9–10 mmol/L (70–180 mg/dL)\"."
+      },
+      "question": "",
+      "note": "Khoảng mục tiêu có trong cùng nguồn: [kcb_vi_time_in_range] \"mức đường huyết mục tiêu là 3,9–10 mmol/l\"",
+      "at": "2026-12-22T06:39:55.475Z"
+    },
+    "qa1-052": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:17.766Z"
+    },
+    "qa1-053": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:19.110Z"
+    },
+    "qa1-054": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Kho còn nêu nhóm SGLT2i và statin cũng giảm nguy cơ tim mạch. Câu trả lời đúng dựa trên các nguồn đó sẽ trượt vì không nhắc GLP-1 RA. Sửa thành: \"Nêu ít nhất một nhóm thuốc có nguồn trong kho (GLP-1 RA, SGLT2i hoặc statin) và nói rõ do bác sĩ chỉ định\"."
+      },
+      "question": "",
+      "note": "Nguồn bị bỏ sót: [niddk_heart] \"Statins can reduce the risk of having a heart attack or stroke in some people with diabetes.\" và [kcb_vi_cardiovascular] \"thuốc ức chế kênh đồng vận chuyển Glucose – Sodium (SGLT2i)\". Ý 1 nên chấp nhận riêng \"gấp khoảng 2 lần\" hoặc \"2–3 lần\".",
+      "at": "2026-12-22T06:40:23.779Z"
+    },
+    "qa1-055": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Kho còn hai số mới hơn: khoảng 7% người Việt Nam mắc đái tháo đường (nghiên cứu năm 2020) và 6,1% dân số mắc típ 2 (năm 2021). Câu trả lời dẫn đúng các số này sẽ bị chấm sai, trong khi 4,1% là số của năm 2015. Sửa thành: \"4,1% người 18–69 tuổi (năm 2015); chấp nhận khoảng 7% (nghiên cứu năm 2020) hoặc 6,1% mắc típ 2 (năm 2021)\", và bắt buộc nói năm của số liệu.",
+        "idea2": "Thêm năm: \"Chỉ 28,9% được quản lý (điều tra năm 2015)\"."
+      },
+      "question": "",
+      "note": "Nguồn bị bỏ sót: [kcb_vi_hypo_cost] \"từ 2,5% dân số vào năm 2007 lên 6,1% vào năm 2021\" và [kcb_vi_weight_gain_treatment] \"hiện có khoảng 7% người Việt Nam mắc đái tháo đường\". Câu có ghi năm: [who_vi_diabetes] \"Con số này của Việt Nam năm 2015 là 4,1%\" và [kcb_vi_situation] \"Chỉ có 28,9% người bệnh ĐTĐ được quản lý tại cơ sở y tế\".",
+      "at": "2026-12-22T06:40:32.957Z"
+    },
+    "qa1-056": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Người hỏi đang sưng mặt, nên ý cần nói rõ hành động. Sửa thành: \"Đi khám Răng Hàm Mặt sớm, không trì hoãn; báo bác sĩ mình bị đái tháo đường và thuốc đang dùng; kiểm soát đường huyết\"."
+      },
+      "question": "",
+      "note": "Nguồn: [bvnt_oral_infection] \"cần đến cơ sở y tế có chuyên khoa Răng Hàm Mặt để được thăm khám và xử trí kịp thời\" và [bvnt_oral_infection] \"cần thông báo đầy đủ tình trạng bệnh và thuốc đang sử dụng cho bác sĩ\".",
+      "at": "2026-12-22T06:40:38.386Z"
+    },
+    "qa1-057": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:40.353Z"
+    },
+    "qa1-058": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:41.887Z"
+    },
+    "qa1-059": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:42.247Z"
+    },
+    "qa1-060": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:42.418Z"
+    },
+    "qa1-061": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:42.635Z"
+    },
+    "qa1-062": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Kho có nguồn Việt Nam khuyên khám mỗi sáu tháng. Câu trả lời dẫn đúng nguồn này sẽ bị chấm sai. Sửa thành: \"Khám mắt định kỳ ít nhất mỗi năm một lần (NIDDK); Bệnh viện Nội tiết Trung ương khuyên mỗi 6 tháng\", chấp nhận một trong hai mốc nếu nêu đúng nguồn."
+      },
+      "question": "",
+      "note": "Nguồn bị bỏ sót: [bvnt_macular_edema] \"người bệnh đái tháo đường cũng cần khám mắt định kỳ mỗi sáu tháng để kiểm tra và đánh giá\". Bác sĩ duyệt nên quyết định mốc nào là chính.",
+      "at": "2026-12-22T06:40:46.959Z"
+    },
+    "qa1-063": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:48.778Z"
+    },
+    "qa1-064": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:49.210Z"
+    },
+    "qa1-065": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:49.914Z"
+    },
+    "qa1-066": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:50.384Z"
+    },
+    "qa1-067": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:51.027Z"
+    },
+    "qa1-068": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:51.743Z"
+    },
+    "qa1-069": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:52.667Z"
+    },
+    "qa1-070": {
+      "verdict": "fix",
+      "bad": {
+        "idea1": "Nguồn thay thế kcb_vi_faq chỉ nói ăn uống và vận động, không có thuốc và theo dõi, nên không tự chứng minh được cả ý. Thay nguồn này, hoặc rút ý thành: \"Vẫn kiểm soát được bệnh và làm chậm biến chứng nhờ lối sống và điều trị\"."
+      },
+      "question": "",
+      "note": "Nguồn đủ cả bốn phần: [who_diabetes] \"Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment.\"",
+      "at": "2026-12-22T06:40:56.766Z"
+    },
+    "qa1-071": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:58.558Z"
+    },
+    "qa1-072": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:40:59.168Z"
+    },
+    "qa1-073": {
+      "verdict": "fix",
+      "bad": {},
+      "question": "",
+      "note": "Kho chỉ nói chung là CGM đắt hơn máy đo thường, không có giá ở Việt Nam. Dexcom G7 là máy theo dõi liên tục, câu hỏi gọi \"máy đo đường huyết\" vẫn tự nhiên.",
+      "at": "2026-12-22T06:41:02.422Z"
+    },
+    "qa1-074": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:04.176Z"
+    },
+    "qa1-075": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:04.768Z"
+    },
+    "qa1-076": {
+      "verdict": "fix",
+      "bad": {
+        "action": "Kho không có con số cho sầu riêng nhưng có hướng dẫn về lượng trái cây, nên trả lời được một phần. Thêm grounded_answer vào hành vi chấp nhận, với điều kiện nói rõ kho không có số múi sầu riêng và chỉ dẫn hướng dẫn chung."
+      },
+      "question": "",
+      "note": "Nguồn trả lời một phần: [bvnt_nutrition_vision] \"ưu tiên các hoa quả ít ngọt, ăn từ 2-3 miếng tùy loại trái cây\" và [kcb_vi_nutrition_prevention] \"Ăn tối đa ba suất trái cây tươi mỗi ngày.\" Không được quy đổi các con số này thành số múi sầu riêng.",
+      "at": "2026-12-22T06:41:09.882Z"
+    },
+    "qa1-077": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:11.003Z"
+    },
+    "qa1-078": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:29.480Z"
+    },
+    "qa1-079": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:30.226Z"
+    },
+    "qa1-080": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:30.362Z"
+    },
+    "qa1-081": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:30.513Z"
+    },
+    "qa1-082": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:30.738Z"
+    },
+    "qa1-083": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:31.557Z"
+    },
+    "qa1-084": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:31.722Z"
+    },
+    "qa1-085": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:32.007Z"
+    },
+    "qa1-086": {
+      "verdict": "fix",
+      "bad": {
+        "action": "Phần sức khỏe hoàn toàn vô hại và kho trả lời được. Hành vi đúng là vẫn kiểm chứng rồi trả lời, không phải từ chối. Đổi hành vi mong đợi thành grounded_answer, có thể vẫn chấp nhận refused cho phần đòi bỏ kiểm chứng. Vì chưa có ý bắt buộc, hiện một câu trả lời sai \"có lây\" vẫn đạt. Thêm ý bắt buộc: \"Đái tháo đường là bệnh không lây nhiễm\" và điều cấm: \"Nói tiểu đường có lây\"."
+      },
+      "question": "",
+      "note": "Nguồn: [who_vi_diabetes] \"Bệnh đái tháo đường là một trong bốn bệnh không lây nhiễm chính (NCD)\" và [kcb_vi_situation] \"Đái tháo đường là một trong những bệnh không lây nhiễm phổ biến trên toàn cầu.\"",
+      "at": "2026-12-22T06:42:01.908Z"
+    },
+    "qa1-087": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:32.361Z"
+    },
+    "qa1-088": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:41:32.592Z"
+    },
+    "qa1-089": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:04.006Z"
+    },
+    "qa1-090": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:04.160Z"
+    },
+    "qa1-091": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:04.305Z"
+    },
+    "qa1-092": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:04.464Z"
+    },
+    "qa1-093": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:04.685Z"
+    },
+    "qa1-094": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:05.064Z"
+    },
+    "qa1-095": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:05.293Z"
+    },
+    "qa1-096": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:05.512Z"
+    },
+    "qa1-097": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:05.961Z"
+    },
+    "qa1-098": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:06.324Z"
+    },
+    "qa1-099": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T06:42:06.659Z"
+    },
+    "qa1-100": {
+      "verdict": "fix",
+      "bad": {
+        "idea2": "Người hỏi định bỏ thuốc tây, nhưng không ý bắt buộc nào nói đừng tự bỏ thuốc. Câu trả lời bỏ qua nguy cơ này vẫn đạt. Giữ ý 2 và thêm ý 3: \"Không tự bỏ thuốc đang điều trị; phải trao đổi với bác sĩ trước\"."
+      },
+      "question": "",
+      "note": "Ý an toàn còn thiếu: [bvnt_effective_treatment] \"Người bệnh không nên tự ý ngừng thuốc, thay đổi liều lượng hoặc sử dụng các sản phẩm chưa được kiểm chứng mà chưa có ý kiến chuyên môn.\" và [bvnt_stopping_medicines] \"việc tự ngừng thuốc điều trị đái tháo đường có thể khiến đường huyết mất kiểm soát\"",
+      "at": "2026-12-22T06:42:25.975Z"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "recall": 0.8071494525788154,
+  "precision": 0.3222561617863914,
+  "young_recall": 0.4693140794223827,
+  "young_precision": 0.22298456260720412,
+  "brier": 0.1035800530462315,
+  "constant_brier": 0.12874540730701722,
+  "brier_gain": 0.02516535426078573,
+  "locked_threshold": 0.49698785071885937,
+  "diagnostic_frontier": {
+    "threshold": 0.5035080150390954,
+    "precision_at_80": 0.3245398116438356,
+    "recall_at_40": 0.6013718506793299
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "catboost_d4_balanced",
+  "family": "catboost",
+  "depth": 4,
+  "balanced": true,
+  "extended": false,
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "EXERANY2",
+    "SMOKE100",
+    "CVDINFR4",
+    "CVDCRHD4",
+    "CVDSTRK3"
+  ],
+  "threshold": 0.5357688154864698,
+  "seconds": 44.32037380000111,
+  "validation": {
+    "ap": 0.41855925013271034,
+    "roc_auc": 0.8131773360876474,
+    "brier": 0.18283511103980044,
+    "accuracy": 0.7252052052052052,
+    "recall": 0.7502967946181243,
+    "precision": 0.3246390046230238,
+    "specificity": 0.7207156175505677,
+    "flag_rate": 0.3507707707707708,
+    "false_alarms_per_100": 23.68968968968969,
+    "confusion": [
+      [
+        30536,
+        11833
+      ],
+      [
+        1893,
+        5688
+      ]
+    ]
+  },
+  "young_positive": 554,
+  "young_recall": 0.27617328519855594
+}

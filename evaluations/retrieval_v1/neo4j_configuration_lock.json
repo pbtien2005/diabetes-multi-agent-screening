@@ -1,0 +1,34 @@
+{
+  "signature": {
+    "backend": "neo4j",
+    "questions_sha256": "0d6706a2f3b3746dd1e38422196be83cb3b957a6d08fc214dbb57ab54593502a",
+    "index_manifest_sha256": "8babaeb116ed72ab6a087d68e07436c79cce531faf11db94604ab401632c221f",
+    "code_hashes": {
+      "src/retrieval/search.py": "dc55f5eadd3d135b95463506a7834c109a294e77f382bcb2d6fd915558790acd",
+      "src/retrieval/neo4j_backend.py": "6a0232b5b1583c304809906211ae583e080cb3faa8346ef2e3f6ad8e19529d1f",
+      "src/retrieval/embedding.py": "b4b8692033b79e66fb2bbde045a94b912e2c5e98b27aaf8f3b1a2cd8aa323e46",
+      "src/evaluation/retrieval.py": "d869fbdc0a79c084b79df886299b7b7ef680774a061797146a3aace0e4004802"
+    },
+    "modes": [
+      "lexical",
+      "vector",
+      "hybrid",
+      "hybrid_kg"
+    ],
+    "context_chunks": 8,
+    "vector_candidates": 20,
+    "lexical_candidates": 20,
+    "rrf_k": 60,
+    "graph_max_hops": 2,
+    "cosine_cutoff": 0.7,
+    "llm_query_rewrite": false,
+    "bilingual_vector_query": true,
+    "fusion_weights": {
+      "lexical": 1.0,
+      "vector": 3.0,
+      "graph": 0.5
+    }
+  },
+  "locked_after_dev_at": "2026-11-06T04:36:27.898501+00:00",
+  "dev_report_sha256": "cea7a3c4951414a86c5c52aa88807fb74b99852d62f80f6e03f01f9da8766f04"
+}

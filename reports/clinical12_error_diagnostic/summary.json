@@ -1,0 +1,63 @@
+{
+  "model_id": "clinical12_nested_v1_selected",
+  "candidate": {
+    "id": "catboost_d6",
+    "family": "catboost",
+    "depth": 6
+  },
+  "score": "raw_score",
+  "threshold": 0.515,
+  "registered_threshold": 0.5150067156527389,
+  "ranking": {
+    "train_oof": {
+      "n": 252368,
+      "prevalence": 0.14888971660432385,
+      "roc_auc": 0.8161125073865001,
+      "ap": 0.421449510147225,
+      "max_recall_at_precision40": 0.5345043246839654
+    },
+    "validation": {
+      "n": 49950,
+      "prevalence": 0.15177177177177179,
+      "roc_auc": 0.8210829006278091,
+      "ap": 0.43272675540344974,
+      "max_recall_at_precision40": 0.569713758079409
+    }
+  },
+  "validation_at_requested_threshold": {
+    "n": 49950,
+    "positives": 7581,
+    "tp": 6093,
+    "fp": 13274,
+    "tn": 29095,
+    "fn": 1488,
+    "flagged_rate": 0.38772772772772773,
+    "precision": 0.3146073217328445,
+    "recall": 0.8037198258804907,
+    "fpr": 0.3132950978309613
+  },
+  "validation_at_registered_threshold": {
+    "n": 49950,
+    "positives": 7581,
+    "tp": 6093,
+    "fp": 13274,
+    "tn": 29095,
+    "fn": 1488,
+    "flagged_rate": 0.38772772772772773,
+    "precision": 0.3146073217328445,
+    "recall": 0.8037198258804907,
+    "fpr": 0.3132950978309613
+  },
+  "demo_supported_at_requested_threshold": {
+    "n": 45043,
+    "positives": 6944,
+    "tp": 5575,
+    "fp": 12027,
+    "tn": 26072,
+    "fn": 1369,
+    "flagged_rate": 0.3907821415092245,
+    "precision": 0.3167253721168049,
+    "recall": 0.8028513824884793,
+    "fpr": 0.3156775768392871
+  }
+}

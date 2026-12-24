@@ -1,0 +1,984 @@
+{
+ "schema_version": 1,
+ "description": "Curated corpus expansion. Each entry allowlists exactly one HTTPS URL (no prefixes). Adding a URL here is an editorial decision: official public-health publishers only, no forums, no user content.",
+ "sources": [
+  {
+   "source_id": "niddk_diabetes_pregnancy",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_medicines_treatments",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "treatment",
+    "medicines"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_islet_transplantation",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments/pancreatic-islet-transplantation",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_artificial_pancreas",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/artificial-pancreas",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "management",
+    "devices"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_neuropathy_what_is",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_neuropathy_peripheral",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/peripheral-neuropathy",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_neuropathy_autonomic",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_neuropathy_focal",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/focal-neuropathies",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_neuropathy_proximal",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/proximal-neuropathy",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_sexual_bladder",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/sexual-bladder-problems",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_prevention_game_plan",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes/game-plan",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_overview",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_facts",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/definition-facts",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_symptoms",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/symptoms-causes",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy",
+    "symptoms"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_tests",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/tests-diagnosis",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy",
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_management",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/management-treatment",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy",
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_prevention",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/prevention",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_gestational_after_birth",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/after-your-baby-is-born",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "pregnancy",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "niddk_monogenic",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/monogenic-neonatal-mellitus-mody",
+   "publisher": "NIDDK",
+   "language": "en",
+   "topics": [
+    "types"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.niddk.nih.gov/copyright"
+   }
+  },
+  {
+   "source_id": "mlp_blood_glucose_test",
+   "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_urine_glucose_test",
+   "url": "https://medlineplus.gov/lab-tests/glucose-in-urine-test/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_ketones_blood",
+   "url": "https://medlineplus.gov/lab-tests/ketones-in-blood/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_ketones_urine",
+   "url": "https://medlineplus.gov/lab-tests/ketones-in-urine/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_microalbumin",
+   "url": "https://medlineplus.gov/lab-tests/microalbumin-creatinine-ratio/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "complications",
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_c_peptide",
+   "url": "https://medlineplus.gov/lab-tests/c-peptide-test/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis",
+    "types"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_cholesterol",
+   "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "risk"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_a1c_test",
+   "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_genetics_type1",
+   "url": "https://medlineplus.gov/genetics/condition/type-1-diabetes/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "types"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_genetics_type2",
+   "url": "https://medlineplus.gov/genetics/condition/type-2-diabetes/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "types",
+    "risk"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "mlp_genetics_mody",
+   "url": "https://medlineplus.gov/genetics/condition/maturity-onset-diabetes-of-the-young/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "types"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "who_obesity_and_overweight",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+   "publisher": "WHO",
+   "language": "en",
+   "topics": [
+    "risk"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.who.int/about/policies/publishing/copyright"
+   }
+  },
+  {
+   "source_id": "who_healthy_diet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+   "publisher": "WHO",
+   "language": "en",
+   "topics": [
+    "nutrition",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.who.int/about/policies/publishing/copyright"
+   }
+  },
+  {
+   "source_id": "who_physical_activity",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+   "publisher": "WHO",
+   "language": "en",
+   "topics": [
+    "exercise",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.who.int/about/policies/publishing/copyright"
+   }
+  },
+  {
+   "source_id": "kcb_vi_what_is",
+   "url": "https://daithaoduong.kcb.vn/dai-thao-duong-la-gi",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "overview"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_am_i_at_risk",
+   "url": "https://daithaoduong.kcb.vn/toi-co-nguy-co-bi-benh-khong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "risk"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_nutrition_prevention",
+   "url": "https://daithaoduong.kcb.vn/dinh-duong-hop-ly-de-phong-benh",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "nutrition",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_activity_prevention",
+   "url": "https://daithaoduong.kcb.vn/van-dong-the-luc-de-phong-benh",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "exercise",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_situation",
+   "url": "https://daithaoduong.kcb.vn/tinh-hinh-dai-thao-duong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "epidemiology"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_faq",
+   "url": "https://daithaoduong.kcb.vn/cau-hoi-thuong-gap",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "overview"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_treatment",
+   "url": "https://daithaoduong.kcb.vn/dieu-tri-dai-thao-duong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_obesity_reasons",
+   "url": "https://daithaoduong.kcb.vn/8-ty-ly-do-de-hanh-dong-chong-beo-phi",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "risk"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_cardiovascular",
+   "url": "https://daithaoduong.kcb.vn/benh-dai-thao-duong-co-lam-tang-nguy-co-dot-quy-nhoi-mau-co-tim-lam-the-nao-de-phong-ngua-va-quan-ly-bien-co-tim-mach-o-benh-nhan-dai-thao-duong-tip-2",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_weight_gain_treatment",
+   "url": "https://daithaoduong.kcb.vn/tang-can-do-tac-dung-phu-khi-dieu-tri-dai-thao-duong-lam-the-de-khac-phuc",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_diagnosis",
+   "url": "https://daithaoduong.kcb.vn/chan-doan-dai-thao-duong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "diagnosis"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_gestational",
+   "url": "https://daithaoduong.kcb.vn/dai-thao-duong-thai-ky",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "pregnancy"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_hidden",
+   "url": "https://daithaoduong.kcb.vn/ha-duong-huyet-nguy-co-khong-de-nhan-ra-p2",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_common",
+   "url": "https://daithaoduong.kcb.vn/ha-duong-huyet-thuc-te-pho-bien-hon-nhung-gi-bac-si-va-nguoi-benh-nghi",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_why",
+   "url": "https://daithaoduong.kcb.vn/tai-sao-toi-bi-ha-duong-huyet",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_danger",
+   "url": "https://daithaoduong.kcb.vn/su-nguy-hiem-cua-ha-duong-huyet-va-cac-he-luy-tren-lam-sang",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_quality_of_life",
+   "url": "https://daithaoduong.kcb.vn/anh-huong-cua-ha-duong-huyet-len-chat-luong-cuoc-song-cua-benh-nhan-va-gia-dinh",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_learn",
+   "url": "https://daithaoduong.kcb.vn/ban-dang-song-chung-voi-dai-thao-duong-hay-tim-hieu-ve-ha-duong-huyet",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_direct_indirect",
+   "url": "https://daithaoduong.kcb.vn/anh-huong-truc-tiep-va-gian-tiep-cua-ha-duong-huyet-len-cuoc-song-cua-ban-nhung-dieu-ban-co-the-chua-biet",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_cost",
+   "url": "https://daithaoduong.kcb.vn/ganh-nang-kinh-te-truc-tiep-va-gian-tiep-cua-ha-duong-huyet",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia",
+    "cost"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_hypo_barriers",
+   "url": "https://daithaoduong.kcb.vn/rao-can-ha-duong-huyet-doi-voi-bac-si-va-benh-nhan-trong-qua-trinh-dieu-tri-dai-thao-duong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "hypoglycemia"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_clinical_pathway",
+   "url": "https://daithaoduong.kcb.vn/quy-trinh-lam-sang-dieu-tri-dai-thao-duong",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_guideline",
+   "url": "https://daithaoduong.kcb.vn/huong-dan-chan-doan-va-dieu-tri",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "diagnosis",
+    "treatment"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_time_in_range",
+   "url": "https://daithaoduong.kcb.vn/xu-huong-kiem-soat-duong-huyet-toan-dien-qua-thong-so-moi-thoi-gian-duong-huyet-trong-muc-tieu-time-in-range",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "management"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "kcb_vi_cost_study",
+   "url": "https://daithaoduong.kcb.vn/tom-tat-nghien-cuu-ve-chi-phi-y-te-truc-tiep-cho-benh-dai-thao-duong-va-cac-bien-chung-tai-viet-nam",
+   "publisher": "Bộ Y tế",
+   "language": "vi",
+   "topics": [
+    "cost"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   },
+   "publisher_unit": "Cục Quản lý Khám, chữa bệnh"
+  },
+  {
+   "source_id": "bvnt_nutrition_vision",
+   "url": "https://benhviennoitiet.vn/dinh-duong-hop-ly-gop-phan-bao-ve-thi-luc-o-nguoi-benh-dai-thao-duong/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "nutrition",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_retinopathy_pregnancy",
+   "url": "https://benhviennoitiet.vn/benh-vong-mac-dai-thao-duong-o-phu-nu-mang-thai-nguy-co-tien-trien-va-nhung-dieu-can-luu-y/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "pregnancy",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_screening_day",
+   "url": "https://benhviennoitiet.vn/huong-ung-ngay-the-gioi-phong-chong-benh-dai-thao-duong-hay-chu-dong-tam-soat-phat-hien-som-benh-dai-thao-duong/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "screening"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "mlp_insulin_test",
+   "url": "https://medlineplus.gov/lab-tests/insulin-in-blood-test/",
+   "publisher": "MedlinePlus",
+   "language": "en",
+   "topics": [
+    "diagnosis",
+    "types"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://medlineplus.gov/about/using/usingcontent/"
+   }
+  },
+  {
+   "source_id": "bvnt_stopping_medicines",
+   "url": "https://benhviennoitiet.vn/huong-ung-ngay-the-gioi-phong-chong-dai-thao-duong-14-11-tu-ngung-thuoc-dai-thao-duong-nguoi-benh-doi-mat-voi-nhieu-nguy-co-tiem-an/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "treatment",
+    "management"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_nutrition_principles",
+   "url": "https://benhviennoitiet.vn/huong-ung-ngay-dai-thao-duong-the-gioi-14-11-dinh-duong-cho-nguoi-benh-dai-thao-duong-nhung-nguyen-tac-co-ban/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "nutrition"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_prediabetes_control",
+   "url": "https://benhviennoitiet.vn/kiem-soat-duong-huyet-chu-dong-ngan-ngua-tien-dai-thao-duong-tien-trien/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "prediabetes",
+    "prevention"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_exercise_eyes",
+   "url": "https://benhviennoitiet.vn/van-dong-dung-cach-la-chan-giup-nguoi-benh-dai-thao-duong-bao-ve-doi-mat/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "exercise",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_retinopathy_screening",
+   "url": "https://benhviennoitiet.vn/nguoi-benh-dai-thao-duong-dung-bo-qua-kham-sang-loc-phat-hien-som-bien-chung-vong-mac/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "screening",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_smoking_retinopathy",
+   "url": "https://benhviennoitiet.vn/thuoc-la-dai-thao-duong-va-benh-vong-mac-nguy-co-doi-voi-thi-luc/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "risk",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_hematuria",
+   "url": "https://benhviennoitiet.vn/tieu-ra-mau-dau-hieu-canh-bao-khong-nen-chu-quan-dac-biet-o-nguoi-benh-dai-thao-duong/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "complications",
+    "symptoms"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_oral_infection",
+   "url": "https://benhviennoitiet.vn/nhiem-trung-rang-mieng-tien-trien-nang-o-nguoi-benh-dai-thao-duong-dung-chu-quan-voi-nhung-viem-nhiem-ham-mat/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_effective_treatment",
+   "url": "https://benhviennoitiet.vn/dieu-tri-hieu-qua-benh-dai-thao-duong-chia-khoa-de-song-khoe-va-ngan-ngua-bien-chung/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "treatment",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_macular_edema",
+   "url": "https://benhviennoitiet.vn/phu-hoang-diem-do-dai-thao-duong-bien-chung-co-the-de-doa-thi-luc/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "bvnt_obesity_retinopathy",
+   "url": "https://benhviennoitiet.vn/thua-can-beo-phi-o-nguoi-benh-dai-thao-duong-lam-tang-nguy-co-benh-vong-mac/",
+   "publisher": "Bệnh viện Nội tiết Trung ương",
+   "language": "vi",
+   "topics": [
+    "risk",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review"
+   }
+  },
+  {
+   "source_id": "who_hypertension",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+   "publisher": "WHO",
+   "language": "en",
+   "topics": [
+    "risk",
+    "complications"
+   ],
+   "rights": {
+    "distribution": "metadata_only_pending_page_review",
+    "policy_url": "https://www.who.int/about/policies/publishing/copyright"
+   }
+  }
+ ]
+}

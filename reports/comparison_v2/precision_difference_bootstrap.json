@@ -1,0 +1,10 @@
+{
+  "replicates": 5000,
+  "seed": 2025,
+  "delta_precision_pp": 0.29676872434624135,
+  "conditional_95_percentile_interval_pp": [
+    0.07861119875065242,
+    0.507123416283751
+  ],
+  "scope": "Paired row bootstrap of fixed validation predictions; selection uncertainty excluded"
+}

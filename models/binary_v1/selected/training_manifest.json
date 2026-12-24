@@ -1,0 +1,36 @@
+{
+  "train_sha256": "fa613940449dea08aba9907310abeaf4f701c6bcc0855e5807299325ce2bb3de",
+  "validation_sha256": "66974eebaa5b782ac4f5c2cfba67601ad5907e6faa30ed7abaa0494d4b4ddbee",
+  "training_code_sha256": "488956a7a3a6595742ca2c13a78804c5e776b1f9d6f5994d1568d5095184d102",
+  "model_code_sha256": "8103ad5773f1aaa7ad0abce6e6b69b5d436a150587b5ea1f4f9fb880166d245d",
+  "versions": {
+    "python": "3.13.5",
+    "torch": "2.11.0+cpu",
+    "scikit_learn": "1.7.2",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "joblib": "1.5.2"
+  },
+  "train_rows": 252368,
+  "validation_rows": 49950,
+  "minimum_validation_recall": 0.75,
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "EXERANY2",
+    "SMOKE100",
+    "CVDINFR4",
+    "CVDCRHD4",
+    "CVDSTRK3"
+  ],
+  "primary_seed": 2025,
+  "replicate_seeds": [
+    2026,
+    2027
+  ],
+  "score_type": "uncalibrated_model_score"
+}

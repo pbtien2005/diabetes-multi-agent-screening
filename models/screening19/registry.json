@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "model_id": "screening19_mlp_v1",
+  "artifact_directory": "mlp_v1"
+}

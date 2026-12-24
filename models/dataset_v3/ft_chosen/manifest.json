@@ -1,0 +1,29 @@
+{
+  "family": "ft",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS",
+    "BLIND",
+    "EMPLOY1",
+    "CHCCOPD3",
+    "HAVARTH",
+    "_SMOKER3",
+    "CVDCRHD4"
+  ],
+  "threshold": 0.4745904207229614,
+  "threshold_rule": "highest precision with recall >= 0.85 on validation",
+  "model_sha256": "a1a7b85ac69dfafc2be48993cbaadf1dac56979657f59f4dc2b5383950b71513",
+  "status": "research_only",
+  "deployed": false
+}

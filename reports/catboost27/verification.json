@@ -1,0 +1,6 @@
+{
+  "geographic_folds_disjoint": true,
+  "oof_complete": true,
+  "model_calibrator_roundtrip": true,
+  "original_test_hash_matches": true
+}

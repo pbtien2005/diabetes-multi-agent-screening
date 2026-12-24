@@ -1,0 +1,409 @@
+{
+  "split": "validation",
+  "rows_in_split": 182344,
+  "rows_scored": 163202,
+  "young": 48035,
+  "flagged": 67041,
+  "margin": 0.05,
+  "factors": {
+    "bmi": {
+      "all": {
+        "without_factor": {
+          "n": 134306,
+          "raises_share": 0.9255282712611499,
+          "positive_share": 0.9603591797834795,
+          "median": 0.4519763826978022
+        },
+        "marked_unknown": {
+          "n": 134306,
+          "raises_share": 0.4524667550221137,
+          "positive_share": 0.5106175450091582,
+          "median": 0.009513078828294885
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 37496,
+          "raises_share": 0.7934179645828888,
+          "positive_share": 0.8782003413697461,
+          "median": 0.3029400208792261
+        },
+        "marked_unknown": {
+          "n": 37496,
+          "raises_share": 0.39918924685299767,
+          "positive_share": 0.4494346063580115,
+          "median": -0.04729893666901287
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 96810,
+          "raises_share": 0.9766966222497676,
+          "positive_share": 0.9921805598595187,
+          "median": 0.4920732264296166
+        },
+        "marked_unknown": {
+          "n": 96810,
+          "raises_share": 0.4731019522776573,
+          "positive_share": 0.5343146369176738,
+          "median": 0.02812720153183551
+        }
+      }
+    },
+    "inactivity": {
+      "all": {
+        "without_factor": {
+          "n": 38469,
+          "raises_share": 0.7616522394655437,
+          "positive_share": 0.859445267618082,
+          "median": 0.13001202891970842
+        },
+        "marked_unknown": {
+          "n": 38469,
+          "raises_share": 0.5821050716161065,
+          "positive_share": 0.6795861602849047,
+          "median": 0.08856055962649756
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 8000,
+          "raises_share": 0.50225,
+          "positive_share": 0.59625,
+          "median": 0.051327474221211866
+        },
+        "marked_unknown": {
+          "n": 8000,
+          "raises_share": 0.411625,
+          "positive_share": 0.483125,
+          "median": -0.011509078775914644
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 30469,
+          "raises_share": 0.8297613968295645,
+          "positive_share": 0.9285503298434474,
+          "median": 0.14059408978621946
+        },
+        "marked_unknown": {
+          "n": 30469,
+          "raises_share": 0.626866651350553,
+          "positive_share": 0.7311693852768387,
+          "median": 0.10427153461300001
+        }
+      }
+    },
+    "smoking": {
+      "all": {
+        "without_factor": {
+          "n": 18842,
+          "raises_share": 0.21850122067721048,
+          "positive_share": 0.28096805010083853,
+          "median": -0.13517184903656215
+        },
+        "marked_unknown": {
+          "n": 18842,
+          "raises_share": 0.2777306018469377,
+          "positive_share": 0.3544209744188515,
+          "median": -0.08217175476825675
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 5891,
+          "raises_share": 0.3096248514683415,
+          "positive_share": 0.39517908674248853,
+          "median": -0.06718972998096984
+        },
+        "marked_unknown": {
+          "n": 5891,
+          "raises_share": 0.42556442030215585,
+          "positive_share": 0.5060261415718893,
+          "median": 0.003970033741972578
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 12951,
+          "raises_share": 0.17705196509922014,
+          "positive_share": 0.2290170643193576,
+          "median": -0.16343503506433574
+        },
+        "marked_unknown": {
+          "n": 12951,
+          "raises_share": 0.2104856767817157,
+          "positive_share": 0.28546058219442516,
+          "median": -0.1099512450899982
+        }
+      }
+    },
+    "hypertension": {
+      "all": {
+        "without_factor": {
+          "n": 66885,
+          "raises_share": 0.9998205875756896,
+          "positive_share": 0.9999551468939224,
+          "median": 0.5961160350530887
+        },
+        "marked_unknown": {
+          "n": 66885,
+          "raises_share": 0.846363160648875,
+          "positive_share": 0.893414068924273,
+          "median": 0.2623051112626864
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 7882,
+          "raises_share": 0.9996193859426542,
+          "positive_share": 0.9998731286475514,
+          "median": 0.7824556994760773
+        },
+        "marked_unknown": {
+          "n": 7882,
+          "raises_share": 0.8316417153006851,
+          "positive_share": 0.8686881502156814,
+          "median": 0.3284970535411674
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 59003,
+          "raises_share": 0.9998474653831161,
+          "positive_share": 0.9999661034184703,
+          "median": 0.5798710224110877
+        },
+        "marked_unknown": {
+          "n": 59003,
+          "raises_share": 0.8483297459451214,
+          "positive_share": 0.8967171160788434,
+          "median": 0.2564209547508085
+        }
+      }
+    },
+    "cholesterol": {
+      "all": {
+        "without_factor": {
+          "n": 60269,
+          "raises_share": 0.9838225289950058,
+          "positive_share": 0.9937944880452637,
+          "median": 0.437933324641686
+        },
+        "marked_unknown": {
+          "n": 60269,
+          "raises_share": 0.9821135243657602,
+          "positive_share": 0.9931307969271101,
+          "median": 0.4760454208813684
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 7031,
+          "raises_share": 1.0,
+          "positive_share": 1.0,
+          "median": 0.7595213582834068
+        },
+        "marked_unknown": {
+          "n": 7031,
+          "raises_share": 0.9998577727208079,
+          "positive_share": 1.0,
+          "median": 1.208470103634796
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 53238,
+          "raises_share": 0.9816860137495774,
+          "positive_share": 0.9929749427100943,
+          "median": 0.4011240443200518
+        },
+        "marked_unknown": {
+          "n": 53238,
+          "raises_share": 0.9797700890341485,
+          "positive_share": 0.992223599684436,
+          "median": 0.42184679719402485
+        }
+      }
+    },
+    "heart": {
+      "all": {
+        "without_factor": {
+          "n": 14011,
+          "raises_share": 0.9103561487402755,
+          "positive_share": 0.9596745414317323,
+          "median": 0.24584717399048733
+        },
+        "marked_unknown": {
+          "n": 14011,
+          "raises_share": 0.6745414317322104,
+          "positive_share": 0.7706088073656413,
+          "median": 0.13299652206258328
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 605,
+          "raises_share": 0.9223140495867769,
+          "positive_share": 0.9421487603305785,
+          "median": 0.3734752205393552
+        },
+        "marked_unknown": {
+          "n": 605,
+          "raises_share": 0.9338842975206612,
+          "positive_share": 0.9636363636363636,
+          "median": 0.4889783275350447
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 13406,
+          "raises_share": 0.9098165000745935,
+          "positive_share": 0.9604654632254215,
+          "median": 0.24296117481404578
+        },
+        "marked_unknown": {
+          "n": 13406,
+          "raises_share": 0.6628375354318962,
+          "positive_share": 0.7618976577651798,
+          "median": 0.12545819210202236
+        }
+      }
+    },
+    "age": {
+      "all": {
+        "without_factor": {
+          "n": 115167,
+          "raises_share": 0.922191252702597,
+          "positive_share": 0.9380812211831514,
+          "median": 0.5810965911227018
+        },
+        "marked_unknown": {
+          "n": 115167,
+          "raises_share": 0.41863554664096486,
+          "positive_share": 0.5375498189585558,
+          "median": 0.014958524524562256
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 0,
+          "raises_share": null,
+          "positive_share": null,
+          "median": null
+        },
+        "marked_unknown": {
+          "n": 0,
+          "raises_share": null,
+          "positive_share": null,
+          "median": null
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 115167,
+          "raises_share": 0.922191252702597,
+          "positive_share": 0.9380812211831514,
+          "median": 0.5810965911227018
+        },
+        "marked_unknown": {
+          "n": 115167,
+          "raises_share": 0.41863554664096486,
+          "positive_share": 0.5375498189585558,
+          "median": 0.014958524524562256
+        }
+      }
+    },
+    "kidney": {
+      "all": {
+        "without_factor": {
+          "n": 7708,
+          "raises_share": 0.9994810586403736,
+          "positive_share": 0.9998702646600934,
+          "median": 0.5966974656265729
+        },
+        "marked_unknown": {
+          "n": 7708,
+          "raises_share": 0.9094447327451998,
+          "positive_share": 0.9452516865594188,
+          "median": 0.26476448484124393
+        }
+      },
+      "18-44": {
+        "without_factor": {
+          "n": 548,
+          "raises_share": 0.9945255474452555,
+          "positive_share": 1.0,
+          "median": 0.6946635123641189
+        },
+        "marked_unknown": {
+          "n": 548,
+          "raises_share": 0.8193430656934306,
+          "positive_share": 0.8777372262773723,
+          "median": 0.27101834061227914
+        }
+      },
+      "45+": {
+        "without_factor": {
+          "n": 7160,
+          "raises_share": 0.9998603351955307,
+          "positive_share": 0.9998603351955307,
+          "median": 0.5929313063996031
+        },
+        "marked_unknown": {
+          "n": 7160,
+          "raises_share": 0.916340782122905,
+          "positive_share": 0.9504189944134078,
+          "median": 0.26445285749565384
+        }
+      }
+    }
+  },
+  "factor_counts": {
+    "flagged": {
+      "0": 1,
+      "1": 423,
+      "2": 5303,
+      "3": 61314
+    },
+    "not_flagged": {
+      "0": 7056,
+      "1": 27668,
+      "2": 32091,
+      "3": 29346
+    }
+  },
+  "not_advice": {
+    "CHECKUP1": {
+      "n": 15784,
+      "falls_share": 0.996705524581855,
+      "median": -1.5164982232541875
+    },
+    "ALC_DAYS": {
+      "n": 20296,
+      "falls_share": 0.9831001182499015,
+      "median": -0.7990291184287854
+    }
+  },
+  "single_person_check": {
+    "rows": 200,
+    "largest_difference": 1.842648384098311e-06
+  },
+  "ranking": {
+    "candidates": 66617,
+    "sample": 300,
+    "permutations": 300,
+    "seed": 2025,
+    "same_first_as_shapley": 0.6,
+    "same_direction_as_shapley": 0.8990825688073395,
+    "other_references": {
+      "bmi": {
+        "BMI": 22.9
+      },
+      "age": {
+        "_AGE80": 44
+      }
+    },
+    "same_first_with_other_references": 0.7954576159238633
+  }
+}

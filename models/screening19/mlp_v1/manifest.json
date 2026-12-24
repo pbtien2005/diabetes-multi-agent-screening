@@ -1,0 +1,216 @@
+{
+  "schema_version": "screening19.v1",
+  "model_id": "screening19_mlp_v1",
+  "model_version": "1",
+  "family": "mlp",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS",
+    "BLIND",
+    "EMPLOY1",
+    "CHCCOPD3",
+    "HAVARTH",
+    "_SMOKER3",
+    "CVDCRHD4"
+  ],
+  "threshold": 0.46787795424461365,
+  "threshold_rule": "highest precision with recall >= 0.85 on validation",
+  "bundle_sha256": "cff94b6193a1fde9c1839bb210b900197d1f915781832f36926638b291ae16e9",
+  "target": "self_reported_diabetes_diagnosis",
+  "status": "research_only",
+  "negative_label_includes_prediabetes": true,
+  "calibration": "sigmoid_validation",
+  "architecture": "19 inputs, hidden layers 128 and 64, ReLU, dropout 0.2",
+  "best_epoch": 27,
+  "source_model_sha256": "4e24b9bb9c8eab9d5f49fd0032b2c45873cb2240ded56f553de9a2af397c860b",
+  "additional_artifact_hashes": {
+    "weights.pt": "9e39bca38dd3d5314071ac4843411ff69ec5d7b9db47c6bb666330470ffb6f07",
+    "preprocessor.joblib": "cea70ace78830db285748adfbbbb4a6120c1b15e2a911d459cb08610b23a3684",
+    "training_history.json": "4b6ecde2fc8f510537a439798dbbaf80f19e45fa02f980fed4d17e1807297841"
+  },
+  "feature_schema": {
+    "_AGE80": {
+      "label": "Tuổi",
+      "kind": "integer",
+      "min": 18,
+      "max": 80,
+      "required_for_score": true,
+      "help": "80 đại diện cho tuổi từ 80 trở lên."
+    },
+    "BMI": {
+      "label": "Chỉ số BMI",
+      "kind": "number",
+      "min": 0.01,
+      "max": 99.99,
+      "unit": "kg/m²",
+      "required_for_score": true,
+      "help": "BMI = cân nặng (kg) / bình phương chiều cao (m)."
+    },
+    "SEXVAR": {
+      "label": "Giới tính theo biến khảo sát",
+      "kind": "category",
+      "choices": {
+        "1": "Nam",
+        "2": "Nữ"
+      }
+    },
+    "GENHLTH": {
+      "label": "Tự đánh giá sức khỏe tổng quát",
+      "kind": "category",
+      "choices": {
+        "1": "Rất tốt (excellent)",
+        "2": "Tốt (very good)",
+        "3": "Khá (good)",
+        "4": "Trung bình (fair)",
+        "5": "Kém (poor)"
+      }
+    },
+    "BPHIGH6": {
+      "label": "Từng được thông báo tăng huyết áp",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Chỉ trong thai kỳ",
+        "3": "Không",
+        "4": "Huyết áp ranh giới / tiền tăng huyết áp"
+      }
+    },
+    "TOLDHI3": {
+      "label": "Từng được thông báo cholesterol cao",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "CHCKDNY2": {
+      "label": "Từng được thông báo bệnh thận",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Câu hỏi BRFSS không tính sỏi thận, nhiễm trùng bàng quang hoặc tiểu không tự chủ."
+    },
+    "CHECKUP1": {
+      "label": "Lần khám sức khỏe định kỳ gần nhất",
+      "kind": "category",
+      "choices": {
+        "1": "Trong 1 năm",
+        "2": "Từ 1 đến dưới 2 năm",
+        "3": "Từ 2 đến dưới 5 năm",
+        "4": "Từ 5 năm trở lên",
+        "8": "Chưa từng"
+      }
+    },
+    "EXERANY2": {
+      "label": "Có tập thể dục trong 30 ngày qua",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Không tính hoạt động trong công việc."
+    },
+    "CVDINFR4": {
+      "label": "Từng được thông báo nhồi máu cơ tim",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "DIFFWALK": {
+      "label": "Khó đi lại hoặc leo cầu thang",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "MENTHLTH": {
+      "label": "Số ngày sức khỏe tinh thần kém trong 30 ngày qua",
+      "kind": "integer",
+      "min": 0,
+      "max": 30,
+      "unit": "ngày"
+    },
+    "ALC_DAYS": {
+      "label": "Số ngày uống rượu bia trong 30 ngày qua",
+      "kind": "integer",
+      "min": 0,
+      "max": 30,
+      "unit": "ngày"
+    },
+    "BLIND": {
+      "label": "Mù hoặc rất khó nhìn, kể cả khi đeo kính",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "EMPLOY1": {
+      "label": "Tình trạng việc làm",
+      "kind": "category",
+      "choices": {
+        "1": "Làm công ăn lương",
+        "2": "Tự làm chủ",
+        "3": "Thất nghiệp từ 1 năm trở lên",
+        "4": "Thất nghiệp dưới 1 năm",
+        "5": "Nội trợ",
+        "6": "Học sinh, sinh viên",
+        "7": "Đã nghỉ hưu",
+        "8": "Không có khả năng làm việc"
+      }
+    },
+    "CHCCOPD3": {
+      "label": "Từng được thông báo bệnh phổi mạn tính (COPD)",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Gồm COPD, khí phế thũng và viêm phế quản mạn tính."
+    },
+    "HAVARTH": {
+      "label": "Từng được thông báo viêm khớp",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Gồm viêm khớp, viêm khớp dạng thấp, gút, lupus và đau cơ xơ hóa."
+    },
+    "_SMOKER3": {
+      "label": "Tình trạng hút thuốc",
+      "kind": "category",
+      "choices": {
+        "1": "Đang hút mỗi ngày",
+        "2": "Thỉnh thoảng hút",
+        "3": "Đã bỏ",
+        "4": "Chưa từng hút"
+      },
+      "help": "Chưa từng hút nghĩa là hút dưới 100 điếu trong đời."
+    },
+    "CVDCRHD4": {
+      "label": "Từng được thông báo đau thắt ngực hoặc bệnh mạch vành",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "2025_50k",
+  "rows": 50000,
+  "features": 22,
+  "seed": 2025,
+  "train_prevalence": 0.14888,
+  "years": {
+    "2025": 50000
+  },
+  "train": {
+    "ap": 0.6272481171174682,
+    "roc_auc": 0.8999014981252506,
+    "diagnostic_precision_at_recall80": 0.4297771045228306,
+    "diagnostic_recall": 0.8003761418592155,
+    "diagnostic_threshold": 0.5885663482287816
+  },
+  "validation": {
+    "ap": 0.423503432559197,
+    "roc_auc": 0.8153119400859135,
+    "diagnostic_precision_at_recall80": 0.30989729702110264,
+    "diagnostic_recall": 0.8000263817438332,
+    "diagnostic_threshold": 0.46110007398258135
+  },
+  "seconds": 2.3666634999681264
+}

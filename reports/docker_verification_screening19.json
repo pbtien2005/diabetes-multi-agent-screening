@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "date": "2026-12-24",
+  "scope": "local Docker stack, tested on ports 8010 and 8511",
+  "image_id": "sha256:20852369b157d5a2f624ba701503d40ebce783683dd0de31044118f6025c0f6f",
+  "image_size": "3.37GB",
+  "services_healthy": [
+    "api",
+    "neo4j"
+  ],
+  "ui_http_status": 200,
+  "model_id": "screening19_mlp_v1",
+  "schema_version": "screening19.v1",
+  "sample_profiles": {
+    "same_as_local_model": 12,
+    "total": 12
+  },
+  "ui_assessment_score": 0.7237,
+  "question_test": {
+    "questions": 1,
+    "answer_status": "complete",
+    "evidence": 20,
+    "llm": "Groq, then Claude Haiku 5.5 for the answer after Groq failed"
+  },
+  "neo4j_graph": {
+    "version": "v2-bge-m3",
+    "concepts": 261,
+    "relations": 667
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "uid": 10001,
+    "env_file_in_image": false,
+    "pip_check": "No broken requirements found."
+  },
+  "mounted_read_only": [
+    "knowledge/rag_v2",
+    "knowledge/index"
+  ]
+}

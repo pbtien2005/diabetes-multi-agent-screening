@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {
+      "rerank_limit": 40,
+      "results": 8,
+      "seconds": 35.19736700000067
+    },
+    {
+      "rerank_limit": 80,
+      "results": 8,
+      "seconds": 55.44223349999811
+    }
+  ],
+  "scope": "one CPU smoke question per candidate count; not a latency distribution"
+}

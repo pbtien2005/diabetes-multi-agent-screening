@@ -1,0 +1,179 @@
+{
+  "threshold": 0.46787795424461365,
+  "checked_rows": 3000,
+  "checked_levels": {
+    "test_soon": 1149,
+    "test_routine": 1142,
+    "consider_testing": 26,
+    "no_immediate_need": 683
+  },
+  "different_levels": 0,
+  "groups": {
+    "all": {
+      "n": 182350,
+      "positives": 25384,
+      "methods": {
+        "model": {
+          "advised_share": 0.41044694269262405,
+          "recall": 0.8494721084147494,
+          "precision": 0.288102077627096
+        },
+        "criteria": {
+          "advised_share": 0.7720756786399781,
+          "recall": 0.9667901040025213,
+          "precision": 0.17431173111344717
+        },
+        "either": {
+          "advised_share": 0.7806142034548944,
+          "recall": 0.9771509612354239,
+          "precision": 0.17425269591485476
+        }
+      },
+      "levels": {
+        "test_soon": {
+          "n": 73288,
+          "share": 0.4019084178777077,
+          "positive_share": 0.2906342102390569,
+          "share_of_positives": 0.8391112511818468
+        },
+        "test_routine": {
+          "n": 67500,
+          "share": 0.37016726076227036,
+          "positive_share": 0.048014814814814816,
+          "share_of_positives": 0.12767885282067445
+        },
+        "consider_testing": {
+          "n": 1557,
+          "share": 0.00853852481491637,
+          "positive_share": 0.1689145793192036,
+          "share_of_positives": 0.010360857232902615
+        },
+        "no_immediate_need": {
+          "n": 40005,
+          "share": 0.21938579654510557,
+          "positive_share": 0.014498187726534183,
+          "share_of_positives": 0.02284903876457611
+        }
+      }
+    },
+    "18-44": {
+      "n": 53991,
+      "positives": 1874,
+      "methods": {
+        "model": {
+          "advised_share": 0.09451575262543757,
+          "recall": 0.5458911419423693,
+          "precision": 0.2004703115814227
+        },
+        "criteria": {
+          "advised_share": 0.23020503417236207,
+          "recall": 0.5501600853788687,
+          "precision": 0.08295116260358838
+        },
+        "either": {
+          "advised_share": 0.2590431738623104,
+          "recall": 0.6905016008537886,
+          "precision": 0.09252109252109252
+        }
+      },
+      "levels": {
+        "test_soon": {
+          "n": 3546,
+          "share": 0.06567761293548925,
+          "positive_share": 0.21432600112803157,
+          "share_of_positives": 0.4055496264674493
+        },
+        "test_routine": {
+          "n": 8883,
+          "share": 0.1645274212368728,
+          "positive_share": 0.03050771135877519,
+          "share_of_positives": 0.14461045891141944
+        },
+        "consider_testing": {
+          "n": 1557,
+          "share": 0.028838139689948326,
+          "positive_share": 0.1689145793192036,
+          "share_of_positives": 0.14034151547491996
+        },
+        "no_immediate_need": {
+          "n": 40005,
+          "share": 0.7409568261376897,
+          "positive_share": 0.014498187726534183,
+          "share_of_positives": 0.3094983991462113
+        }
+      }
+    },
+    "45+": {
+      "n": 128359,
+      "positives": 23510,
+      "methods": {
+        "model": {
+          "advised_share": 0.5433354887464066,
+          "recall": 0.8736707783921736,
+          "precision": 0.2945140661294485
+        },
+        "criteria": {
+          "advised_share": 1.0,
+          "recall": 1.0,
+          "precision": 0.18315817356009317
+        },
+        "either": {
+          "advised_share": 1.0,
+          "recall": 1.0,
+          "precision": 0.18315817356009317
+        }
+      },
+      "levels": {
+        "test_soon": {
+          "n": 69742,
+          "share": 0.5433354887464066,
+          "positive_share": 0.2945140661294485,
+          "share_of_positives": 0.8736707783921736
+        },
+        "test_routine": {
+          "n": 58617,
+          "share": 0.4566645112535934,
+          "positive_share": 0.050667894979272224,
+          "share_of_positives": 0.12632922160782645
+        },
+        "consider_testing": {
+          "n": 0,
+          "share": 0.0,
+          "positive_share": null,
+          "share_of_positives": 0.0
+        },
+        "no_immediate_need": {
+          "n": 0,
+          "share": 0.0,
+          "positive_share": null,
+          "share_of_positives": 0.0
+        }
+      }
+    }
+  },
+  "young_missed_by_model": 851,
+  "young_missed_caught_by_criteria": 271,
+  "young_recall_ci95": {
+    "model": [
+      0.5229455709711847,
+      0.5672491995731056
+    ],
+    "either": [
+      0.6691568836712913,
+      0.7113127001067235
+    ]
+  },
+  "bootstraps": 2000,
+  "seed": 2025,
+  "missing_bmi": 17544,
+  "missing_bmi_young": 5677,
+  "young_with_bmi": {
+    "n": 48314,
+    "positives": 1694,
+    "model_recall": 0.5548996458087367,
+    "either_recall": 0.7148760330578512,
+    "either_advised_share": 0.2796083950821708,
+    "consider_testing_n": 1080,
+    "consider_testing_positive_share": 0.16666666666666666
+  }
+}

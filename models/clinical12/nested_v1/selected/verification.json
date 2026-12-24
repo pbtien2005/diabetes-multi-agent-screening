@@ -1,0 +1,40 @@
+{
+  "roundtrip_profiles": 32,
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "source_signature": {
+    "code_hashes": {
+      "experiments\\run_clinical_study.py": "2f21770aefccdd837ec67713a80a0b2afc01c2bf58f9fa02a5e5af5c0589158f",
+      "src\\data\\profile.py": "9d1d9541019f45517a70551b184423e8ad3bbea932fd44f6349f5c239d84c5b8",
+      "src\\data\\protocol.py": "0ab574d0271d58cc14cd77b712d5fe15db6c0a88c6f080d00ad33acf5be9a808",
+      "src\\prediction\\training.py": "8e1dcdff53f2e15d61c5928c68da6bd238bdd56670b73ac77db2351ccebebebd",
+      "src\\prediction\\candidates.py": "792569bc043a4756c7ca4bba1339a83cf208bf6f6a9d903e0f13e7350c05215e",
+      "src\\prediction\\study.py": "e4b0b5242a3de30c63bc9b5df536f79f23ea4044c7809045b597d7d437c2c11a"
+    },
+    "run_id": "nested_v1",
+    "train_sha256": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "python": "3.13.5",
+    "versions": {
+      "numpy": "2.3.3",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.11.0",
+      "catboost": "1.2.10",
+      "joblib": "1.5.2"
+    },
+    "external_holdouts_read": false
+  },
+  "status": "passed"
+}

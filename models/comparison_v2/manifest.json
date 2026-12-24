@@ -1,0 +1,21 @@
+{
+  "catboost_version": "1.2.10",
+  "script_sha256": "c4ca61f6bbd3dc3111ce3c00720a3a1ac6f4ae8ff799de20b394d9c823d7b26f",
+  "data": {
+    "train": "fa613940449dea08aba9907310abeaf4f701c6bcc0855e5807299325ce2bb3de",
+    "validation": "66974eebaa5b782ac4f5c2cfba67601ad5907e6faa30ed7abaa0494d4b4ddbee"
+  },
+  "raw_sha256": "ed14b6a46a7bd320fd1fbd7273877c9a4947d7c0f3a3be59f3edd1b0a7324ae0",
+  "old_test_report_sha256": "269c2e1032234810df6c803c8da2c8f5bd547b1587cb4a45c7e9f4a574f511e7",
+  "configs_per_family": 6,
+  "seed": 2025,
+  "minimum_recall": 0.75,
+  "expanded_trigger": "best base precision <= 0.33",
+  "expanded_features": [
+    "SLEPTIM1",
+    "PHYSHLTH",
+    "MENTHLTH",
+    "DIFFWALK",
+    "EDUCA"
+  ]
+}

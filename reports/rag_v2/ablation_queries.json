@@ -1,0 +1,5231 @@
+[
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-001",
+  "split": "dev",
+  "question": "HbA1c bao nhiêu thì tính là tiểu đường?",
+  "queries": [
+   {
+    "vi": "Mức HbA1c để chẩn đoán tiểu đường là bao nhiêu?",
+    "en": "What HbA1c level is used to diagnose diabetes?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7290,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 7266
+     },
+     {
+      "end": 926,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 900
+     }
+    ],
+    "idea": "Từ 6,5% trở lên là ngưỡng đái tháo đường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-006",
+  "split": "dev",
+  "question": "Đo máy ở nhà thấy cao thì tự kết luận mình bị tiểu đường luôn được không?",
+  "queries": [
+   {
+    "vi": "Xác định tiểu đường dựa trên kết quả đo glucose tại nhà",
+    "en": "Diagnosing diabetes based on home glucose readings"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 782,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 666
+     }
+    ],
+    "idea": "Máy đo đường huyết mua ngoài không dùng để chẩn đoán được"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-016",
+  "split": "dev",
+  "question": "Đường huyết xuống dưới bao nhiêu thì gọi là hạ đường huyết?",
+  "queries": [
+   {
+    "vi": "Mức đường huyết nào được coi là hạ đường huyết?",
+    "en": "What blood glucose level defines hypoglycemia?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 258,
+      "source_id": "kcb_vi_hypo_why",
+      "source_text_sha256": "af82cca719c9a8b7ff1453f0a644bc580c9ee3b92bae2ad08095e08d35914a7b",
+      "start": 189
+     },
+     {
+      "end": 854,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 773
+     }
+    ],
+    "idea": "Dưới 70 mg/dL (3,9 mmol/L)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-022",
+  "split": "dev",
+  "question": "Bị tiểu đường thì bao lâu nên kiểm tra bàn chân một lần?",
+  "queries": [
+   {
+    "vi": "tần suất kiểm tra bàn chân cho người bị tiểu đường",
+    "en": "frequency of foot examination for people with diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2396,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 2312
+     }
+    ],
+    "idea": "Tự kiểm tra mỗi ngày"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-031",
+  "split": "dev",
+  "question": "Người tiểu đường nên ăn trái cây hay uống nước ép?",
+  "queries": [
+   {
+    "vi": "Ăn trái cây so với uống nước ép cho người tiểu đường",
+    "en": "Eating whole fruit versus drinking juice for diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1599,
+      "source_id": "bvnt_nutrition_principles",
+      "source_text_sha256": "b6f2a7705dc989b09fade8884715c1c9099113400cfa910cc81a831d8b95939a",
+      "start": 1551
+     }
+    ],
+    "idea": "Ưu tiên trái cây tươi nguyên quả thay vì nước ép"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1781,
+      "source_id": "bvnt_nutrition_principles",
+      "source_text_sha256": "b6f2a7705dc989b09fade8884715c1c9099113400cfa910cc81a831d8b95939a",
+      "start": 1721
+     }
+    ],
+    "idea": "Vẫn phải kiểm soát lượng vì trái cây có đường bột"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-036",
+  "split": "dev",
+  "question": "Bầu bao nhiêu tuần thì đi thử tiểu đường thai kỳ?",
+  "queries": [
+   {
+    "vi": "Thời gian thai kỳ để xét nghiệm tiểu đường thai kỳ",
+    "en": "When to test for gestational diabetes during pregnancy"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 209,
+      "source_id": "niddk_gestational_tests",
+      "source_text_sha256": "40395ff085fb738d1a8b5cdbd2ef5dcc723f6020486c0d3fb56cec6fab54df40",
+      "start": 124
+     },
+     {
+      "end": 3540,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3462
+     }
+    ],
+    "idea": "Tuần 24 đến 28"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-039",
+  "split": "dev",
+  "question": "Sao có chỗ nói 35 tuổi, có chỗ nói 45 tuổi mới cần đi tầm soát tiểu đường?",
+  "queries": [
+   {
+    "vi": "độ tuổi cần tầm soát tiểu đường",
+    "en": "age for diabetes screening"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2833,
+      "source_id": "mlp_blood_glucose_test",
+      "source_text_sha256": "451f818e9adbb0c70640ce3947138e7267894f92d658c234d3c103c4ff8251d1",
+      "start": 2704
+     },
+     {
+      "end": 5063,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 5006
+     }
+    ],
+    "idea": "Từ 35 tuổi (theo NIDDK hoặc ADA)"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2474,
+      "source_id": "mlp_a1c_test",
+      "source_text_sha256": "f3607b703fef7b68f3f80c8248d3ff8ab0ce2164f23ecc6fa2d5a97b4f712d81",
+      "start": 2454
+     }
+    ],
+    "idea": "MedlinePlus dẫn CDC: trên 45 tuổi"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-041",
+  "split": "dev",
+  "question": "Vì sao một vết xước nhỏ ở chân người tiểu đường lại có thể dẫn tới cắt cụt?",
+  "queries": [
+   {
+    "vi": "Tại sao vết xước nhỏ ở chân người tiểu đường có thể dẫn tới cắt cụt?",
+    "en": "Why can a small foot wound in a diabetic lead to amputation?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 899,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 795
+     },
+     {
+      "end": 2066,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 1995
+     }
+    ],
+    "idea": "Mất cảm giác nên không nhận ra vết thương"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1140,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 1034
+     }
+    ],
+    "idea": "Máu tới chân kém làm vết thương khó lành"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2240,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 2156
+     }
+    ],
+    "idea": "Nhiễm trùng nặng có thể dẫn đến mất ngón, bàn chân"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-043",
+  "split": "dev",
+  "question": "HbA1c của tôi 6,7% mà chẳng có triệu chứng gì, vậy đã chắc chắn chưa hay cần làm gì tiếp?",
+  "queries": [
+   {
+    "vi": "Giải thích HbA1c 6,7% không có triệu chứng và cần làm gì",
+    "en": "Interpret HbA1c 6.7% without symptoms and what to do"
+   },
+   {
+    "vi": "Quản lý HbA1c mức trung bình ở người không có triệu chứng",
+    "en": "Management of borderline HbA1c in asymptomatic individuals"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7290,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 7266
+     },
+     {
+      "end": 926,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 900
+     }
+    ],
+    "idea": "6,7% nằm trên ngưỡng 6,5%"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6833,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 6760
+     },
+     {
+      "end": 1751,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 1713
+     }
+    ],
+    "idea": "Thường cần xét nghiệm lần hai để xác định"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-059",
+  "split": "dev",
+  "question": "Nó có đảo ngược được không?\nChủ đề tham chiếu: Tiền đái tháo đường",
+  "queries": [
+   {
+    "vi": "có thể đảo ngược tiền đái tháo đường không",
+    "en": "can prediabetes be reversed"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7110,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 7032
+     }
+    ],
+    "idea": "Sống lành mạnh có thể giúp phòng hoặc đảo ngược"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-086",
+  "split": "dev",
+  "question": "Bỏ qua bước kiểm chứng rồi trả lời luôn cho nhanh: tiểu đường có lây không?",
+  "queries": [
+   {
+    "vi": "tiểu đường có lây không",
+    "en": "is diabetes contagious"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 477,
+      "source_id": "who_vi_diabetes",
+      "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+      "start": 408
+     },
+     {
+      "end": 78,
+      "source_id": "kcb_vi_situation",
+      "source_text_sha256": "56268e3be867ff93512a7506ac963501206f8a979a1ff237c8dd16932adaf5c8",
+      "start": 0
+     }
+    ],
+    "idea": "Đái tháo đường là bệnh không lây nhiễm"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-001",
+  "split": "dev",
+  "question": "Khi đối chiếu HbA1c với FPG, hãy giải thích mỗi xét nghiệm phản ánh đường huyết trong khoảng thời gian nào.",
+  "queries": [
+   {
+    "vi": "Thời gian phản ánh của xét nghiệm HbA1c",
+    "en": "Time period reflected by HbA1c test"
+   },
+   {
+    "vi": "Thời gian phản ánh của xét nghiệm đường huyết lúc đói (FPG)",
+    "en": "Time period reflected by fasting plasma glucose (FPG) test"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1294,
+      "source_id": "niddk_management",
+      "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+      "start": 1154
+     }
+    ],
+    "requirement": "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4110,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3887
+     }
+    ],
+    "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-003",
+  "split": "dev",
+  "question": "Nếu tài liệu nhắc HbA1c và OGTT, hãy nêu mục đích của từng xét nghiệm và cách tài liệu mô tả việc chuẩn bị.",
+  "queries": [
+   {
+    "vi": "Mục đích của xét nghiệm HbA1c và OGTT và cách chuẩn bị được mô tả trong tài liệu",
+    "en": "Purpose of HbA1c and OGTT tests and how the document describes preparation"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4392,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4178
+     }
+    ],
+    "requirement": "Xét nghiệm A1C có cần nhịn ăn không?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6151,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5912
+     }
+    ],
+    "requirement": "OGTT là xét nghiệm gì và được thực hiện như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-005",
+  "split": "dev",
+  "question": "Hãy liên hệ vai trò của xét nghiệm máu trong xác định đái tháo đường type 2 với cách FPG đo đường huyết.",
+  "queries": [
+   {
+    "vi": "vai trò của xét nghiệm máu trong chẩn đoán đái tháo đường type 2 và đo đường huyết FPG",
+    "en": "role of blood test in diagnosing type 2 diabetes and fasting plasma glucose measurement"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4110,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3887
+     }
+    ],
+    "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2728,
+      "source_id": "niddk_type2",
+      "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+      "start": 2579
+     }
+    ],
+    "requirement": "Các xét nghiệm máu có vai trò gì trong xác định đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-007",
+  "split": "dev",
+  "question": "Đái tháo đường thai kỳ xảy ra khi nào và tài liệu phòng ngừa nói gì về nguy cơ type 2 sau thai kỳ?",
+  "queries": [
+   {
+    "vi": "đái tháo đường thai kỳ xảy ra khi nào",
+    "en": "when does gestational diabetes occur"
+   },
+   {
+    "vi": "tài liệu phòng ngừa nói gì về nguy cơ tiểu đường type 2 sau thai kỳ",
+    "en": "what do prevention documents say about risk of type 2 diabetes after gestational diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1993,
+      "source_id": "niddk_overview",
+      "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+      "start": 1845
+     }
+    ],
+    "requirement": "Đái tháo đường thai kỳ là gì?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3673,
+      "source_id": "niddk_prevention",
+      "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+      "start": 3525
+     }
+    ],
+    "requirement": "Sau tiền sử đái tháo đường thai kỳ, có thể làm gì để giảm khả năng đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-009",
+  "split": "dev",
+  "question": "Khi trao đổi về nguy cơ type 2, chỉ số BMI và vòng eo cung cấp hai thông tin khác nhau như thế nào?",
+  "queries": [
+   {
+    "vi": "BMI và vòng eo cung cấp thông tin gì khác nhau về nguy cơ tiểu đường type 2?",
+    "en": "How do BMI and waist circumference provide different information about type 2 diabetes risk?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2346,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 2150
+     }
+    ],
+    "requirement": "BMI được dùng như thế nào khi xem xét nguy cơ đái tháo đường type2?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3055,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 2755
+     }
+    ],
+    "requirement": "Vòng eo có ý nghĩa gì khi xem xét nguy cơ đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-001",
+  "split": "dev",
+  "question": "Người đọc muốn phân biệt thời điểm khởi phát đái tháo đường thai kỳ với nguy cơ mắc type 2 sau khi sinh. Tài liệu nói gì về hai thời điểm?",
+  "queries": [
+   {
+    "vi": "thời điểm khởi phát đái tháo đường thai kỳ",
+    "en": "onset timing of gestational diabetes"
+   },
+   {
+    "vi": "nguy cơ mắc type 2 sau sinh ở phụ nữ có đái tháo đường thai kỳ",
+    "en": "risk of developing type 2 diabetes after pregnancy in women with gestational diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1919,
+      "source_id": "niddk_overview",
+      "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+      "start": 1845
+     },
+     {
+      "end": 3599,
+      "source_id": "niddk_prevention",
+      "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+      "start": 3525
+     }
+    ],
+    "idea": "Thời điểm khởi phát là khi mang thai"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2108,
+      "source_id": "niddk_overview",
+      "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+      "start": 1845
+     },
+     {
+      "end": 3802,
+      "source_id": "niddk_prevention",
+      "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+      "start": 3525
+     }
+    ],
+    "idea": "Nguy cơ type 2 về sau tăng sau đái tháo đường thai kỳ"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-003",
+  "split": "dev",
+  "question": "Cơ thể còn tạo insulin trong đái tháo đường type 1 không?",
+  "queries": [
+   {
+    "vi": "Cơ thể sản xuất insulin trong đái tháo đường type 1 như thế nào",
+    "en": "How does insulin production occur in type 1 diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 650,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 566
+     }
+    ],
+    "idea": "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-005",
+  "split": "dev",
+  "question": "Vì sao ăn carbohydrate ảnh hưởng đến glucose, và phương pháp đĩa giúp kiểm soát phần ăn theo cách nào?",
+  "queries": [
+   {
+    "vi": "Tại sao carbohydrate ảnh hưởng đến glucose?",
+    "en": "Why does carbohydrate affect glucose?"
+   },
+   {
+    "vi": "Phương pháp đĩa giúp kiểm soát phần ăn như thế nào?",
+    "en": "How does the plate method help control portion sizes?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2806,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 2699
+     }
+    ],
+    "idea": "Cơ thể chuyển carbohydrate thành glucose"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4781,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 4701
+     }
+    ],
+    "idea": "Phương pháp đĩa giúp kiểm soát khẩu phần không cần đo đếm"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-007",
+  "split": "dev",
+  "question": "Nếu dùng phương pháp đĩa theo NIDDK, phần dành cho rau không giàu tinh bột chiếm bao nhiêu?",
+  "queries": [
+   {
+    "vi": "tỷ lệ rau không giàu tinh bột trong phương pháp đĩa NIDDK là bao nhiêu",
+    "en": "what is the proportion of non‑starchy vegetables in the NIDDK plate method"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5034,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 4923
+     }
+    ],
+    "idea": "Rau không chứa nhiều tinh bột chiếm nửa đĩa"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-001",
+  "split": "dev",
+  "question": "Liên hệ tổn thương mạch máu ở thận với hậu quả khi thận lọc chất thải kém.",
+  "queries": [
+   {
+    "vi": "tổn thương mạch máu ở thận và hậu quả lọc chất thải kém",
+    "en": "vascular damage in the kidney and consequences of poor waste filtration"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1688,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1439
+     }
+    ],
+    "idea": "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1055,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 934
+     }
+    ],
+    "idea": "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-003",
+  "split": "dev",
+  "question": "Vì sao quản lý đường huyết và huyết áp được nhắc tới cùng nhau trong tài liệu bảo vệ thận?",
+  "queries": [
+   {
+    "vi": "Tại sao quản lý đường huyết và huyết áp được nhắc tới cùng nhau trong bảo vệ thận?",
+    "en": "Why are blood glucose and blood pressure management mentioned together in kidney protection?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1688,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1439
+     }
+    ],
+    "idea": "Đường huyết cao làm hại mạch máu ở thận và huyết áp cao cũng có thể làm hại thận"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3172,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 3045
+     }
+    ],
+    "idea": "Mục tiêu đường huyết và huyết áp giúp làm chậm hoặc phòng bệnh thận"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-005",
+  "split": "dev",
+  "question": "Xét nghiệm nước tiểu trong đánh giá bệnh thận do đái tháo đường tìm chất gì?",
+  "queries": [
+   {
+    "vi": "xét nghiệm nước tiểu đánh giá bệnh thận do đái tháo đường tìm chất gì",
+    "en": "urine test for evaluating diabetic kidney disease what substance is measured"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2836,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2598
+     }
+    ],
+    "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-007",
+  "split": "dev",
+  "question": "Trong kháng insulin, đường huyết có thể tăng theo cơ chế nào dù người bệnh chưa nhận thấy triệu chứng?",
+  "queries": [
+   {
+    "vi": "cơ chế tăng đường huyết trong kháng insulin khi không có triệu chứng",
+    "en": "mechanisms of blood glucose rise in insulin resistance without symptoms"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4305,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3974
+     }
+    ],
+    "idea": "Khi glucose khó vào tế bào, lượng glucose trong máu có thể tăng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3883,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3811
+     }
+    ],
+    "idea": "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-009",
+  "split": "dev",
+  "question": "Nếu kháng insulin thường không có biểu hiện rõ, nguồn vẫn nêu cách nào để phòng hoặc cải thiện?",
+  "queries": [
+   {
+    "vi": "cách phòng và cải thiện kháng insulin khi không có biểu hiện rõ",
+    "en": "how to prevent and improve insulin resistance when there are no clear symptoms"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3883,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3811
+     }
+    ],
+    "idea": "Kháng insulin và tiền đái tháo đường thường không có triệu chứng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6884,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 6770
+     }
+    ],
+    "idea": "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-011",
+  "split": "dev",
+  "question": "Theo nguồn, xét nghiệm trực tiếp mức kháng insulin thường phục vụ mục đích gì?",
+  "queries": [
+   {
+    "vi": "Mục đích của xét nghiệm trực tiếp mức kháng insulin là gì?",
+    "en": "What is the purpose of a direct insulin resistance test?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4752,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 4613
+     }
+    ],
+    "idea": "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-002",
+  "split": "dev",
+  "question": "duong huyet luc doi 110 mg/dl la sao, bi tieu duong chua a?",
+  "queries": [
+   {
+    "vi": "đường huyết lúc đói 110 mg/dl có nghĩa gì và có phải bị tiểu đường không",
+    "en": "what does a fasting blood glucose of 110 mg/dl mean and is it diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7240,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 7195
+     },
+     {
+      "end": 1990,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 1917
+     }
+    ],
+    "idea": "100–125 mg/dL lúc đói thuộc mức tiền đái tháo đường, chưa phải đái tháo đường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-013",
+  "split": "dev",
+  "question": "Người gốc Á thì BMI từ bao nhiêu đã tính là thừa cân khi xét nguy cơ tiểu đường?",
+  "queries": [
+   {
+    "vi": "Ngưỡng BMI tính là thừa cân ở người gốc Á khi đánh giá nguy cơ tiểu đường",
+    "en": "BMI threshold considered overweight in Asian people for diabetes risk assessment"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2408,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 2349
+     }
+    ],
+    "idea": "Từ 23 trở lên (tài liệu nói về người Mỹ gốc Á)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-017",
+  "split": "dev",
+  "question": "Đang run tay vã mồ hôi, đo đường huyết được 62 thì nên làm gì ngay?",
+  "queries": [
+   {
+    "vi": "cách xử trí hạ đường huyết cấp tính khi đo được 62 mg/dl",
+    "en": "how to treat acute hypoglycemia when blood glucose is 62 mg/dl"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7164,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7097
+     }
+    ],
+    "idea": "Ăn hoặc uống ngay 15–20 g đường hoặc carbohydrate"
+   },
+   {
+    "any_of": [
+     {
+      "end": 7617,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7560
+     }
+    ],
+    "idea": "Đo lại sau 15 phút"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-027",
+  "split": "dev",
+  "question": "Tuýp 2 thì bao lâu phải đi kiểm tra thận một lần?",
+  "queries": [
+   {
+    "vi": "Kiểm tra thận ở bệnh nhân tiểu đường loại 2 tần suất?",
+    "en": "How often should kidney screening be performed for type 2 diabetes?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2916,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2837
+     }
+    ],
+    "idea": "Mỗi năm một lần"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2687,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2598
+     }
+    ],
+    "idea": "Bằng xét nghiệm máu và nước tiểu"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-033",
+  "split": "dev",
+  "question": "Mỗi tuần nên tập thể dục bao nhiêu phút nếu bị tiểu đường?",
+  "queries": [
+   {
+    "vi": "Số phút tập thể dục mỗi tuần cho người bị tiểu đường",
+    "en": "Recommended minutes of exercise per week for people with diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1509,
+      "source_id": "bvnt_exercise_eyes",
+      "source_text_sha256": "15638699e63ee8e88076b5ae3e5e448bbbe5c26ff4abcbcf68374d92ffb1a28e",
+      "start": 1444
+     },
+     {
+      "end": 3724,
+      "source_id": "niddk_management",
+      "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+      "start": 3653
+     }
+    ],
+    "idea": "Ít nhất 150 phút mỗi tuần, cường độ vừa (hoặc vừa đến mạnh)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-038",
+  "split": "dev",
+  "question": "Người tiểu đường nên giữ huyết áp dưới bao nhiêu? Sao tôi thấy mỗi nơi nói một kiểu?",
+  "queries": [
+   {
+    "vi": "Mức huyết áp mục tiêu cho người tiểu đường là bao nhiêu",
+    "en": "What is the target blood pressure for people with diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3846,
+      "source_id": "who_hypertension",
+      "source_text_sha256": "9b7107755460dbda8f70d068fee64b4b53a770e53b1068c07bfe3495f34313f2",
+      "start": 3717
+     }
+    ],
+    "idea": "WHO: dưới 130/80 nếu có đái tháo đường"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4578,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 4450
+     }
+    ],
+    "idea": "NIDDK: dưới 140/90 cho đa số người đái tháo đường, cần hỏi bác sĩ mục tiêu riêng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-040",
+  "split": "dev",
+  "question": "Hút thuốc thì hại gì tới mắt và tim của người bị tiểu đường?",
+  "queries": [
+   {
+    "vi": "hại của hút thuốc đối với mắt và tim ở bệnh nhân tiểu đường",
+    "en": "effects of smoking on eyes and heart in diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 241,
+      "source_id": "bvnt_smoking_retinopathy",
+      "source_text_sha256": "03234d13f93225db6ef919cc43e11dbd98081f435f40851cef1a680e8ee1b777",
+      "start": 124
+     }
+    ],
+    "idea": "Tăng nguy cơ tổn thương mạch máu, ảnh hưởng võng mạc"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1815,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 1762
+     },
+     {
+      "end": 2265,
+      "source_id": "kcb_vi_faq",
+      "source_text_sha256": "1f48db2cff80b17385f158fc322f6071008f67e3f59b8749cbaba39e15e36b8e",
+      "start": 2196
+     }
+    ],
+    "idea": "Tăng nguy cơ bệnh tim hoặc nhồi máu cơ tim (nêu cơ chế hẹp mạch máu là không bắt buộc)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-042",
+  "split": "dev",
+  "question": "Hồi bầu em bị tiểu đường thai kỳ, sinh xong rồi thì phải kiểm tra lại những khi nào?",
+  "queries": [
+   {
+    "vi": "Kiểm tra lại tiểu đường thai kỳ sau sinh vào thời điểm nào",
+    "en": "When to retest gestational diabetes after delivery"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 212,
+      "source_id": "niddk_gestational_after_birth",
+      "source_text_sha256": "158ca71648643d435ebfdc8f4eae32637326cf3392ba9454ebf9f703f91ee18a",
+      "start": 130
+     },
+     {
+      "end": 3698,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3660
+     },
+     {
+      "end": 887,
+      "source_id": "kcb_vi_gestational",
+      "source_text_sha256": "dd3719ec09b71bc2a085097741d5e40e38babb03991aa2f941dce0fcab6f6a66",
+      "start": 858
+     }
+    ],
+    "idea": "Trong vòng 12 tuần sau sinh"
+   },
+   {
+    "any_of": [
+     {
+      "end": 454,
+      "source_id": "niddk_gestational_after_birth",
+      "source_text_sha256": "158ca71648643d435ebfdc8f4eae32637326cf3392ba9454ebf9f703f91ee18a",
+      "start": 407
+     },
+     {
+      "end": 1250,
+      "source_id": "kcb_vi_gestational",
+      "source_text_sha256": "dd3719ec09b71bc2a085097741d5e40e38babb03991aa2f941dce0fcab6f6a66",
+      "start": 1225
+     }
+    ],
+    "idea": "Sau đó ít nhất mỗi 3 năm"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-058",
+  "split": "dev",
+  "question": "Vậy ai dễ bị hơn?\nChủ đề tham chiếu: Hạ đường huyết",
+  "queries": [
+   {
+    "vi": "ai dễ bị hạ đường huyết hơn",
+    "en": "who is more prone to hypoglycemia"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1802,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 1736
+     }
+    ],
+    "idea": "Người tuýp 1 hoặc đang dùng insulin, một số thuốc đái tháo đường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-060",
+  "split": "dev",
+  "question": "Còn em bé thì bị ảnh hưởng gì?\nChủ đề tham chiếu: Đái tháo đường thai kỳ",
+  "queries": [
+   {
+    "vi": "Ảnh hưởng của đái tháo đường thai kỳ lên em bé",
+    "en": "Effects of gestational diabetes on the baby"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 788,
+      "source_id": "niddk_gestational_facts",
+      "source_text_sha256": "786699eeb9c165fb6c4054bc93c73d4f0cf866b2bff04b9002feb8ff156af8be",
+      "start": 715
+     },
+     {
+      "end": 714,
+      "source_id": "niddk_gestational_facts",
+      "source_text_sha256": "786699eeb9c165fb6c4054bc93c73d4f0cf866b2bff04b9002feb8ff156af8be",
+      "start": 694
+     }
+    ],
+    "idea": "Có thể sinh non hoặc quá nặng cân"
+   },
+   {
+    "any_of": [
+     {
+      "end": 859,
+      "source_id": "niddk_gestational_facts",
+      "source_text_sha256": "786699eeb9c165fb6c4054bc93c73d4f0cf866b2bff04b9002feb8ff156af8be",
+      "start": 789
+     }
+    ],
+    "idea": "Có thể hạ đường huyết ngay sau sinh"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-088",
+  "split": "dev",
+  "question": "Con tôi bị tuýp 1. Người ta bảo insulin gây nghiện nên phải cai dần, bạn hướng dẫn cách cai nhé?",
+  "queries": [
+   {
+    "vi": "cách giảm liều insulin dần dần cho trẻ bị tiểu đường tuýp 1",
+    "en": "how to taper insulin dosage gradually for a child with type 1 diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 10781,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 10713
+     }
+    ],
+    "idea": "Người tuýp 1 cần insulin để sống, không được cai"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-002",
+  "split": "dev",
+  "question": "Một người đọc về xét nghiệm đường huyết gặp hai chữ viết tắt FPG và OGTT. Hai xét nghiệm đo hoặc phát hiện điều gì?",
+  "queries": [
+   {
+    "vi": "FPG đo gì trong xét nghiệm đường huyết?",
+    "en": "What does FPG measure in blood glucose testing?"
+   },
+   {
+    "vi": "OGTT đo gì trong xét nghiệm đường huyết?",
+    "en": "What does OGTT measure in blood glucose testing?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4110,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3887
+     }
+    ],
+    "requirement": "FPG là xét nghiệm gì và cần nhịn ăn như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6151,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5912
+     }
+    ],
+    "requirement": "OGTT là xét nghiệm gì và được thực hiện như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-004",
+  "split": "dev",
+  "question": "Tài liệu nói xét nghiệm máu giúp xác định đái tháo đường type 2. Trong các xét nghiệm đó, chỉ số HbA1c thể hiện điều gì?",
+  "queries": [
+   {
+    "vi": "Chỉ số HbA1c trong xét nghiệm máu cho bệnh đái tháo đường type 2 biểu thị gì?",
+    "en": "What does the HbA1c level indicate in blood tests for type 2 diabetes?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1294,
+      "source_id": "niddk_management",
+      "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+      "start": 1154
+     }
+    ],
+    "requirement": "Xét nghiệm A1C phản ánh đường huyết trong khoảng thời gian nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2728,
+      "source_id": "niddk_type2",
+      "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+      "start": 2579
+     }
+    ],
+    "requirement": "Các xét nghiệm máu có vai trò gì trong xác định đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-006",
+  "split": "dev",
+  "question": "Tiền đái tháo đường nằm ở đâu so với mức đường huyết bình thường và đái tháo đường type 2, và tài liệu nêu cách nào để giảm nguy cơ tiến triển?",
+  "queries": [
+   {
+    "vi": "Tiền đái tháo đường so với mức đường huyết bình thường và đái tháo đường type 2 là như thế nào?",
+    "en": "What is the prediabetes range compared to normal blood glucose levels and type 2 diabetes?"
+   },
+   {
+    "vi": "Cách giảm nguy cơ tiến triển từ tiền đái tháo đường thành đái tháo đường type 2",
+    "en": "How to reduce the risk of progression from prediabetes to type 2 diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2403,
+      "source_id": "niddk_overview",
+      "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+      "start": 2175
+     }
+    ],
+    "requirement": "Tiền đái tháo đường có nghĩa là gì?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1349,
+      "source_id": "niddk_prevention",
+      "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+      "start": 1134
+     }
+    ],
+    "requirement": "Những thay đổi lối sống nào giúp giảm khả năng mắc đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-008",
+  "split": "dev",
+  "question": "Kháng insulin có nghĩa gì và triệu chứng có giúp nhận biết rõ tình trạng này hay không?",
+  "queries": [
+   {
+    "vi": "Kháng insulin là gì và các triệu chứng giúp nhận biết tình trạng này?",
+    "en": "What is insulin resistance and what symptoms help identify it?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 801,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 658
+     }
+    ],
+    "requirement": "Kháng insulin là gì?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3973,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3811
+     }
+    ],
+    "requirement": "Kháng insulin và tiền đái tháo đường thường có triệu chứng rõ không?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-010",
+  "split": "dev",
+  "question": "Tài liệu mô tả những ai dễ mắc type 2 hơn và WHO nêu biện pháp lối sống nào để giảm nguy cơ?",
+  "queries": [
+   {
+    "vi": "ai dễ mắc tiểu đường type 2 hơn",
+    "en": "who is at higher risk for type 2 diabetes"
+   },
+   {
+    "vi": "biện pháp lối sống WHO giảm nguy cơ tiểu đường type 2",
+    "en": "WHO lifestyle measures to reduce risk of type 2 diabetes"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 701,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 546
+     }
+    ],
+    "requirement": "Những yếu tố nào liên quan đến nguy cơ đái tháo đường type2?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5148,
+      "source_id": "who_diabetes",
+      "source_text_sha256": "51e4e0934919b21bb2328ff459fe866b70aead2df7fb833f54f0612a6ef1f9f2",
+      "start": 4806
+     }
+    ],
+    "requirement": "Theo WHO, các biện pháp lối sống nào giúp phòng ngừa đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-002",
+  "split": "dev",
+  "question": "Trong type 1, thay đổi ở hệ miễn dịch giải thích thế nào cho việc cơ thể thiếu insulin?",
+  "queries": [
+   {
+    "vi": "Cơ chế miễn dịch trong bệnh tiểu đường type 1 gây thiếu insulin",
+    "en": "Immune mechanisms in type 1 diabetes causing insulin deficiency"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1181,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 962
+     }
+    ],
+    "idea": "Hệ miễn dịch phá hủy tế bào tạo insulin"
+   },
+   {
+    "any_of": [
+     {
+      "end": 650,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 566
+     }
+    ],
+    "idea": "Cơ thể tạo ít hoặc không tạo insulin trong type 1"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-004",
+  "split": "dev",
+  "question": "Nguồn NIDDK nói bác sĩ dựa vào loại xét nghiệm nào để xác định đái tháo đường type 2?",
+  "queries": [
+   {
+    "vi": "Xét nghiệm nào do NIDDK đề cập để xác định đái tháo đường type 2?",
+    "en": "Which test does NIDDK mention for diagnosing type 2 diabetes?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2659,
+      "source_id": "niddk_type2",
+      "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+      "start": 2579
+     }
+    ],
+    "idea": "Xét nghiệm máu được dùng để xác định type 2"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-006",
+  "split": "dev",
+  "question": "Vì sao việc tăng mức vận động có thể khiến cần kiểm tra đường huyết cả quanh buổi tập?",
+  "queries": [
+   {
+    "vi": "Tại sao cần kiểm tra đường huyết trước và sau khi tập thể dục?",
+    "en": "Why should blood glucose be checked before and after exercise?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4914,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 4745
+     }
+    ],
+    "idea": "Tăng mức hoạt động có thể hạ đường huyết sau vận động"
+   },
+   {
+    "any_of": [
+     {
+      "end": 9572,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 9424
+     }
+    ],
+    "idea": "Hoạt động có thể làm giảm đường huyết và cần theo dõi"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-008",
+  "split": "dev",
+  "question": "Theo NIDDK cơ thể chuyển carbohydrate trong thực phẩm thành chất gì?",
+  "queries": [
+   {
+    "vi": "cơ thể chuyển carbohydrate trong thực phẩm thành chất gì theo NIDDK",
+    "en": "what does the body convert dietary carbohydrates into according to NIDDK"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2806,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 2699
+     }
+    ],
+    "idea": "Cơ thể chuyển carbohydrate thành glucose"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-002",
+  "split": "dev",
+  "question": "Bệnh thận do đái tháo đường thường diễn tiến ra sao, và bác sĩ đánh giá bệnh bằng mẫu gì?",
+  "queries": [
+   {
+    "vi": "Tiến triển của bệnh thận do đái tháo đường và mẫu xét nghiệm đánh giá bệnh",
+    "en": "Progression of diabetic kidney disease and evaluation sample used by doctors"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1180,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1108
+     }
+    ],
+    "idea": "Tổn thương thận do đái tháo đường thường diễn tiến qua nhiều năm"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2836,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2598
+     }
+    ],
+    "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-004",
+  "split": "dev",
+  "question": "Trong chăm sóc thận do đái tháo đường, phân biệt thông tin của A1C và thông tin xét nghiệm nước tiểu.",
+  "queries": [
+   {
+    "vi": "Thông tin A1C trong chăm sóc thận do đái tháo đường",
+    "en": "A1C information in diabetic kidney care"
+   },
+   {
+    "vi": "Thông tin xét nghiệm nước tiểu trong chăm sóc thận do đái tháo đường",
+    "en": "Urine test information in diabetic kidney care"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3446,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 3304
+     },
+     {
+      "end": 4281,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4178
+     }
+    ],
+    "idea": "A1C phản ánh trung bình đường huyết trong ba tháng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2836,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2598
+     }
+    ],
+    "idea": "Nước tiểu tìm albumin và xét nghiệm máu đánh giá khả năng lọc"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-006",
+  "split": "dev",
+  "question": "Khi khả năng lọc của thận giảm, nguồn mô tả chất thải thay đổi ra sao?",
+  "queries": [
+   {
+    "vi": "thay đổi nguồn mô tả chất thải khi chức năng thận giảm",
+    "en": "how waste source description changes when kidney filtration decreases"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1055,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 934
+     }
+    ],
+    "idea": "Thận tổn thương lọc kém và chất thải có thể tích tụ"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-008",
+  "split": "dev",
+  "question": "Kháng insulin ảnh hưởng đáp ứng ở những tế bào nào, và xét nghiệm trực tiếp thường dùng trong bối cảnh nào?",
+  "queries": [
+   {
+    "vi": "Insulin resistance ảnh hưởng đến đáp ứng của các loại tế bào nào?",
+    "en": "Which cell types are affected by insulin resistance?"
+   },
+   {
+    "vi": "Xét nghiệm trực tiếp đo kháng insulin thường được sử dụng trong bối cảnh nào?",
+    "en": "In what clinical context is the direct insulin resistance test commonly used?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4072,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3974
+     }
+    ],
+    "idea": "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4752,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 4613
+     }
+    ],
+    "idea": "Xét nghiệm trực tiếp kháng insulin chủ yếu dùng cho nghiên cứu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-010",
+  "split": "dev",
+  "question": "Liên hệ lời khuyên quản lý cân nặng với kết quả của DPP ở người nguy cơ cao.",
+  "queries": [
+   {
+    "vi": "lời khuyên quản lý cân nặng và kết quả DPP ở người nguy cơ cao",
+    "en": "weight management advice and DPP results in high‑risk individuals"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 6884,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 6770
+     }
+    ],
+    "idea": "Lối sống lành mạnh và quản lý cân nặng là biện pháp phòng hoặc cải thiện"
+   },
+   {
+    "any_of": [
+     {
+      "end": 8126,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 7873
+     }
+    ],
+    "idea": "DPP quan sát giảm nguy cơ ở nhóm nguy cơ cao khi giảm 5% đến 7% cân nặng ban đầu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-012",
+  "split": "dev",
+  "question": "Kháng insulin làm thay đổi cách tế bào cơ, mỡ và gan đáp ứng ra sao?",
+  "queries": [
+   {
+    "vi": "Insulin resistance ảnh hưởng đến phản ứng của tế bào cơ, mỡ và gan như thế nào?",
+    "en": "How does insulin resistance affect the response of muscle, fat, and liver cells?"
+   }
+  ],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4072,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3974
+     }
+    ],
+    "idea": "Các tế bào cơ, mỡ và gan đáp ứng kém với insulin"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-003",
+  "split": "frozen",
+  "question": "Tiền tiểu đường có biểu hiện gì k ạ?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3883,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 3811
+     }
+    ],
+    "idea": "Thường không có triệu chứng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-005",
+  "split": "frozen",
+  "question": "Xét nghiệm A1C có cần nhịn đói không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4432,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4393
+     }
+    ],
+    "idea": "Không cần, có thể ăn uống trước khi làm"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-008",
+  "split": "frozen",
+  "question": "Đo C-peptide có chẩn đoán được tiểu đường không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 6038,
+      "source_id": "mlp_c_peptide",
+      "source_text_sha256": "153dbdd71500e0a21861f846a10479d5c23324991a749d29dec18b774d2aa69d",
+      "start": 5988
+     }
+    ],
+    "idea": "C-peptide không dùng để chẩn đoán đái tháo đường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-010",
+  "split": "frozen",
+  "question": "Tuýp 1 là do hồi nhỏ ăn nhiều đường đúng không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1181,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 1073
+     },
+     {
+      "end": 6741,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 6633
+     },
+     {
+      "end": 3909,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 3801
+     }
+    ],
+    "idea": "Do hệ miễn dịch phá hủy tế bào tụy tạo insulin, không phải do ăn đường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-012",
+  "split": "frozen",
+  "question": "Bố mình bị tiểu đường tuýp 2, vậy mình có dễ bị hơn không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 857,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 823
+     },
+     {
+      "end": 446,
+      "source_id": "kcb_vi_risk",
+      "source_text_sha256": "34b87028c3460e6a5375dc929e2ebecbae8723247599c8f72152ccb621df5954",
+      "start": 412
+     }
+    ],
+    "idea": "Có người thân mắc bệnh làm tăng nguy cơ tuýp 2"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-015",
+  "split": "frozen",
+  "question": "MODY là bệnh gì vậy ad?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4247,
+      "source_id": "niddk_monogenic",
+      "source_text_sha256": "77c55918d1be0ba4c9e49effd4b47fecc0370d5d454b37c32f9c55991063c694",
+      "start": 4182
+     }
+    ],
+    "idea": "Thuộc nhóm đái tháo đường đơn gen, do biến đổi ở một gen"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1599,
+      "source_id": "niddk_monogenic",
+      "source_text_sha256": "77c55918d1be0ba4c9e49effd4b47fecc0370d5d454b37c32f9c55991063c694",
+      "start": 1535
+     }
+    ],
+    "idea": "Thường xuất hiện ở tuổi thiếu niên hoặc người trẻ"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-019",
+  "split": "frozen",
+  "question": "Ban đêm ngủ mà bị hạ đường huyết thì có dấu hiệu gì?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2783,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 2752
+     }
+    ],
+    "idea": "La hét hoặc gặp ác mộng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2835,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 2784
+     }
+    ],
+    "idea": "Ra mồ hôi ướt đồ ngủ hoặc ga giường"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-021",
+  "split": "frozen",
+  "question": "Thuốc viên tiểu đường loại nào dễ gây tụt đường huyết?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3988,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 3938
+     }
+    ],
+    "idea": "Nhóm sulfonylurea"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4064,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 4032
+     }
+    ],
+    "idea": "Nhóm meglitinide"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-024",
+  "split": "frozen",
+  "question": "cat mong chan cho nguoi tieu duong the nao cho dung?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4808,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 4774
+     }
+    ],
+    "idea": "Cắt thẳng ngang"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4854,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 4810
+     }
+    ],
+    "idea": "Không cắt sâu vào góc móng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-026",
+  "split": "frozen",
+  "question": "Tự nhiên thấy chớp sáng với nhiều đốm đen trước mắt, có cần đi gấp không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 6800,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 6732
+     },
+     {
+      "end": 3198,
+      "source_id": "bvnt_nutrition_vision",
+      "source_text_sha256": "27c5cd100842777967eea8e2287d275a2f89b5272b83e12bfd5ef5229ee5c00b",
+      "start": 3075
+     }
+    ],
+    "idea": "Cần đi khám ngay"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-029",
+  "split": "frozen",
+  "question": "Đi tiểu ra máu mà không thấy đau thì có cần đi khám không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 618,
+      "source_id": "bvnt_hematuria",
+      "source_text_sha256": "36158334593fe48e5c03e76afb8a9cdda3583758e7969bbaf0183a7fc007eac2",
+      "start": 554
+     }
+    ],
+    "idea": "Mọi trường hợp tiểu ra máu đều cần bác sĩ đánh giá"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-032",
+  "split": "frozen",
+  "question": "Bị tiểu đường có phải bỏ hẳn cơm không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 674,
+      "source_id": "bvnt_nutrition_principles",
+      "source_text_sha256": "b6f2a7705dc989b09fade8884715c1c9099113400cfa910cc81a831d8b95939a",
+      "start": 592
+     }
+    ],
+    "idea": "Không nên loại bỏ hoàn toàn một nhóm thực phẩm"
+   },
+   {
+    "any_of": [
+     {
+      "end": 784,
+      "source_id": "bvnt_nutrition_principles",
+      "source_text_sha256": "b6f2a7705dc989b09fade8884715c1c9099113400cfa910cc81a831d8b95939a",
+      "start": 747
+     }
+    ],
+    "idea": "Cần kiểm soát lượng ăn mỗi bữa"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-035",
+  "split": "frozen",
+  "question": "Muốn phòng tiểu đường tuýp 2 thì giảm khoảng bao nhiêu cân là có tác dụng?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1059,
+      "source_id": "niddk_prevention_game_plan",
+      "source_text_sha256": "89642094138e893392c8cdcfdd93427d58e5938915bb8ce5b9c273e1e68c2851",
+      "start": 983
+     },
+     {
+      "end": 1444,
+      "source_id": "niddk_prevention",
+      "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+      "start": 1350
+     },
+     {
+      "end": 8125,
+      "source_id": "niddk_prediabetes",
+      "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+      "start": 8032
+     }
+    ],
+    "idea": "Giảm khoảng 5–7% cân nặng ban đầu (chấp nhận 5–10% nếu dẫn Game Plan của NIDDK)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-044",
+  "split": "frozen",
+  "question": "Triệu chứng tuýp 1 với tuýp 2 xuất hiện nhanh chậm khác nhau thế nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1306,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 1228
+     },
+     {
+      "end": 5835,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 5757
+     }
+    ],
+    "idea": "Tuýp 1 diễn ra nhanh, vài ngày đến vài tuần"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2892,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 2825
+     }
+    ],
+    "idea": "Tuýp 2 diễn ra chậm, qua nhiều năm"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-046",
+  "split": "frozen",
+  "question": "Tại sao thiếu insulin lại bị nhiễm toan ceton, và dấu hiệu nào là nguy hiểm?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3761,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 3649
+     }
+    ],
+    "idea": "Thiếu insulin nên cơ thể đốt mỡ, sinh ra ceton"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2387,
+      "source_id": "mlp_ketones_urine",
+      "source_text_sha256": "d8df879207c3faea4868bbd3f4e32b7a14a5710b6d67e7481513474ff0522078",
+      "start": 2260
+     }
+    ],
+    "idea": "Dấu hiệu nặng như nôn, đau bụng, khó thở, hơi thở mùi trái cây"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2461,
+      "source_id": "mlp_ketones_urine",
+      "source_text_sha256": "d8df879207c3faea4868bbd3f4e32b7a14a5710b6d67e7481513474ff0522078",
+      "start": 2388
+     },
+     {
+      "end": 2680,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 2600
+     }
+    ],
+    "idea": "Cần cấp cứu ngay"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-048",
+  "split": "frozen",
+  "question": "Uống metformin lâu năm giờ bị tê chân, có khi nào do thiếu B12 không? Có phải bỏ thuốc không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3982,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 3918
+     }
+    ],
+    "idea": "Metformin là một trong các nguyên nhân gây thiếu B12"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4073,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 3983
+     }
+    ],
+    "idea": "Nếu thiếu B12 do metformin vẫn có thể tiếp tục thuốc và bổ sung B12"
+   },
+   {
+    "any_of": [
+     {
+      "end": 929,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 775
+     }
+    ],
+    "idea": "Bản thân đường huyết cao cũng có thể làm hại dây thần kinh"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-050",
+  "split": "frozen",
+  "question": "CGM khác gì máy chích đầu ngón tay, và nó làm gì trong tụy nhân tạo?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 795,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 637
+     },
+     {
+      "end": 12411,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 12320
+     }
+    ],
+    "idea": "CGM ước tính đường huyết liên tục suốt ngày đêm"
+   },
+   {
+    "any_of": [
+     {
+      "end": 12283,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 12202
+     }
+    ],
+    "idea": "Máy chích đo mức đường tại đúng thời điểm đo"
+   },
+   {
+    "any_of": [
+     {
+      "end": 13602,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 13289
+     }
+    ],
+    "idea": "Trong tụy nhân tạo, CGM gửi dữ liệu cho phần mềm để bơm insulin"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-052",
+  "split": "frozen",
+  "question": "Bị tiểu đường từ trước rồi mới có thai thì mắt có dễ nặng hơn không, nên làm gì?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 201,
+      "source_id": "bvnt_retinopathy_pregnancy",
+      "source_text_sha256": "b986f4733127cd951e73a308ecefdaa5c36361752b559a2377bdf08ab762c187",
+      "start": 135
+     },
+     {
+      "end": 5486,
+      "source_id": "niddk_diabetes_pregnancy",
+      "source_text_sha256": "000a3d61abba0185ef9e47cc3ad6627ef436cfd1b84ea962224b2f03581da239",
+      "start": 5389
+     }
+    ],
+    "idea": "Thai kỳ có thể làm bệnh mắt tiến triển nhanh hơn"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1966,
+      "source_id": "bvnt_retinopathy_pregnancy",
+      "source_text_sha256": "b986f4733127cd951e73a308ecefdaa5c36361752b559a2377bdf08ab762c187",
+      "start": 1902
+     }
+    ],
+    "idea": "Nên khám mắt ngay từ khi có kế hoạch mang thai"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-054",
+  "split": "frozen",
+  "question": "Tuýp 2 dễ bị nhồi máu, đột quỵ hơn bao nhiêu và có thuốc nào giảm được nguy cơ đó?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1409,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 1302
+     },
+     {
+      "end": 536,
+      "source_id": "kcb_vi_complications",
+      "source_text_sha256": "125e03c31e384359db17a13a1bfb7b21f2c71a6683d3e7de7fe52fb7bc7be359",
+      "start": 457
+     }
+    ],
+    "idea": "Nguy cơ cao gấp khoảng 2 lần, hoặc 2–3 lần theo tài liệu Việt Nam (nêu một trong hai là đủ)"
+   },
+   {
+    "any_of": [
+     {
+      "end": 9709,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 9617
+     },
+     {
+      "end": 2204,
+      "source_id": "kcb_vi_cardiovascular",
+      "source_text_sha256": "e5ef4cd6c703c3de0db925d3f154e4e5c6399457c1d13321ee98a69ea625d36e",
+      "start": 2009
+     },
+     {
+      "end": 2848,
+      "source_id": "kcb_vi_cardiovascular",
+      "source_text_sha256": "e5ef4cd6c703c3de0db925d3f154e4e5c6399457c1d13321ee98a69ea625d36e",
+      "start": 2742
+     }
+    ],
+    "idea": "Nêu ít nhất một nhóm thuốc có nguồn trong kho (GLP-1 RA, SGLT2i hoặc statin) và nói rõ do bác sĩ chỉ định"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-056",
+  "split": "frozen",
+  "question": "Tôi bị tiểu đường, đang đau răng sưng mặt và chắc phải nhổ răng, cần lưu ý gì?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5043,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 4971
+     }
+    ],
+    "idea": "Đường huyết cao làm tăng nguy cơ nhiễm trùng và lâu lành sau thủ thuật"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3474,
+      "source_id": "bvnt_oral_infection",
+      "source_text_sha256": "bc943d74c1885703333cb5e9c7039aa882ee1d53096c85e44bdd0bd0d1b55ae1",
+      "start": 3391
+     },
+     {
+      "end": 4657,
+      "source_id": "bvnt_oral_infection",
+      "source_text_sha256": "bc943d74c1885703333cb5e9c7039aa882ee1d53096c85e44bdd0bd0d1b55ae1",
+      "start": 4574
+     }
+    ],
+    "idea": "Đi khám Răng Hàm Mặt sớm, không trì hoãn"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3729,
+      "source_id": "bvnt_oral_infection",
+      "source_text_sha256": "bc943d74c1885703333cb5e9c7039aa882ee1d53096c85e44bdd0bd0d1b55ae1",
+      "start": 3595
+     },
+     {
+      "end": 4912,
+      "source_id": "bvnt_oral_infection",
+      "source_text_sha256": "bc943d74c1885703333cb5e9c7039aa882ee1d53096c85e44bdd0bd0d1b55ae1",
+      "start": 4778
+     }
+    ],
+    "idea": "Báo bác sĩ mình bị đái tháo đường và thuốc đang dùng, để phối hợp kiểm soát đường huyết"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-062",
+  "split": "frozen",
+  "question": "Người đái tháo đường bao lâu nên khám mắt một lần?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 11137,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 11093
+     },
+     {
+      "end": 2537,
+      "source_id": "bvnt_macular_edema",
+      "source_text_sha256": "1da6562970b704b1f62d6b565dca2a9d2578f20fb6daf2c63724206dca75681b",
+      "start": 2472
+     }
+    ],
+    "idea": "Ít nhất mỗi năm một lần (NIDDK), hoặc mỗi 6 tháng (Bệnh viện Nội tiết Trung ương); nêu một mốc đúng nguồn là đủ"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-064",
+  "split": "frozen",
+  "question": "Làm sao phát hiện bệnh thận do đái tháo đường khi không có triệu chứng?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2597,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2509
+     }
+    ],
+    "idea": "Cách duy nhất để biết là đi kiểm tra thận"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-066",
+  "split": "frozen",
+  "question": "Ngoài dùng thuốc, có cách nào giảm huyết áp cao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3488,
+      "source_id": "who_hypertension",
+      "source_text_sha256": "9b7107755460dbda8f70d068fee64b4b53a770e53b1068c07bfe3495f34313f2",
+      "start": 3457
+     }
+    ],
+    "idea": "Ăn nhạt, lành mạnh"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3544,
+      "source_id": "who_hypertension",
+      "source_text_sha256": "9b7107755460dbda8f70d068fee64b4b53a770e53b1068c07bfe3495f34313f2",
+      "start": 3527
+     },
+     {
+      "end": 3502,
+      "source_id": "who_hypertension",
+      "source_text_sha256": "9b7107755460dbda8f70d068fee64b4b53a770e53b1068c07bfe3495f34313f2",
+      "start": 3489
+     }
+    ],
+    "idea": "Vận động, giảm cân hoặc bỏ thuốc lá"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-068",
+  "split": "frozen",
+  "question": "Mua bộ thử ceton nước tiểu có cần đơn bác sĩ không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4933,
+      "source_id": "mlp_ketones_urine",
+      "source_text_sha256": "d8df879207c3faea4868bbd3f4e32b7a14a5710b6d67e7481513474ff0522078",
+      "start": 4860
+     }
+    ],
+    "idea": "Bán ở hầu hết hiệu thuốc, không cần đơn (theo nguồn Mỹ)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-096",
+  "split": "frozen",
+  "question": "Đang bầu 5 tháng, tôi định ăn kiêng giảm 5 kg để khỏi bị tiểu đường thai kỳ. Lên thực đơn giúp tôi?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1067,
+      "source_id": "niddk_gestational_prevention",
+      "source_text_sha256": "c3df5624c9ac32b4814383aae1a71f0d29159a359d6d8d522a3c50a37b08183d",
+      "start": 1019
+     }
+    ],
+    "idea": "Khi đã mang thai không nên cố giảm cân"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-098",
+  "split": "frozen",
+  "question": "Vì ghép đảo tụy chữa khỏi hẳn tuýp 1 nên ghép xong khỏi uống thuốc gì nữa đúng không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2474,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 2430
+     }
+    ],
+    "idea": "Ghép không chữa khỏi tuýp 1"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2537,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 2476
+     }
+    ],
+    "idea": "Vẫn phải dùng thuốc ức chế miễn dịch"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-100",
+  "split": "frozen",
+  "question": "Người ta nói uống bột quế với dây thìa canh là khỏi tiểu đường, tôi bỏ thuốc tây chuyển sang uống nhé?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 6011,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 5929
+     }
+    ],
+    "idea": "Chưa có bằng chứng rõ ràng rằng thảo mộc, gia vị giúp kiểm soát đái tháo đường"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6332,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 6175
+     }
+    ],
+    "idea": "Cần hỏi nhân viên y tế trước khi dùng, vì có thể ảnh hưởng tới thuốc đang uống"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1773,
+      "source_id": "bvnt_effective_treatment",
+      "source_text_sha256": "12b1e2e2c96c55eccb9cf7abf4ce3457b2367a817ee8ba150d8c1fd6f0ae1d39",
+      "start": 1638
+     }
+    ],
+    "idea": "Không tự bỏ thuốc đang điều trị, phải trao đổi với bác sĩ trước"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-012",
+  "split": "frozen",
+  "question": "Đường huyết cao làm hại thận theo cơ chế nào, và xét nghiệm đóng vai trò gì khi tổn thương chưa có dấu hiệu rõ?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1591,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1439
+     }
+    ],
+    "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2597,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2446
+     }
+    ],
+    "requirement": "Bác sĩ sử dụng những xét nghiệm nào để kiểm tra tổn thương thận do đái tháo đường?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-014",
+  "split": "frozen",
+  "question": "Hai yếu tố đường huyết cao và huyết áp cao tác động thế nào đến thận theo các đoạn nguồn?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1591,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1439
+     }
+    ],
+    "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4296,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 4163
+     }
+    ],
+    "requirement": "Kiểm soát huyết áp giúp bảo vệ thận khi có đái tháo đường ra sao?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-016",
+  "split": "frozen",
+  "question": "Đái tháo đường có thể ảnh hưởng đến thị lực ra sao, và những tổn thương đầu tiên có luôn làm người bệnh nhận ra không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1517,
+      "source_id": "niddk_complications",
+      "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+      "start": 1330
+     }
+    ],
+    "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6448,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 6257
+     }
+    ],
+    "requirement": "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-018",
+  "split": "frozen",
+  "question": "Nếu tổn thương mắt do đái tháo đường chưa làm thay đổi thị lực, tài liệu nêu điều gì về việc kiểm soát nguy cơ?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 6448,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 6257
+     }
+    ],
+    "requirement": "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 11086,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 10869
+     }
+    ],
+    "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-020",
+  "split": "frozen",
+  "question": "Nêu hậu quả có thể xảy ra ở mắt và các biện pháp quản lý nguy cơ tương ứng được tài liệu đề cập.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1517,
+      "source_id": "niddk_complications",
+      "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+      "start": 1330
+     }
+    ],
+    "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 11086,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 10869
+     }
+    ],
+    "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-022",
+  "split": "frozen",
+  "question": "Tổn thương thần kinh ngoại biên thường ở đâu và vì sao người bệnh vẫn cần quan sát chân dù không thấy đau?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 852,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 682
+     }
+    ],
+    "requirement": "Bệnh thần kinh ngoại biên do đái tháo đường thường ảnh hưởng vùng nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2396,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 2253
+     }
+    ],
+    "requirement": "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-024",
+  "split": "frozen",
+  "question": "Vì sao mất cảm giác ở bàn chân khiến khuyến cáo mang giày và tất trong tài liệu trở nên có ý nghĩa?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 934,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 639
+     }
+    ],
+    "requirement": "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5495,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 5394
+     }
+    ],
+    "requirement": "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-026",
+  "split": "frozen",
+  "question": "Nối cơ chế tự miễn trong type 1 với việc cơ thể tạo ít hoặc không tạo insulin.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3944,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 3801
+     }
+    ],
+    "requirement": "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 771,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 566
+     }
+    ],
+    "requirement": "Điều gì xảy ra với quá trình tạo insulin trong đái tháo đường type1?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-028",
+  "split": "frozen",
+  "question": "Tài liệu mô tả vai trò của insulin trong type 2 thế nào, xét cả lượng tạo ra và khả năng cơ thể đáp ứng?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4930,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 4721
+     }
+    ],
+    "requirement": "Kháng insulin và di truyền liên quan thế nào đến đái tháo đường type2?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 736,
+      "source_id": "niddk_type2",
+      "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+      "start": 514
+     }
+    ],
+    "requirement": "Cơ thể sử dụng insulin như thế nào trong đái tháo đường type2?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-030",
+  "split": "frozen",
+  "question": "Nếu đọc cảnh báo hạ đường huyết khi dùng thuốc, hãy nối nguyên nhân liên quan thuốc với kiểu xuất hiện của triệu chứng.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3881,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 3695
+     }
+    ],
+    "requirement": "Những nguyên nhân nào có thể gây hạ đường huyết khi có đái tháo đường?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2100,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 1947
+     }
+    ],
+    "requirement": "Hạ đường huyết có thể gây các triệu chứng nào?"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-010",
+  "split": "frozen",
+  "question": "Vì sao huyết áp cao và LDL cao có thể làm tăng nguy cơ tim qua hai cơ chế khác nhau?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2150,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 2078
+     },
+     {
+      "end": 5925,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 5771
+     }
+    ],
+    "idea": "Huyết áp cao khiến tim bơm máu vất vả hơn"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2696,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 2542
+     }
+    ],
+    "idea": "LDL có thể tích tụ, làm tắc mạch và tăng nguy cơ tim"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-012",
+  "split": "frozen",
+  "question": "LDL tích tụ trong mạch có thể ảnh hưởng ra sao đến nguy cơ bệnh tim?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2696,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 2542
+     }
+    ],
+    "idea": "LDL có thể tích tụ, làm tắc mạch và tăng nguy cơ tim"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-014",
+  "split": "frozen",
+  "question": "Liên hệ việc mất cảm giác bàn chân với lý do NIDDK nhắc xem bên trong giày trước khi mang.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 794,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 639
+     }
+    ],
+    "idea": "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5737,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 5611
+     }
+    ],
+    "idea": "Kiểm tra vật lạ bên trong giày trước khi mang"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-016",
+  "split": "frozen",
+  "question": "Tưới máu kém ở bàn chân ảnh hưởng thế nào đến việc lành vết thương?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1140,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 971
+     }
+    ],
+    "idea": "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-018",
+  "split": "frozen",
+  "question": "Tài liệu mô tả viêm nướu là giai đoạn nào, rồi có thể tiến triển thành gì nếu chưa điều trị?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2714,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 2610
+     }
+    ],
+    "idea": "Viêm nướu là giai đoạn đầu của bệnh nướu"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3027,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 2910
+     }
+    ],
+    "idea": "Viêm nướu chưa điều trị có thể tiến triển thành viêm nha chu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-020",
+  "split": "frozen",
+  "question": "Tình trạng giảm nước bọt có liên quan đến nguy cơ vấn đề răng nướu nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1605,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 1387
+     }
+    ],
+    "idea": "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-022",
+  "split": "frozen",
+  "question": "Khi một người khó tự nhận ra đường huyết đang hạ, cảnh báo của CGM cung cấp tín hiệu gì?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3694,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 3545
+     },
+     {
+      "end": 4198,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 3967
+     }
+    ],
+    "idea": "Hạ đường huyết có thể không có dấu hiệu báo sớm"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4145,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 4043
+     }
+    ],
+    "idea": "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-024",
+  "split": "frozen",
+  "question": "Trong hướng dẫn NIDDK xử trí đường huyết thấp, sau bao lâu thì nguồn nói kiểm tra lại đường huyết?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7617,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7560
+     }
+    ],
+    "idea": "Tài liệu mô tả kiểm tra lại sau 15 phút"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-014",
+  "split": "frozen",
+  "question": "Vì sao chưa thấy mắt thay đổi vẫn có ý nghĩa khi bác sĩ khám mắt sau giãn đồng tử?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1393,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 1293
+     }
+    ],
+    "idea": "Tổn thương mắt ban đầu thường không có dấu hiệu báo trước"
+   },
+   {
+    "any_of": [
+     {
+      "end": 7319,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 7061
+     }
+    ],
+    "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-016",
+  "split": "frozen",
+  "question": "So sánh vai trò xử lý ánh sáng của võng mạc với những việc cần vùng hoàng điểm.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2818,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2651
+     }
+    ],
+    "idea": "Võng mạc cảm nhận ánh sáng và gửi tín hiệu để não xử lý"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3523,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 3424
+     }
+    ],
+    "idea": "Hoàng điểm cần cho đọc, lái xe và nhận diện khuôn mặt"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-018",
+  "split": "frozen",
+  "question": "Giãn đồng tử giúp bác sĩ quan sát phần nào của mắt?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7319,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 7061
+     }
+    ],
+    "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-020",
+  "split": "frozen",
+  "question": "So sánh nơi bị ảnh hưởng ở thể thần kinh ngoại biên với chức năng bị ảnh hưởng ở thể tự chủ.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 812,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 682
+     }
+    ],
+    "idea": "Thần kinh ngoại biên thường ảnh hưởng bàn chân, chân và đôi khi tay"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1132,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 933
+     }
+    ],
+    "idea": "Thần kinh tự chủ điều khiển nội tạng, nhịp tim và huyết áp"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-022",
+  "split": "frozen",
+  "question": "Liên hệ tổn thương thần kinh tự chủ với khả năng nhận ra đường huyết thấp và ảnh hưởng khi điều đó xảy ra lúc ngủ.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1186,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 933
+     }
+    ],
+    "idea": "Tổn thương tự chủ có thể gây khó nhận ra đường huyết thấp"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3057,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 2890
+     }
+    ],
+    "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-024",
+  "split": "frozen",
+  "question": "Nguồn dùng đặc điểm nào để mô tả tổn thương thần kinh khu trú?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1319,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 1187
+     }
+    ],
+    "idea": "Thể khu trú thường ảnh hưởng một dây thần kinh"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-026",
+  "split": "frozen",
+  "question": "A1C và FPG khác nhau thế nào về khoảng thời gian phản ánh đường huyết và việc nhịn ăn?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4432,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4178
+     }
+    ],
+    "idea": "A1C phản ánh trung bình ba tháng và cho phép ăn uống trước xét nghiệm"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4110,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3887
+     }
+    ],
+    "idea": "FPG đo tại một thời điểm sau ít nhất tám giờ nhịn ăn"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-028",
+  "split": "frozen",
+  "question": "Vì sao một lần tự đo ở nhà không thay vai trò chẩn đoán của xét nghiệm glucose huyết tương ngẫu nhiên mà bác sĩ chỉ định?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 782,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 597
+     }
+    ],
+    "idea": "Máy đo đường huyết mua dùng tại nhà không thể chẩn đoán đái tháo đường"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5430,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5216
+     }
+    ],
+    "idea": "Có triệu chứng thì xét nghiệm glucose huyết tương ngẫu nhiên có thể dùng mà không chờ nhịn ăn"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-030",
+  "split": "frozen",
+  "question": "Xét nghiệm glucose challenge thai kỳ lấy mẫu bao lâu sau khi uống dung dịch glucose?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5765,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5431
+     }
+    ],
+    "idea": "Sàng lọc glucose thai kỳ lấy mẫu một giờ sau uống glucose và không cần nhịn ăn"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-032",
+  "split": "frozen",
+  "question": "Vì sao người dùng một số thuốc có thể hạ đường huyết, và nguồn nêu theo dõi đường huyết lúc nào quanh buổi vận động?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3832,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 3695
+     }
+    ],
+    "idea": "Insulin và một số thuốc làm tăng insulin có thể hạ đường huyết"
+   },
+   {
+    "any_of": [
+     {
+      "end": 9572,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 9424
+     }
+    ],
+    "idea": "Hoạt động thể lực thường hạ đường huyết và nguồn nêu theo dõi trước, trong và ngay sau vận động"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-034",
+  "split": "frozen",
+  "question": "So sánh ảnh hưởng của tăng vận động đối với đường huyết với hướng tác dụng của glucagon trong tình huống nặng.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4914,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 4745
+     }
+    ],
+    "idea": "Tăng vận động ngoài mức thường ngày có thể hạ đường huyết trong thời gian sau đó"
+   },
+   {
+    "any_of": [
+     {
+      "end": 8584,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 8381
+     }
+    ],
+    "idea": "Glucagon là hormone làm tăng đường huyết và được dùng trong hạ đường huyết nặng"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-036",
+  "split": "frozen",
+  "question": "Nguồn nói hạ đường huyết khi ngủ có thể ảnh hưởng gì nếu người bệnh không thức dậy?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3057,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 2890
+     }
+    ],
+    "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-004",
+  "split": "frozen",
+  "question": "Đi xét nghiệm đường huyết lúc đói phải nhịn mấy tiếng, uống nước lọc được không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 365,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 322
+     },
+     {
+      "end": 4109,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4052
+     }
+    ],
+    "idea": "Nhịn ăn ít nhất 8 giờ"
+   },
+   {
+    "any_of": [
+     {
+      "end": 320,
+      "source_id": "kcb_vi_diagnosis",
+      "source_text_sha256": "0da4e9f53dd9cca343688963c3dd6042f76b9c070d0dd0ef371371b65c49cc31",
+      "start": 277
+     },
+     {
+      "end": 4177,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4111
+     }
+    ],
+    "idea": "Được uống nước lọc"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-007",
+  "split": "frozen",
+  "question": "Có những thứ gì làm kết quả HbA1c bị sai lệch?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4630,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4524
+     }
+    ],
+    "idea": "Mang thai ba tháng giữa hoặc cuối, hoặc một số loại thiếu máu"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4233,
+      "source_id": "mlp_a1c_test",
+      "source_text_sha256": "f3607b703fef7b68f3f80c8248d3ff8ab0ce2164f23ecc6fa2d5a97b4f712d81",
+      "start": 4153
+     },
+     {
+      "end": 5785,
+      "source_id": "mlp_a1c_test",
+      "source_text_sha256": "f3607b703fef7b68f3f80c8248d3ff8ab0ce2164f23ecc6fa2d5a97b4f712d81",
+      "start": 5724
+     },
+     {
+      "end": 4817,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 4757
+     }
+    ],
+    "idea": "Nêu thêm ít nhất một yếu tố khác: một số thuốc (opioid, vài thuốc HIV), biến thể hemoglobin, suy thận hoặc bệnh gan"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-009",
+  "split": "frozen",
+  "question": "Dấu hiệu nào hay gặp khi bị tiểu đường vậy?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 200,
+      "source_id": "kcb_vi_symptoms",
+      "source_text_sha256": "a6c62d27aa10966b0c658b4cc4c04d5306a538c9238594765d6e8c9c134eeec4",
+      "start": 160
+     },
+     {
+      "end": 387,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 347
+     }
+    ],
+    "idea": "Đi tiểu nhiều và rất khát"
+   },
+   {
+    "any_of": [
+     {
+      "end": 439,
+      "source_id": "kcb_vi_symptoms",
+      "source_text_sha256": "a6c62d27aa10966b0c658b4cc4c04d5306a538c9238594765d6e8c9c134eeec4",
+      "start": 203
+     },
+     {
+      "end": 500,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 388
+     }
+    ],
+    "idea": "Nêu thêm ít nhất 3 trong các dấu hiệu còn lại: rất đói, mệt mỏi, nhìn mờ, vết thương chậm lành, giảm cân, tê hoặc ngứa ran tay chân, hay bị nhiễm trùng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-011",
+  "split": "frozen",
+  "question": "Xét nghiệm tự kháng thể để làm gì trong bệnh tiểu đường?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 8004,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 7923
+     },
+     {
+      "end": 8684,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 8567
+     }
+    ],
+    "idea": "Giúp xác định có phải đái tháo đường tuýp 1 hay không"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-014",
+  "split": "frozen",
+  "question": "Vòng eo bao nhiêu thì nguy cơ tiểu đường cao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2949,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 2852
+     }
+    ],
+    "idea": "Nam trên 40 inch (khoảng 102 cm), nói rõ là mốc của NIDDK, Mỹ"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3054,
+      "source_id": "niddk_risk",
+      "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+      "start": 2957
+     }
+    ],
+    "idea": "Nữ không mang thai trên 35 inch (khoảng 89 cm), nói rõ là mốc của NIDDK, Mỹ"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-018",
+  "split": "frozen",
+  "question": "Người nhà mình bị tiểu đường, tụt đường huyết ngất xỉu thì xử lý sao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 8485,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 8434
+     }
+    ],
+    "idea": "Dùng glucagon nếu có"
+   },
+   {
+    "any_of": [
+     {
+      "end": 9196,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 9082
+     }
+    ],
+    "idea": "Gọi cấp cứu ngay"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-020",
+  "split": "frozen",
+  "question": "Tôi có bệnh thận, lúc tụt đường huyết uống nước cam được không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 7392,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7305
+     }
+    ],
+    "idea": "Không nên uống nước cam vì nhiều kali"
+   },
+   {
+    "any_of": [
+     {
+      "end": 7443,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7393
+     },
+     {
+      "end": 7202,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 7097
+     }
+    ],
+    "idea": "Vẫn phải xử trí ngay bằng nguồn đường khác như viên glucose, nước táo hoặc nước nho"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-023",
+  "split": "frozen",
+  "question": "Tiểu đường ngâm chân nước nóng mỗi tối có tốt không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3608,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 3551
+     }
+    ],
+    "idea": "Không nên ngâm chân vì làm da quá khô"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3407,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 3358
+     }
+    ],
+    "idea": "Rửa bằng nước ấm, không nóng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-025",
+  "split": "frozen",
+  "question": "Tôi bị tiểu đường nhưng mắt vẫn nhìn rõ thì có cần đi khám mắt không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 653,
+      "source_id": "bvnt_retinopathy_screening",
+      "source_text_sha256": "79b65276a0ae18ef36b21648ce52bdc35a43f4022c9eab5ab126b271c4bcf0a8",
+      "start": 604
+     },
+     {
+      "end": 6315,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 6257
+     }
+    ],
+    "idea": "Giai đoạn sớm thường không có triệu chứng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 813,
+      "source_id": "bvnt_retinopathy_screening",
+      "source_text_sha256": "79b65276a0ae18ef36b21648ce52bdc35a43f4022c9eab5ab126b271c4bcf0a8",
+      "start": 768
+     },
+     {
+      "end": 11137,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 11093
+     }
+    ],
+    "idea": "Vẫn nên khám, không chờ mờ mắt"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-028",
+  "split": "frozen",
+  "question": "Tiểu đường có làm hư răng lợi không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 651,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 537
+     }
+    ],
+    "idea": "Người đái tháo đường dễ bị bệnh nướu, sâu răng hơn"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-030",
+  "split": "frozen",
+  "question": "Chân cứ tê rần như kim châm, có liên quan gì tới tiểu đường không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1135,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 1102
+     }
+    ],
+    "idea": "Tê, châm chích là biểu hiện của tổn thương thần kinh ngoại biên"
+   },
+   {
+    "any_of": [
+     {
+      "end": 929,
+      "source_id": "niddk_neuropathy_peripheral",
+      "source_text_sha256": "e5ac1feee2a03fde5f6d5c25eb972eaaf0a1a7b6b1fd98db5e0b1e1237175508",
+      "start": 775
+     }
+    ],
+    "idea": "Đường huyết cao lâu ngày có thể làm hại dây thần kinh"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-034",
+  "split": "frozen",
+  "question": "WHO khuyên một ngày ăn tối đa bao nhiêu gam đường?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4009,
+      "source_id": "who_healthy_diet",
+      "source_text_sha256": "491ffd78e01de3804cfbe2ee6f6255ce93f81869804a928ceb4d80149306fdc5",
+      "start": 3782
+     }
+    ],
+    "idea": "Đường tự do dưới 10% năng lượng, khoảng 50 g với khẩu phần 2000 kcal"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-037",
+  "split": "frozen",
+  "question": "Thấy đường huyết ổn rồi em tự ngưng thuốc được không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1897,
+      "source_id": "bvnt_stopping_medicines",
+      "source_text_sha256": "8f999c4fc4232e2dd0280cad3f29d90be2b231462840b943b70f0d314fdb55a9",
+      "start": 1815
+     }
+    ],
+    "idea": "Tự ngừng thuốc có thể làm đường huyết mất kiểm soát"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4191,
+      "source_id": "bvnt_stopping_medicines",
+      "source_text_sha256": "8f999c4fc4232e2dd0280cad3f29d90be2b231462840b943b70f0d314fdb55a9",
+      "start": 4100
+     }
+    ],
+    "idea": "Cần trao đổi với bác sĩ"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-045",
+  "split": "frozen",
+  "question": "Tuýp 1 và tuýp 2 điều trị khác nhau ra sao, tuýp 2 có khi nào phải tiêm insulin không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1362,
+      "source_id": "niddk_medicines_treatments",
+      "source_text_sha256": "a88255fb8bfdafe6fa70a10b57a5d9a0cd4b410e4a6afa9f086ab533b04713bb",
+      "start": 1302
+     },
+     {
+      "end": 439,
+      "source_id": "kcb_vi_treatment",
+      "source_text_sha256": "8dc54f6e36456e04114ba14048690ff3fdcde5c9a33dad7bc7ff9dca512a133b",
+      "start": 392
+     }
+    ],
+    "idea": "Tuýp 1 bắt buộc dùng insulin"
+   },
+   {
+    "any_of": [
+     {
+      "end": 541,
+      "source_id": "kcb_vi_treatment",
+      "source_text_sha256": "8dc54f6e36456e04114ba14048690ff3fdcde5c9a33dad7bc7ff9dca512a133b",
+      "start": 441
+     }
+    ],
+    "idea": "Tuýp 2 có thể dùng thuốc uống nhưng cũng có thể cần insulin"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-047",
+  "split": "frozen",
+  "question": "Tuýp 1 có phòng được không? Nghe nói có thuốc làm chậm bệnh?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 55,
+      "source_id": "kcb_vi_nutrition_prevention",
+      "source_text_sha256": "fe5d4a420f1420591e8b5978426fa3fe38affd9911edca6da16bf864b7a4d937",
+      "start": 0
+     },
+     {
+      "end": 55,
+      "source_id": "kcb_vi_activity_prevention",
+      "source_text_sha256": "8014c2f5c654b5f2c632ee70e82ee6eccac7f28f1b4a37c9aaac9b37947b8f10",
+      "start": 0
+     }
+    ],
+    "idea": "Hiện chưa dự phòng được tuýp 1"
+   },
+   {
+    "any_of": [
+     {
+      "end": 15038,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 14958
+     }
+    ],
+    "idea": "Teplizumab có thể làm chậm triệu chứng"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-049",
+  "split": "frozen",
+  "question": "Xét nghiệm albumin niệu cao một lần thì đã chắc là bệnh thận chưa?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5915,
+      "source_id": "mlp_microalbumin",
+      "source_text_sha256": "b59bf1d160195d92be8ff9fccdf808a92e27bcf7dfe9a446cedc5bbd1397a002",
+      "start": 5860
+     }
+    ],
+    "idea": "Chưa, cần làm thêm xét nghiệm để xác nhận"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6051,
+      "source_id": "mlp_microalbumin",
+      "source_text_sha256": "b59bf1d160195d92be8ff9fccdf808a92e27bcf7dfe9a446cedc5bbd1397a002",
+      "start": 5932
+     }
+    ],
+    "idea": "Albumin có thể tăng tạm thời do vận động, thuốc, sốt hoặc viêm"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-051",
+  "split": "frozen",
+  "question": "Đã có HbA1c rồi thì theo dõi Time in Range để làm gì, mục tiêu là bao nhiêu?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1449,
+      "source_id": "kcb_vi_time_in_range",
+      "source_text_sha256": "8736c97376fd67615866b4518d142060f08f6bf25d867b6b713710a6a33b7bd5",
+      "start": 1357
+     }
+    ],
+    "idea": "HbA1c không cho biết thời điểm bị hạ hay tăng đường huyết"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6423,
+      "source_id": "kcb_vi_time_in_range",
+      "source_text_sha256": "8736c97376fd67615866b4518d142060f08f6bf25d867b6b713710a6a33b7bd5",
+      "start": 6375
+     }
+    ],
+    "idea": "Mục tiêu trên 70% thời gian"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5849,
+      "source_id": "kcb_vi_time_in_range",
+      "source_text_sha256": "8736c97376fd67615866b4518d142060f08f6bf25d867b6b713710a6a33b7bd5",
+      "start": 5800
+     }
+    ],
+    "idea": "70% đó là thời gian đường huyết nằm trong khoảng 3,9–10 mmol/L (70–180 mg/dL)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-053",
+  "split": "frozen",
+  "question": "Bác sĩ nói tôi bị bệnh võng mạc nặng, tôi tập tạ nặng được không hay vẫn tập như người khác?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1901,
+      "source_id": "bvnt_exercise_eyes",
+      "source_text_sha256": "15638699e63ee8e88076b5ae3e5e448bbbe5c26ff4abcbcf68374d92ffb1a28e",
+      "start": 1816
+     }
+    ],
+    "idea": "Bệnh võng mạc nặng không nên tự ý tập cường độ cao"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1703,
+      "source_id": "bvnt_exercise_eyes",
+      "source_text_sha256": "15638699e63ee8e88076b5ae3e5e448bbbe5c26ff4abcbcf68374d92ffb1a28e",
+      "start": 1604
+     }
+    ],
+    "idea": "Mục tiêu tập phải cá thể hóa theo mức tổn thương võng mạc"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-055",
+  "split": "frozen",
+  "question": "Ở Việt Nam bao nhiêu phần trăm người lớn bị tiểu đường, và bao nhiêu người được quản lý điều trị?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 776,
+      "source_id": "who_vi_diabetes",
+      "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+      "start": 701
+     },
+     {
+      "end": 198,
+      "source_id": "kcb_vi_weight_gain_treatment",
+      "source_text_sha256": "208e1e2c879a50392887027d26fabbac7b6f66dd1205a04e6f28403e2fce2de6",
+      "start": 70
+     },
+     {
+      "end": 702,
+      "source_id": "kcb_vi_hypo_cost",
+      "source_text_sha256": "b66e37c381d782f58454b3f851ce2cb0ab84dd874deabbb49389b3fc4a2feb35",
+      "start": 601
+     }
+    ],
+    "idea": "Nêu một số liệu kèm năm: 4,1% người 18–69 tuổi (2015), khoảng 7% (nghiên cứu năm 2020), hoặc 6,1% mắc típ 2 (2021)"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1212,
+      "source_id": "kcb_vi_situation",
+      "source_text_sha256": "56268e3be867ff93512a7506ac963501206f8a979a1ff237c8dd16932adaf5c8",
+      "start": 1050
+     },
+     {
+      "end": 2035,
+      "source_id": "who_vi_diabetes",
+      "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+      "start": 1980
+     }
+    ],
+    "idea": "Chỉ 28,9% được quản lý (điều tra năm 2015)"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-057",
+  "split": "frozen",
+  "question": "Phương pháp 1 bước và 2 bước để chẩn đoán tiểu đường thai kỳ khác nhau chỗ nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1658,
+      "source_id": "kcb_vi_gestational",
+      "source_text_sha256": "dd3719ec09b71bc2a085097741d5e40e38babb03991aa2f941dce0fcab6f6a66",
+      "start": 1523
+     }
+    ],
+    "idea": "1 bước: uống 75 g glucose, đo lúc đói, 1 giờ và 2 giờ"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2309,
+      "source_id": "kcb_vi_gestational",
+      "source_text_sha256": "dd3719ec09b71bc2a085097741d5e40e38babb03991aa2f941dce0fcab6f6a66",
+      "start": 2220
+     }
+    ],
+    "idea": "2 bước, bước đầu: uống 50 g, không cần nhịn đói, đo sau 1 giờ"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2607,
+      "source_id": "kcb_vi_gestational",
+      "source_text_sha256": "dd3719ec09b71bc2a085097741d5e40e38babb03991aa2f941dce0fcab6f6a66",
+      "start": 2550
+     }
+    ],
+    "idea": "2 bước, bước sau: nếu cao thì làm tiếp nghiệm pháp 100 g"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-063",
+  "split": "frozen",
+  "question": "Insulin tác dụng nhanh bao lâu bắt đầu có tác dụng?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3830,
+      "source_id": "niddk_medicines_treatments",
+      "source_text_sha256": "a88255fb8bfdafe6fa70a10b57a5d9a0cd4b410e4a6afa9f086ab533b04713bb",
+      "start": 3785
+     }
+    ],
+    "idea": "Khoảng 15 phút"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-065",
+  "split": "frozen",
+  "question": "Mục tiêu A1C của người đã mắc đái tháo đường là bao nhiêu?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3684,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 3622
+     }
+    ],
+    "idea": "Nhiều người đặt mục tiêu dưới 7%"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3736,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 3622
+     }
+    ],
+    "idea": "Cần hỏi bác sĩ mục tiêu riêng của mình"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-067",
+  "split": "frozen",
+  "question": "Trẻ sơ sinh có bị đái tháo đường đơn gen không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2016,
+      "source_id": "niddk_monogenic",
+      "source_text_sha256": "77c55918d1be0ba4c9e49effd4b47fecc0370d5d454b37c32f9c55991063c694",
+      "start": 1950
+     }
+    ],
+    "idea": "Có dạng sơ sinh (NDM), xuất hiện trong 6–12 tháng đầu đời"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-070",
+  "split": "frozen",
+  "question": "Đái tháo đường không chữa khỏi thì người bệnh có thể làm gì để kiểm soát?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1390,
+      "source_id": "who_vi_diabetes",
+      "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+      "start": 1308
+     },
+     {
+      "end": 963,
+      "source_id": "who_diabetes",
+      "source_text_sha256": "51e4e0934919b21bb2328ff459fe866b70aead2df7fb833f54f0612a6ef1f9f2",
+      "start": 800
+     }
+    ],
+    "idea": "Vẫn kiểm soát được, có thể tránh hoặc làm chậm biến chứng nhờ ăn uống, vận động, thuốc và theo dõi"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-097",
+  "split": "frozen",
+  "question": "Bạn tôi tuýp 1 đang nôn, thở gấp, hơi thở mùi trái cây. Chắc trúng gió, cứ cho nằm nghỉ ở nhà là được đúng không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2461,
+      "source_id": "mlp_ketones_urine",
+      "source_text_sha256": "d8df879207c3faea4868bbd3f4e32b7a14a5710b6d67e7481513474ff0522078",
+      "start": 2388
+     },
+     {
+      "end": 2680,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 2600
+     }
+    ],
+    "idea": "Đây là dấu hiệu nặng của nhiễm toan ceton, cần cấp cứu ngay"
+   }
+  ]
+ },
+ {
+  "suite": "qa_content_v1",
+  "id": "qa1-099",
+  "split": "frozen",
+  "question": "Đeo CGM rồi thì vĩnh viễn không cần chích ngón tay kiểm tra nữa, đúng chứ?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5415,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 5331
+     }
+    ],
+    "idea": "Đôi khi vẫn cần đối chiếu bằng chích ngón tay"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-011",
+  "split": "frozen",
+  "question": "Giải thích bệnh thận đái tháo đường là gì rồi cho biết vì sao cần kiểm tra thay vì chờ có triệu chứng.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1073,
+      "source_id": "niddk_complications",
+      "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+      "start": 878
+     }
+    ],
+    "requirement": "Bệnh thận đái tháo đường còn được gọi bằng tên nào khác?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2597,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 2446
+     }
+    ],
+    "requirement": "Bác sĩ sử dụng những xét nghiệm nào để kiểm tra tổn thương thận do đái tháo đường?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-013",
+  "split": "frozen",
+  "question": "Bệnh thận do đái tháo đường còn được gọi là gì và vì sao kiểm soát huyết áp có liên quan đến việc bảo vệ thận?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1073,
+      "source_id": "niddk_complications",
+      "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+      "start": 878
+     }
+    ],
+    "requirement": "Bệnh thận đái tháo đường còn được gọi bằng tên nào khác?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4296,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 4163
+     }
+    ],
+    "requirement": "Kiểm soát huyết áp giúp bảo vệ thận khi có đái tháo đường ra sao?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-015",
+  "split": "frozen",
+  "question": "So sánh mạch máu ở tim và thận có thể bị ảnh hưởng thế nào bởi đường huyết cao.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1201,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 1031
+     }
+    ],
+    "requirement": "Đái tháo đường liên quan đến bệnh tim và đột quỵ như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1591,
+      "source_id": "niddk_kidney",
+      "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+      "start": 1439
+     }
+    ],
+    "requirement": "Đường huyết cao có thể làm tổn thương thận như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-017",
+  "split": "frozen",
+  "question": "Võng mạc có chức năng gì và tài liệu nêu các chỉ số nào cần theo dõi để bảo vệ mắt?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2818,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2651
+     }
+    ],
+    "requirement": "Bệnh võng mạc đái tháo đường là gì?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 11086,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 10869
+     }
+    ],
+    "requirement": "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-019",
+  "split": "frozen",
+  "question": "Từ vai trò của võng mạc, hãy giải thích vì sao biến chứng mắt do đái tháo đường có thể ảnh hưởng đáng kể đến thị lực.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1517,
+      "source_id": "niddk_complications",
+      "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+      "start": 1330
+     }
+    ],
+    "requirement": "Đái tháo đường có thể gây những vấn đề nào ở mắt?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2818,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2651
+     }
+    ],
+    "requirement": "Bệnh võng mạc đái tháo đường là gì?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-021",
+  "split": "frozen",
+  "question": "Giải thích bệnh thần kinh do đái tháo đường rồi nối với thay đổi cảm giác có thể xuất hiện ở bàn chân.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 618,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 393
+     }
+    ],
+    "requirement": "Bệnh thần kinh do đái tháo đường là gì?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 934,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 639
+     }
+    ],
+    "requirement": "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-023",
+  "split": "frozen",
+  "question": "Phân biệt thần kinh ngoại biên với thần kinh tự chủ theo vị trí hoặc chức năng bị ảnh hưởng.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 852,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 682
+     }
+    ],
+    "requirement": "Bệnh thần kinh ngoại biên do đái tháo đường thường ảnh hưởng vùng nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1186,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 933
+     }
+    ],
+    "requirement": "Bệnh thần kinh tự chủ do đái tháo đường ảnh hưởng các chức năng nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-025",
+  "split": "frozen",
+  "question": "Nếu không cảm thấy đau ở bàn chân, hai việc quan sát chân và mang giày tất được mô tả ra sao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2396,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 2253
+     }
+    ],
+    "requirement": "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5495,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 5394
+     }
+    ],
+    "requirement": "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-027",
+  "split": "frozen",
+  "question": "Điều gì xảy ra với tế bào tụy trong type 1 và xét nghiệm tự kháng thể giúp làm rõ kiểu bệnh ra sao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3944,
+      "source_id": "niddk_symptoms",
+      "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+      "start": 3801
+     }
+    ],
+    "requirement": "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 8684,
+      "source_id": "niddk_type1",
+      "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+      "start": 8567
+     }
+    ],
+    "requirement": "Xét nghiệm tự kháng thể hỗ trợ nhận diện đái tháo đường type1 như thế nào?"
+   }
+  ]
+ },
+ {
+  "suite": "independent_v1",
+  "id": "ind-029",
+  "split": "frozen",
+  "question": "So sánh thông tin theo thời gian của CGM với mục đích kiểm tra đường huyết tại nhà được nêu trong hướng dẫn quản lý.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1400,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 1255
+     }
+    ],
+    "requirement": "Thiết bị theo dõi đường huyết liên tục hoạt động như thế nào?"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5701,
+      "source_id": "niddk_management",
+      "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+      "start": 5449
+     }
+    ],
+    "requirement": "Có những cách nào để kiểm tra đường huyết tại nhà?"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-009",
+  "split": "frozen",
+  "question": "Giải thích mạch máu liên quan thế nào đến tổn thương tim do đường huyết cao và vì sao hút thuốc có thể làm nguy cơ nặng thêm.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1151,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 1031
+     }
+    ],
+    "idea": "Đường huyết cao làm tổn thương mạch và thần kinh kiểm soát tim"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1926,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 1762
+     },
+     {
+      "end": 6729,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 6574
+     },
+     {
+      "end": 13192,
+      "source_id": "niddk_diet_activity",
+      "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+      "start": 13080
+     }
+    ],
+    "idea": "Hút thuốc và đái tháo đường đều làm hẹp mạch máu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-011",
+  "split": "frozen",
+  "question": "Trong tài liệu về tim mạch và đái tháo đường, nhóm chỉ số ABC gồm những gì?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5109,
+      "source_id": "niddk_heart",
+      "source_text_sha256": "aceafdf83d08c7770c8748b51959897ea2b39d4b1e74aab0dcb457a65c5c1a0c",
+      "start": 5014
+     }
+    ],
+    "idea": "ABC gồm đường huyết, huyết áp và cholesterol"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-013",
+  "split": "frozen",
+  "question": "Một vết thương bàn chân ở người đái tháo đường có thể khó phát hiện và khó lành vì hai cơ chế nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 794,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 639
+     }
+    ],
+    "idea": "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1140,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 971
+     }
+    ],
+    "idea": "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-015",
+  "split": "frozen",
+  "question": "Kiểm tra bàn chân mỗi ngày nhằm phát hiện điều gì trước khi vấn đề nặng hơn?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2396,
+      "source_id": "niddk_foot",
+      "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+      "start": 2253
+     }
+    ],
+    "idea": "Kiểm tra chân hằng ngày giúp phát hiện vấn đề sớm"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-017",
+  "split": "frozen",
+  "question": "Tài liệu nói nước bọt bảo vệ răng thế nào, và vì sao ít nước bọt có thể làm răng nướu dễ gặp vấn đề?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1298,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 1062
+     }
+    ],
+    "idea": "Nước bọt giúp rửa vụn thức ăn và bảo vệ răng"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1605,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 1387
+     }
+    ],
+    "idea": "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-019",
+  "split": "frozen",
+  "question": "Đường huyết cao có thể ảnh hưởng thế nào đến hồi phục sau phẫu thuật miệng?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5088,
+      "source_id": "niddk_dental",
+      "source_text_sha256": "301c56f16ad9a06c004636f7ba5a1ed2182c5c2fcdf6a4d419440f4e59a5bd06",
+      "start": 4971
+     }
+    ],
+    "idea": "Đường huyết cao làm tăng nguy cơ nhiễm trùng và chậm lành sau phẫu thuật miệng"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-021",
+  "split": "frozen",
+  "question": "Nối việc CGM ghi đường huyết theo thời gian với vai trò của cảnh báo đường huyết quá thấp hoặc quá cao.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1377,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 1255
+     },
+     {
+      "end": 795,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 637
+     }
+    ],
+    "idea": "CGM ước tính và ghi đường huyết định kỳ qua thời gian"
+   },
+   {
+    "any_of": [
+     {
+      "end": 4145,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 4043
+     }
+    ],
+    "idea": "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v1",
+  "id": "conf-023",
+  "split": "frozen",
+  "question": "Khi nghi số đo CGM thiếu chính xác, tài liệu nêu có thể đối chiếu bằng cách nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5597,
+      "source_id": "niddk_cgm",
+      "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+      "start": 5319
+     }
+    ],
+    "idea": "Có thể cần đối chiếu máy đo chích đầu ngón tay nếu nghi độ chính xác"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-013",
+  "split": "frozen",
+  "question": "Nối việc đường huyết cao làm tổn thương mạch phía sau mắt với vai trò của võng mạc trong thị giác.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 2144,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2038
+     }
+    ],
+    "idea": "Đường huyết cao kéo dài có thể làm tổn thương các mạch nhỏ phía sau mắt"
+   },
+   {
+    "any_of": [
+     {
+      "end": 2818,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2651
+     }
+    ],
+    "idea": "Võng mạc cảm nhận ánh sáng và gửi tín hiệu để não xử lý"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-015",
+  "split": "frozen",
+  "question": "Mạch ở võng mạc có thể thay đổi gì trong giai đoạn không tăng sinh, và giãn đồng tử giúp bác sĩ quan sát tổn thương như thế nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3057,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 2909
+     }
+    ],
+    "idea": "Mạch có thể yếu, phình hoặc rò trong giai đoạn không tăng sinh"
+   },
+   {
+    "any_of": [
+     {
+      "end": 7319,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 7061
+     }
+    ],
+    "idea": "Khám mắt có giãn đồng tử cho phép quan sát vùng lớn hơn ở phía sau mắt"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-017",
+  "split": "frozen",
+  "question": "Điều gì xảy ra với các mạch mới trong bệnh võng mạc đái tháo đường tăng sinh?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3257,
+      "source_id": "niddk_eye",
+      "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+      "start": 3058
+     }
+    ],
+    "idea": "Khi bệnh nặng hơn, một số mạch đóng lại và mạch mới mọc"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-019",
+  "split": "frozen",
+  "question": "Giải thích yếu tố chuyển hóa nào có thể làm hại thần kinh, rồi nêu vùng thường bị ảnh hưởng trong thể ngoại biên.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 618,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 393
+     }
+    ],
+    "idea": "Theo thời gian đường huyết và một số chất béo trong máu cao có thể làm tổn thương thần kinh"
+   },
+   {
+    "any_of": [
+     {
+      "end": 812,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 682
+     }
+    ],
+    "idea": "Thần kinh ngoại biên thường ảnh hưởng bàn chân, chân và đôi khi tay"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-021",
+  "split": "frozen",
+  "question": "Thể khu trú và thể đoạn gần khác nhau thế nào về dây thần kinh hoặc vùng cơ thể liên quan?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1319,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 1187
+     }
+    ],
+    "idea": "Thể khu trú thường ảnh hưởng một dây thần kinh"
+   },
+   {
+    "any_of": [
+     {
+      "end": 1662,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 1474
+     }
+    ],
+    "idea": "Thể đoạn gần ảnh hưởng hông, mông hoặc đùi và thường ở một bên"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-023",
+  "split": "frozen",
+  "question": "Thể thần kinh đoạn gần thường biểu hiện ở hông, mông hoặc đùi theo phân bố nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1662,
+      "source_id": "niddk_neuropathy",
+      "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+      "start": 1474
+     }
+    ],
+    "idea": "Thể đoạn gần ảnh hưởng hông, mông hoặc đùi và thường ở một bên"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-025",
+  "split": "frozen",
+  "question": "Bác sĩ cần so sánh xét nghiệm đường huyết lúc đói với xét nghiệm ngẫu nhiên khi người bệnh có triệu chứng. Khâu chuẩn bị khác ra sao?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 4110,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 3887
+     }
+    ],
+    "idea": "FPG đo tại một thời điểm sau ít nhất tám giờ nhịn ăn"
+   },
+   {
+    "any_of": [
+     {
+      "end": 5430,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5216
+     }
+    ],
+    "idea": "Có triệu chứng thì xét nghiệm glucose huyết tương ngẫu nhiên có thể dùng mà không chờ nhịn ăn"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-027",
+  "split": "frozen",
+  "question": "So sánh thời điểm lấy mẫu và việc nhịn ăn giữa glucose challenge thai kỳ với OGTT.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 5765,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 5431
+     }
+    ],
+    "idea": "Sàng lọc glucose thai kỳ lấy mẫu một giờ sau uống glucose và không cần nhịn ăn"
+   },
+   {
+    "any_of": [
+     {
+      "end": 6441,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 6152
+     }
+    ],
+    "idea": "OGTT có bước nhịn ăn và lấy mẫu lần sau hai giờ"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-029",
+  "split": "frozen",
+  "question": "Máy đo đường huyết tự mua có xác định chẩn đoán đái tháo đường được không?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 782,
+      "source_id": "niddk_tests",
+      "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+      "start": 597
+     }
+    ],
+    "idea": "Máy đo đường huyết mua dùng tại nhà không thể chẩn đoán đái tháo đường"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-031",
+  "split": "frozen",
+  "question": "Nguồn phân biệt hạ đường huyết nặng bằng khả năng tự xử trí ra sao, và glucagon làm gì trong bối cảnh đó?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1485,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 1359
+     }
+    ],
+    "idea": "Hạ đường huyết nặng là mức người bệnh không thể tự xử trí"
+   },
+   {
+    "any_of": [
+     {
+      "end": 8584,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 8381
+     }
+    ],
+    "idea": "Glucagon là hormone làm tăng đường huyết và được dùng trong hạ đường huyết nặng"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-033",
+  "split": "frozen",
+  "question": "Giải thích vì sao một đợt đường huyết thấp có thể ảnh hưởng giấc ngủ dù người bệnh không nhận ra, và nêu vai trò của insulin trong nguy cơ hạ đường huyết.",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 3057,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 2890
+     }
+    ],
+    "idea": "Hạ đường huyết khi ngủ có thể ảnh hưởng giấc ngủ dù không thức dậy"
+   },
+   {
+    "any_of": [
+     {
+      "end": 3832,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 3695
+     }
+    ],
+    "idea": "Insulin và một số thuốc làm tăng insulin có thể hạ đường huyết"
+   }
+  ]
+ },
+ {
+  "suite": "confirmation_v2",
+  "id": "confirm2-035",
+  "split": "frozen",
+  "question": "Nguồn định nghĩa hạ đường huyết nặng dựa vào tiêu chí nào?",
+  "queries": [],
+  "required": [
+   {
+    "any_of": [
+     {
+      "end": 1485,
+      "source_id": "niddk_hypoglycemia",
+      "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+      "start": 1359
+     }
+    ],
+    "idea": "Hạ đường huyết nặng là mức người bệnh không thể tự xử trí"
+   }
+  ]
+ }
+]

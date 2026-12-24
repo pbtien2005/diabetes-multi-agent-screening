@@ -1,0 +1,23 @@
+{
+  "model_id": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "dimension": 1024,
+  "normalized": true,
+  "prefixes": {
+    "query": "",
+    "passage": ""
+  },
+  "files": {
+    "1_Pooling/config.json": "b0082fd03f7fa7082d1155123fa40639e3e71bb99ceb8e96c709a6e6a6562cb0",
+    "config.json": "ca3da6c3b52d018122b6368822f7a686d03534f0adc69b98bfeff17aea959c9e",
+    "config_sentence_transformers.json": "c38df38b21b00402d90eacf8eaa2da6da84b5c1d04abcf499429109d8edced83",
+    "model.safetensors": "993b2248881724788dcab8c644a91dfd63584b6e5604ff2037cb5541e1e38e7e",
+    "modules.json": "5286260f53f0f5d318eb02f1565fd30f7ec7c6d305f41ad29e2bb3ec974046a6",
+    "README.md": "fa80098f3b46a4827e8a44ec0a724dea327e4ae9ef436c640b417f941a2f58bc",
+    "sentence_bert_config.json": "5fee3fcdc4a727fad422f0fed0c867b0921eefa9051de221521956ed42eb4c19",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "66715ae6a0dd4aff4fe228bcaaccac6e52c83fd0ba80992c2be7d0e43b362307",
+    "tokenizer.json": "249df0778f236f6ece390de0de746838ef25b9d6954b68c2ee71249e0a9d8fd4",
+    "tokenizer_config.json": "9b2215f1fd4caaf7d5989eb8eca378ffbc3f204acae1fa6949a462afd36b2104"
+  }
+}

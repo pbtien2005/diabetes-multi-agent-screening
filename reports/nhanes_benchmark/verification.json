@@ -1,0 +1,10 @@
+{
+  "target_mapping_verified": true,
+  "temporal_person_ids_disjoint": true,
+  "development_psu_disjoint": true,
+  "saved_prediction_roundtrip": true,
+  "processed_csv_roundtrip": true,
+  "test_young_positive": 44,
+  "temporal_psu_count": 30,
+  "bundle_sha256": "af1d6882b0a8ecaad3cb606b439ed2171fffbd7eb146410fb6a10aceb231c8f0"
+}

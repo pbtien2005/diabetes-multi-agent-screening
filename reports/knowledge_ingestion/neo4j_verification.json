@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "backend_tested": "neo4j",
+  "manifest_sha256": "8babaeb116ed72ab6a087d68e07436c79cce531faf11db94604ab401632c221f",
+  "counts": {
+    "sources": 20,
+    "chunks": 344,
+    "concepts": 53,
+    "relations": 62
+  },
+  "idempotent_reimport": true,
+  "queries": [
+    {
+      "question": "Xét nghiệm đường huyết lúc đói là gì?",
+      "mode": "lexical",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_tests:007:00000:6f41f86a54",
+        "niddk_tests:010:00000:570e188738",
+        "niddk_type1:012:00000:e518a1cc33",
+        "niddk_tests:011:00000:4b782949a9",
+        "niddk_hypoglycemia:007:00000:82ab36d7af"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Xét nghiệm đường huyết lúc đói là gì?",
+      "mode": "vector",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_tests:007:00000:6f41f86a54",
+        "niddk_tests:010:00000:570e188738",
+        "niddk_tests:011:00000:4b782949a9",
+        "niddk_type1:012:00000:e518a1cc33",
+        "niddk_tests:009:00000:2e319163d0"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Xét nghiệm đường huyết lúc đói là gì?",
+      "mode": "hybrid",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_tests:007:00000:6f41f86a54",
+        "niddk_tests:010:00000:570e188738",
+        "niddk_tests:011:00000:4b782949a9",
+        "niddk_type1:012:00000:e518a1cc33",
+        "niddk_tests:009:00000:2e319163d0"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Xét nghiệm đường huyết lúc đói là gì?",
+      "mode": "hybrid_kg",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_tests:007:00000:6f41f86a54",
+        "niddk_tests:008:00000:63b194c60f",
+        "niddk_tests:010:00000:570e188738",
+        "niddk_tests:011:00000:4b782949a9",
+        "niddk_type1:012:00000:e518a1cc33"
+      ],
+      "graph_paths": 5
+    },
+    {
+      "question": "Xét nghiệm đường huyết lúc đói là gì?",
+      "mode": "graph",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_overview:000:00000:cb0f84fc4a",
+        "niddk_tests:008:00000:63b194c60f",
+        "niddk_tests:007:00000:6f41f86a54"
+      ],
+      "graph_paths": 8
+    },
+    {
+      "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+      "mode": "lexical",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_kidney:008:00000:bd84f5c81f",
+        "niddk_kidney:004:00000:9869013401",
+        "niddk_kidney:003:00000:cb6f2b9200",
+        "niddk_kidney:001:00000:e623b0c3a9",
+        "niddk_kidney:000:00000:d4cbfa1735"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+      "mode": "vector",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_kidney:008:00000:bd84f5c81f",
+        "niddk_prediabetes:004:00000:8fd8303eba",
+        "niddk_heart:007:00000:6802a16a11",
+        "niddk_complications:008:00000:1b29383dfa",
+        "niddk_heart:023:00000:647c406156"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+      "mode": "hybrid",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_kidney:008:00000:bd84f5c81f",
+        "niddk_kidney:003:00000:cb6f2b9200",
+        "niddk_heart:007:00000:6802a16a11",
+        "niddk_kidney:001:00000:e623b0c3a9",
+        "niddk_complications:004:00000:23b50bcfb6"
+      ],
+      "graph_paths": 0
+    },
+    {
+      "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+      "mode": "hybrid_kg",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_complications:004:00000:23b50bcfb6",
+        "niddk_kidney:008:00000:bd84f5c81f",
+        "niddk_kidney:003:00000:cb6f2b9200",
+        "niddk_heart:007:00000:6802a16a11",
+        "niddk_complications:001:00000:a89b7f9607"
+      ],
+      "graph_paths": 4
+    },
+    {
+      "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+      "mode": "graph",
+      "backend": "neo4j",
+      "chunk_ids": [
+        "niddk_complications:004:00000:23b50bcfb6",
+        "niddk_complications:001:00000:a89b7f9607",
+        "niddk_management:003:00000:790b955316"
+      ],
+      "graph_paths": 5
+    }
+  ],
+  "actual_database_counts": {
+    "sources": 20,
+    "chunks": 344,
+    "concepts": 53,
+    "relations": 62
+  },
+  "server": [
+    {
+      "name": "Neo4j Kernel",
+      "versions": [
+        "5.26.32"
+      ],
+      "edition": "community"
+    }
+  ],
+  "indexes": [
+    {
+      "name": "diabetes_build_id",
+      "state": "ONLINE",
+      "type": "RANGE"
+    },
+    {
+      "name": "diabetes_chunk_text",
+      "state": "ONLINE",
+      "type": "FULLTEXT"
+    },
+    {
+      "name": "diabetes_chunk_uid",
+      "state": "ONLINE",
+      "type": "RANGE"
+    },
+    {
+      "name": "diabetes_chunk_vectors",
+      "state": "ONLINE",
+      "type": "VECTOR"
+    },
+    {
+      "name": "diabetes_concept_uid",
+      "state": "ONLINE",
+      "type": "RANGE"
+    },
+    {
+      "name": "diabetes_source_uid",
+      "state": "ONLINE",
+      "type": "RANGE"
+    },
+    {
+      "name": "index_343aff4e",
+      "state": "ONLINE",
+      "type": "LOOKUP"
+    },
+    {
+      "name": "index_f7700477",
+      "state": "ONLINE",
+      "type": "LOOKUP"
+    }
+  ],
+  "clinical_human_review": "pending",
+  "frozen_retrieval_evaluation": "not_run"
+}

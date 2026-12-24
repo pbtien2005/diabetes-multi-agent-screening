@@ -1,0 +1,69 @@
+FIT final_inner0 ft_d64_l3 rows 521515 hold2025 84770
+  epoch 1/15 loss 0.57164 105s
+  epoch 2/15 loss 0.53250 107s
+  epoch 3/15 loss 0.53006 111s
+  epoch 4/15 loss 0.52929 121s
+  epoch 5/15 loss 0.52846 132s
+  epoch 6/15 loss 0.52777 146s
+  epoch 7/15 loss 0.52717 127s
+  epoch 8/15 loss 0.52708 132s
+  epoch 9/15 loss 0.52681 103s
+  epoch 10/15 loss 0.52617 118s
+  epoch 11/15 loss 0.52593 108s
+  epoch 12/15 loss 0.52581 136s
+  epoch 13/15 loss 0.52552 143s
+  epoch 14/15 loss 0.52528 140s
+  epoch 15/15 loss 0.52519 138s
+DONE final_inner0 ft_d64_l3 seconds 1872.05
+FIT final_inner1 ft_d64_l3 rows 582715 hold2025 83835
+  epoch 1/15 loss 0.57086 156s
+  epoch 2/15 loss 0.53270 153s
+  epoch 3/15 loss 0.53080 155s
+  epoch 4/15 loss 0.52927 154s
+  epoch 5/15 loss 0.52858 154s
+  epoch 6/15 loss 0.52824 147s
+  epoch 7/15 loss 0.52755 132s
+  epoch 8/15 loss 0.52718 145s
+  epoch 9/15 loss 0.52693 128s
+  epoch 10/15 loss 0.52648 1627s
+  epoch 11/15 loss 0.52608 127s
+  epoch 12/15 loss 0.52580 111s
+  epoch 13/15 loss 0.52576 130s
+  epoch 14/15 loss 0.52557 118s
+  epoch 15/15 loss 0.52557 120s
+DONE final_inner1 ft_d64_l3 seconds 3560.54
+FIT final_inner2 ft_d64_l3 rows 532608 hold2025 83763
+  epoch 1/15 loss 0.57116 131s
+  epoch 2/15 loss 0.53119 136s
+  epoch 3/15 loss 0.52880 118s
+  epoch 4/15 loss 0.52793 125s
+  epoch 5/15 loss 0.52700 130s
+  epoch 6/15 loss 0.52644 124s
+  epoch 7/15 loss 0.52597 108s
+  epoch 8/15 loss 0.52531 102s
+  epoch 9/15 loss 0.52508 103s
+  epoch 10/15 loss 0.52464 105s
+  epoch 11/15 loss 0.52454 112s
+  epoch 12/15 loss 0.52424 104s
+  epoch 13/15 loss 0.52422 102s
+  epoch 14/15 loss 0.52381 112s
+  epoch 15/15 loss 0.52363 127s
+DONE final_inner2 ft_d64_l3 seconds 1742.25
+OOF {"config": {"id": "ft_d64_l3", "family": "ft_transformer", "d": 64, "blocks": 3, "heads": 4, "ffn": 128, "dropout": 0.1, "lr": 0.0003, "epochs": 15, "batch": 2048, "weight_decay": 1e-05, "warmup_epochs": 1, "clip": 1.0}, "threshold": 0.5230685472488403, "precision": 0.3024114445528717, "recall": 0.8, "ap": 0.42022890456955403}
+FIT_FINAL rows 818419
+  epoch 1/15 loss 0.56328 174s
+  epoch 2/15 loss 0.53092 155s
+  epoch 3/15 loss 0.52873 155s
+  epoch 4/15 loss 0.52793 217s
+  epoch 5/15 loss 0.52727 214s
+  epoch 6/15 loss 0.52701 199s
+  epoch 7/15 loss 0.52648 187s
+  epoch 8/15 loss 0.52614 191s
+  epoch 9/15 loss 0.52574 162s
+  epoch 10/15 loss 0.52549 158s
+  epoch 11/15 loss 0.52529 156s
+  epoch 12/15 loss 0.52505 159s
+  epoch 13/15 loss 0.52474 159s
+  epoch 14/15 loss 0.52466 169s
+  epoch 15/15 loss 0.52465 187s
+FT_SELECTION_COMPLETE {"model_id": "clinical12_ft_v1_transformer", "artifact_directory": "transformer", "candidate": {"id": "ft_d64_l3", "family": "ft_transformer", "d": 64, "blocks": 3, "heads": 4, "ffn": 128, "dropout": 0.1, "lr": 0.0003, "epochs": 15, "batch": 2048, "weight_decay": 1e-05, "warmup_epochs": 1, "clip": 1.0}, "threshold": 0.5230685472488403, "bundle_sha256": "94c80dee7e3dc7df9fd2190111b5f13a654c317795571d5089cf8f03d65f0ba4"}

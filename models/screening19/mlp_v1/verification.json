@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "test_rows": 182350,
+  "largest_score_gap": 1.1102230246251565e-16,
+  "changed_flags": 0,
+  "single_profiles_checked": 200,
+  "form_coverage": 0.8969783383602962,
+  "form_recall": 0.8505457233552203,
+  "form_precision": 0.28995819621097574
+}

@@ -1,0 +1,15 @@
+{
+  "sources": 20,
+  "chunks": 344,
+  "vector_shape": [
+    344,
+    384
+  ],
+  "finite_vectors": true,
+  "normalized_vectors": true,
+  "all_relations_linked_to_chunks": true,
+  "relations": 62,
+  "backend_tested": "local",
+  "neo4j_integration_tested": false,
+  "clinical_human_review": false
+}

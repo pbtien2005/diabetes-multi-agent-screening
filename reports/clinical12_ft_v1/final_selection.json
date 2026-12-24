@@ -1,0 +1,53 @@
+{
+  "artifact": {
+    "model_id": "clinical12_ft_v1_transformer",
+    "artifact_directory": "transformer",
+    "candidate": {
+      "id": "ft_d64_l3",
+      "family": "ft_transformer",
+      "d": 64,
+      "blocks": 3,
+      "heads": 4,
+      "ffn": 128,
+      "dropout": 0.1,
+      "lr": 0.0003,
+      "epochs": 15,
+      "batch": 2048,
+      "weight_decay": 1e-05,
+      "warmup_epochs": 1,
+      "clip": 1.0
+    },
+    "threshold": 0.5230685472488403,
+    "bundle_sha256": "94c80dee7e3dc7df9fd2190111b5f13a654c317795571d5089cf8f03d65f0ba4"
+  },
+  "inner_selection": [
+    {
+      "config": {
+        "id": "ft_d64_l3",
+        "family": "ft_transformer",
+        "d": 64,
+        "blocks": 3,
+        "heads": 4,
+        "ffn": 128,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "epochs": 15,
+        "batch": 2048,
+        "weight_decay": 1e-05,
+        "warmup_epochs": 1,
+        "clip": 1.0
+      },
+      "threshold": 0.5230685472488403,
+      "precision": 0.3024114445528717,
+      "recall": 0.8,
+      "ap": 0.42022890456955403
+    }
+  ],
+  "final_fit_seconds": 2646.2517583999997,
+  "calibration_rows": 252368,
+  "calibration_years": [
+    2025
+  ],
+  "external_holdouts_read": false,
+  "deployment_registry_updated": false
+}

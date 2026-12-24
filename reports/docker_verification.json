@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "scope": "running local Docker stack built from project Dockerfile",
+  "services": [
+    {
+      "service": "api",
+      "state": "running",
+      "health": "healthy",
+      "published_ports": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8000,
+          "PublishedPort": 8000,
+          "Protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "service": "neo4j",
+      "state": "running",
+      "health": "healthy",
+      "published_ports": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 7474,
+          "PublishedPort": 7474,
+          "Protocol": "tcp"
+        },
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 7687,
+          "PublishedPort": 7687,
+          "Protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "service": "ui",
+      "state": "running",
+      "health": "",
+      "published_ports": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8501,
+          "PublishedPort": 8501,
+          "Protocol": "tcp"
+        }
+      ]
+    }
+  ],
+  "api_health": {
+    "status": "degraded",
+    "components": {
+      "model": "ready",
+      "knowledge": "ready",
+      "gemini": "unavailable",
+      "neo4j": "ready"
+    },
+    "schema_version": "clinical12.v1"
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "uid": 10001,
+    "env_file_in_image": false,
+    "versions": {
+      "numpy": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "torch": "2.11.0+cpu",
+      "transformers": "4.57.0",
+      "sentence-transformers": "5.4.1",
+      "google-genai": "2.34.0",
+      "langgraph": "1.2.20",
+      "neo4j": "6.4.1",
+      "fastapi": "0.162.0",
+      "streamlit": "1.58.0"
+    }
+  },
+  "pip_check": "No broken requirements found.",
+  "image_id": "sha256:89e802fdd6164b5f5c8278d0ab14b8f90c772604d2f47fd8c89e4506a26cbbf0",
+  "e2e_report": "reports/e2e/verification.json",
+  "gemini_live_status": "not_verified_by_this_check"
+}

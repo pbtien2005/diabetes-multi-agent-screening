@@ -1,0 +1,38 @@
+{
+  "model_id": "mlp_plain_s2025",
+  "family": "mlp",
+  "config": {
+    "id": "mlp_plain_s2025",
+    "family": "mlp",
+    "balanced": false,
+    "seed": 2025
+  },
+  "selection_eligible": true,
+  "threshold": 0.16476505994796753,
+  "seconds": 19.171337599982508,
+  "validation": {
+    "ap": 0.4178511033607244,
+    "roc_auc": 0.8135162641918972,
+    "brier": 0.10622086570489603,
+    "accuracy": 0.7267667667667668,
+    "recall": 0.7500329771797916,
+    "precision": 0.32605080566546246,
+    "specificity": 0.7226037905072105,
+    "flag_rate": 0.34912912912912913,
+    "false_alarms_per_100": 23.52952952952953,
+    "confusion": [
+      [
+        30616,
+        11753
+      ],
+      [
+        1895,
+        5686
+      ]
+    ]
+  },
+  "input_dim": 34,
+  "best_epoch": 14,
+  "epochs_run": 19,
+  "positive_weight": 1.0
+}

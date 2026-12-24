@@ -1,0 +1,45 @@
+{
+  "id": "hgb_d6_balanced",
+  "family": "hgb",
+  "depth": 6,
+  "balanced": true,
+  "extended": false,
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "EXERANY2",
+    "SMOKE100",
+    "CVDINFR4",
+    "CVDCRHD4",
+    "CVDSTRK3"
+  ],
+  "threshold": 0.5397582103369968,
+  "seconds": 4.375347499968484,
+  "validation": {
+    "ap": 0.4190934978481584,
+    "roc_auc": 0.8130876223428931,
+    "brier": 0.18113621597494153,
+    "accuracy": 0.7296296296296296,
+    "recall": 0.7500329771797916,
+    "precision": 0.32874653098982426,
+    "specificity": 0.7259788996672095,
+    "flag_rate": 0.3462662662662663,
+    "false_alarms_per_100": 23.243243243243242,
+    "confusion": [
+      [
+        30759,
+        11610
+      ],
+      [
+        1895,
+        5686
+      ]
+    ]
+  },
+  "young_positive": 554,
+  "young_recall": 0.2815884476534296
+}

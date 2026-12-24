@@ -1,0 +1,22 @@
+{
+  "target": "DIQ010=1 OR LBXGH>=6.5, among adults with both assays and valid DIQ010",
+  "excluded_inputs": [
+    "LBXGH",
+    "DIQ010",
+    "DIQ050",
+    "DIQ070",
+    "SEQN",
+    "survey weights"
+  ],
+  "training_threshold_recall": 0.85,
+  "threshold_reason": "fixed safety margin before validation/test results",
+  "development_cycle": "2017-March2020",
+  "temporal_test_cycle": "2021-2023",
+  "seed": 2025,
+  "train_rows": 3052,
+  "validation_rows": 1071,
+  "temporal_test_rows": 3302,
+  "pregnancy": "Exclude reported pregnancy; missing pregnancy retained",
+  "sampling": "fasting-weight-positive participants, unweighted predictive metrics",
+  "new_target_and_inputs": "Different cohort and assay-supported target from BRFSS benchmark"
+}

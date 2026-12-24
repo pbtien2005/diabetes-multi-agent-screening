@@ -1,0 +1,8 @@
+{
+  "start": "clinical12",
+  "model": "HGB 200 rounds, 31 leaves, project class/age weights",
+  "folds": "3 folds inside train, stratified by label",
+  "add": "the variable with the largest mean AP gain, one at a time",
+  "stop_when_best_gain_below": 0.0005,
+  "max_inputs": 20
+}

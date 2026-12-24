@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "candidate_registry": {
+    "schema_version": 1,
+    "model_id": "clinical12_nested_v1_selected",
+    "artifact_directory": "nested_v1/selected"
+  },
+  "active_registry": {
+    "schema_version": 1,
+    "model_id": "clinical12_nested_v1_selected",
+    "artifact_directory": "nested_v1/selected"
+  },
+  "activated_this_invocation": true
+}

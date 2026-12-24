@@ -1,0 +1,14 @@
+{
+  "script_sha256": "52755c2e8f01311704a92692da389c2c0eb8f0150124a613772b0f6a0f961abd",
+  "data_hashes": {
+    "train": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "validation": "4a5a05f1edc483418cba5c4663cb24511d93034cf185175d38bed68b8b05c223",
+    "test": "4b32572c4b8c8d8cd9e5bfe6cb2976e8d187d06b8747a276ce2e56758e0f56e4"
+  },
+  "model_hashes": {
+    "full22": "06bcdecb475057ce9631e02e59c77d942129d25a4a624435b7df4964a6e38bf1",
+    "top15": "a0f27ce3930b2712e2638ee92b1272792f5545d90f93bebb4823da5d4befa6c7"
+  },
+  "seed": 2025,
+  "control_method": "Fixed full22 HGB settings; stratified year/state/label subsampling; development validation only."
+}

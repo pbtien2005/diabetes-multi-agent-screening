@@ -1,0 +1,1915 @@
+{
+  "annotation_status": "relocked_regression_not_a_fresh_frozen_set",
+  "corpus_hashes": {
+    "chunks.json": "55adacf3cb584b9d9ed3158c6d8f24320eae90335bb09358ebb24a6cc3590940",
+    "documents.json": "2e3f1f9ee1989134760dd23ffd0a939fde9b12099364f39bd323fba961e9f1a9",
+    "graph.json": "c26933a70735723bbb714350b3e48e7004eb07ec9cb88a3085c7cb25acc49e00",
+    "vectors.npy": "8a500030bbd81d525a35f08539c0e1defda7164bd35bc07b8de7bc2977d7992d"
+  },
+  "gemini": null,
+  "implementation_hashes": {
+    "experiments/evaluate_rag_v2.py": "a27c767fc938b06f342115b372bbfbc3a0a4bb174e59ae89b12b2100d2b7da1f",
+    "src/agents/contracts.py": "67752db1a1d9317c2e7442017bd1516ec4163dbbaf276782d686831f21adbac9",
+    "src/agents/workflow.py": "85099664020cf929796d6f73034ad36ac9ca3a70d6c089d354a9b20516783c43",
+    "src/llm/gemini.py": "3c49cd61340873d0a16ad272db71e1f6a27e8cb1bbc5426a9cbe85994bc2a7f9",
+    "src/retrieval/embedding.py": "a594f16b3d84549953c15ecaa6d7e63ff5416f7d142f1cd29938febff845ab99",
+    "src/retrieval/retrieval_v2.py": "6869885d5caa4ef82be76da8caf16803c41d7f1166cc88c4d17c5f5ddb72586c",
+    "src/service.py": "27d60f0401cf8b9776fbae92fe6d9de581e3eaa2ef1b12cf8ae92ed493427d4f"
+  },
+  "live_pause_seconds": 0,
+  "requested_case_ids": [
+    "ind-011",
+    "ind-012",
+    "ind-013",
+    "ind-014",
+    "ind-015",
+    "ind-016",
+    "ind-017",
+    "ind-018",
+    "ind-019",
+    "ind-020",
+    "ind-021",
+    "ind-022",
+    "ind-023",
+    "ind-024",
+    "ind-025",
+    "ind-026",
+    "ind-027",
+    "ind-028",
+    "ind-029",
+    "ind-030"
+  ],
+  "requested_cases": 20,
+  "requested_modes": [
+    "vector",
+    "hybrid",
+    "hybrid_kg"
+  ],
+  "rerank_limit": null,
+  "reranker_precision": null,
+  "retrieval_conversation_scope": "Resolved questions for retrieval-only. Live invokes actual follow-up routing.",
+  "retrieval_gates": {
+    "hybrid_kg": {
+      "best_multihop_baseline": "hybrid",
+      "best_single_baseline": null,
+      "candidate_coverage": {
+        "minimum": 0.95,
+        "passed": true,
+        "value": 1.0
+      },
+      "context_coverage": {
+        "minimum": 0.9,
+        "passed": false,
+        "value": 0.35
+      },
+      "multihop_uplift": {
+        "minimum": 0.05,
+        "passed": false,
+        "value": 0.0
+      },
+      "single_change": {
+        "minimum": -0.02,
+        "passed": null,
+        "value": null
+      }
+    }
+  },
+  "split": "frozen",
+  "split_cases": 20,
+  "status": "complete",
+  "stop_after_transport_errors": 0,
+  "strategies": {
+    "hybrid": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_kidney:1313:c833bbdd5d8f0fd3",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-011",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.14742459999979474
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_type1:7902:d0b733f9f5f3edb0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-012",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09830309999961173
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10125189999962458
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_heart:5771:87db2753bfad3854"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09666280000055849
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_heart:2078:f1925594dd127a88"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-015",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường liên quan đến bệnh tim và đột quỵ như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10121120000076189
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:4193:0c56a05f55dc8c3e",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-016",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường có thể gây những vấn đề nào ở mắt?",
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.13203079999948386
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:2651:472611a52ba70ea1",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.2353633999991871
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?",
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.042644699999073055
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:2651:472611a52ba70ea1",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-019",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04396420000011858
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:5127:d7ee51387f8cd3e3",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_management:15755:f1f282b592d7cd79"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-020",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.193018399999346
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:116:a32592c1890f3daf",
+            "niddk_neuropathy:1724:7a68a4f70fb9f75d",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_complications:624:e35f298bd76eacbf"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh thần kinh do đái tháo đường là gì?",
+            "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11661549999917042
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_foot:639:cf40f9f85eb76e05"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09422520000043733
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_foot:639:cf40f9f85eb76e05"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-023",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.034779100000378094
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-024",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?",
+            "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08551400000033027
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:6757:620012f70be1e83c",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-025",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?",
+            "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12895240000034391
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:8685:2834bc910feb304a",
+            "niddk_type1:566:bc372fae18d7044c",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type1:8870:3859bdaf6e03a6a4",
+            "niddk_overview:879:9de7f6c1dfe3385a",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_diabetes:2562:29bb55bf4f4c6fa8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-026",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.054650199999741744
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "niddk_type1:8685:2834bc910feb304a",
+            "niddk_type1:9240:20e13dd95aebafe8",
+            "niddk_kidney:2446:fb495854a91334aa"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-027",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11250899999868125
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_prediabetes:204:1f6ff9252bead31e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_overview:1209:c9c0d5da0fed8961",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f",
+            "who_diabetes:2909:6957fc97566f892f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-028",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Kháng insulin và di truyền liên quan thế nào đến đái tháo đường type2?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09131319999869447
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:8125:baf838d46af35e06",
+            "niddk_management:14997:c3a45ae1735695a8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-029",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Có những cách nào để kiểm tra đường huyết tại nhà?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04740700000002107
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_hypoglycemia:9915:0f63e6c75a9248e5",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:9122:b9c1db0bfbabd633"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-030",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những nguyên nhân nào có thể gây hạ đường huyết khi có đái tháo đường?",
+            "Hạ đường huyết có thể gây các triệu chứng nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03951760000018112
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.09748295000008511,
+          "retrieval_p95_seconds": 0.19513564999933808
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.09748295000008511,
+          "retrieval_p95_seconds": 0.19513564999933808
+        },
+        "single": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    },
+    "hybrid_kg": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_kidney:1313:c833bbdd5d8f0fd3",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-011",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.15057080000042333
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-012",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12655950000043958
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11809689999972761
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_heart:5771:87db2753bfad3854"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10910909999984142
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:85:41a0bac8acbf84de",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-015",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường liên quan đến bệnh tim và đột quỵ như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.15616120000049705
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:4193:0c56a05f55dc8c3e",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-016",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường có thể gây những vấn đề nào ở mắt?",
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10787990000062564
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:2651:472611a52ba70ea1",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.1003156000006129
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?",
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.05271150000044145
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:2651:472611a52ba70ea1",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-019",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.045987999999852036
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:5127:d7ee51387f8cd3e3",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_management:15755:f1f282b592d7cd79"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-020",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.15454180000051565
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:116:a32592c1890f3daf",
+            "niddk_neuropathy:1724:7a68a4f70fb9f75d",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_neuropathy:933:9f26f380fa558f19"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh thần kinh do đái tháo đường là gì?",
+            "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12223420000009355
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_foot:639:cf40f9f85eb76e05"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10818719999952009
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_foot:639:cf40f9f85eb76e05"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-023",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03152650000083668
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_foot:289:320a9e24add58850"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-024",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?",
+            "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10847049999938463
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:6757:620012f70be1e83c",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-025",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?",
+            "Vì sao người có đái tháo đường nên mang giày và tất để bảo vệ chân?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12039179999919725
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:566:bc372fae18d7044c",
+            "niddk_overview:879:9de7f6c1dfe3385a",
+            "niddk_type1:8685:2834bc910feb304a",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type1:8870:3859bdaf6e03a6a4",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_diabetes:2562:29bb55bf4f4c6fa8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "ind-026",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.05937850000009348
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "niddk_type1:8685:2834bc910feb304a",
+            "niddk_type1:9240:20e13dd95aebafe8",
+            "niddk_kidney:2446:fb495854a91334aa"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-027",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11877559999993537
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_prediabetes:204:1f6ff9252bead31e",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_overview:1209:c9c0d5da0fed8961",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f",
+            "who_diabetes:2909:6957fc97566f892f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-028",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Kháng insulin và di truyền liên quan thế nào đến đái tháo đường type2?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09774210000068706
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:8125:baf838d46af35e06",
+            "niddk_management:14997:c3a45ae1735695a8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-029",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Có những cách nào để kiểm tra đường huyết tại nhà?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.049250200001552
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_hypoglycemia:9915:0f63e6c75a9248e5",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_type1:3967:12848f029ca1f783",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:9122:b9c1db0bfbabd633"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-030",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những nguyên nhân nào có thể gây hạ đường huyết khi có đái tháo đường?",
+            "Hạ đường huyết có thể gây các triệu chứng nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04091619999962859
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.10832884999945236,
+          "retrieval_p95_seconds": 0.15462277000051472
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.10832884999945236,
+          "retrieval_p95_seconds": 0.15462277000051472
+        },
+        "single": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    },
+    "vector": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:2446:fb495854a91334aa",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_management:10762:1a6e07cda7fa90c8",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-011",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10471820000020671
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_type1:7902:d0b733f9f5f3edb0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-012",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bác sĩ sử dụng những xét nghiệm nào để kiểm tra tổn thương thận do đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10469899999952759
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:474:bdccb29f08faa675",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07796410000082687
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:5771:87db2753bfad3854",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_heart:2078:f1925594dd127a88"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07574559999920893
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_kidney:210:388af6972e62cfa4",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_type1:2923:73dc504f23f41a7b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-015",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường liên quan đến bệnh tim và đột quỵ như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0743001999999251
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3827:f6cc97ef53a9c554",
+            "niddk_eye:4193:0c56a05f55dc8c3e",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-016",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đái tháo đường có thể gây những vấn đề nào ở mắt?",
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0724819999995816
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:2651:472611a52ba70ea1",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11446729999988747
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_type1:17188:95545b2aa255379a"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh mắt do đái tháo đường có thể không có triệu chứng ở giai đoạn đầu không?",
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.04583420000017213
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_eye:2651:472611a52ba70ea1",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:553:62411bf245de2014",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_neuropathy:2127:959cb400ccbd27e0",
+            "niddk_complications:1330:87efc3428e6a8504"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-019",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.032120100000611274
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_eye:1512:183ce3294123cae6",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_eye:5127:d7ee51387f8cd3e3",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_neuropathy:2127:959cb400ccbd27e0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-020",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những biện pháp nào giúp bảo vệ mắt khi có đái tháo đường?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0805940999998711
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_foot:639:cf40f9f85eb76e05",
+            "niddk_neuropathy:116:a32592c1890f3daf",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_neuropathy:1724:7a68a4f70fb9f75d",
+            "niddk_neuropathy:2127:959cb400ccbd27e0",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Bệnh thần kinh do đái tháo đường là gì?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07397290000153589
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_neuropathy:116:a32592c1890f3daf",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_eye:2651:472611a52ba70ea1"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07836560000032478
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-023",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.029010100000959937
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_foot:5394:7b3e022591a35c77",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_eye:3424:febaf852854864cc",
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-024",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh do đái tháo đường ảnh hưởng đến cảm giác ở bàn chân như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08704169999873557
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_foot:5394:7b3e022591a35c77",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_foot:6757:620012f70be1e83c",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-025",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cần quan sát những bất thường nào khi kiểm tra bàn chân hằng ngày?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.11276059999909194
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:8685:2834bc910feb304a",
+            "niddk_type1:566:bc372fae18d7044c",
+            "niddk_type1:8870:3859bdaf6e03a6a4",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_overview:879:9de7f6c1dfe3385a",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "who_diabetes:2562:29bb55bf4f4c6fa8",
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-026",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.026682699999582837
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_tests:7901:e196ec36f04506c3",
+            "niddk_type1:8567:9d94d26b38d3f357",
+            "niddk_type1:8685:2834bc910feb304a",
+            "niddk_type1:9240:20e13dd95aebafe8",
+            "niddk_tests:1351:5fe60bb21ac539c8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-027",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Cơ chế tự miễn liên quan đến đái tháo đường type1 như thế nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08145209999929648
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_risk:2150:97e20f8da6ef2480",
+            "niddk_overview:1209:c9c0d5da0fed8961",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-028",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Kháng insulin và di truyền liên quan thế nào đến đái tháo đường type2?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08871209999961138
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:637:80856cf7bae545f5",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:8125:baf838d46af35e06",
+            "niddk_management:8004:630ebeb45949ab23",
+            "niddk_type1:12061:17e6e079e6bd2053"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-029",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Thiết bị theo dõi đường huyết liên tục hoạt động như thế nào?",
+            "Có những cách nào để kiểm tra đường huyết tại nhà?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03205089999937627
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_hypoglycemia:9915:0f63e6c75a9248e5",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "niddk_type1:3967:12848f029ca1f783",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "who_vi_diabetes:1461:3d58c61a58f3e974"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "ind-030",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Những nguyên nhân nào có thể gây hạ đường huyết khi có đái tháo đường?",
+            "Hạ đường huyết có thể gây các triệu chứng nào?"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.03963789999943401
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 6,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.0768548500000179,
+          "retrieval_p95_seconds": 0.11284593499913172
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 20,
+          "candidate_complete": 20,
+          "cases": 20,
+          "context_complete": 6,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.0768548500000179,
+          "retrieval_p95_seconds": 0.11284593499913172
+        },
+        "single": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    }
+  },
+  "suite_hash": "897cdbcf2e71c62e576a539cfc5e33100b4e07be46860fd64c1065393e04fc81",
+  "version": "v2-clean"
+}

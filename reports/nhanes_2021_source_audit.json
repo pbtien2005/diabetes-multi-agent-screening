@@ -1,0 +1,39 @@
+{
+  "total": 11933,
+  "adults_without_reported_pregnancy": 8112,
+  "adult_hba1c": 5965,
+  "adult_hba1c_and_fasting_glucose": 3303,
+  "adult_diq_counts": {
+    "2.0": 6762,
+    "1.0": 1073,
+    "3.0": 272,
+    "NaN": 3,
+    "9.0": 2
+  },
+  "adult_missing_per_feature": {
+    "SEQN": 0.0,
+    "RIDAGEYR": 0.0,
+    "RIAGENDR": 0.0,
+    "RIDEXPRG": 0.8197731755424064,
+    "WTMEC2YR": 0.0,
+    "SDMVPSU": 0.0,
+    "SDMVSTRA": 0.0,
+    "BMXBMI": 0.23643984220907296,
+    "BMXWAIST": 0.2624506903353057,
+    "BPXOSY1": 0.25,
+    "BPXOSY2": 0.2508629191321499,
+    "BPXOSY3": 0.2527120315581854,
+    "BPXODI1": 0.25,
+    "BPXODI2": 0.2508629191321499,
+    "BPXODI3": 0.2527120315581854,
+    "LBXGH": 0.2646696252465483,
+    "LBXGLU": 0.5925788954635108,
+    "WTSAF2YR": 0.5643491124260355,
+    "DIQ010": 0.0003698224852071006,
+    "DIQ050": 0.8677268244575936,
+    "DIQ070": 0.72534516765286,
+    "LBXTC": 0.29967948717948717,
+    "LBDHDD": 0.29967948717948717
+  },
+  "note": "One cycle, one-to-one NHANES SEQN joins. Pregnancy missing retained pending protocol."
+}

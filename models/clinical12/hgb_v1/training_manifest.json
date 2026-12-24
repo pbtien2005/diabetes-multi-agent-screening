@@ -1,0 +1,40 @@
+{
+  "schema_version": "clinical12.v1",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "seed": 2025,
+  "code_hashes": {
+    "experiments\\train_clinical12.py": "215a08d6fc5986510a9c352f88b3e73668ef4b8aecd2e17cba58e07725427dfc",
+    "src\\data\\profile.py": "9d1d9541019f45517a70551b184423e8ad3bbea932fd44f6349f5c239d84c5b8",
+    "src\\data\\protocol.py": "0ab574d0271d58cc14cd77b712d5fe15db6c0a88c6f080d00ad33acf5be9a808",
+    "src\\prediction\\training.py": "8e1dcdff53f2e15d61c5928c68da6bd238bdd56670b73ac77db2351ccebebebd"
+  },
+  "data_hashes": {
+    "train": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "validation": "4a5a05f1edc483418cba5c4663cb24511d93034cf185175d38bed68b8b05c223"
+  },
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2"
+  },
+  "python": "3.13.5",
+  "folds": 3,
+  "calibration_year": 2025,
+  "min_oof_recall": 0.8,
+  "positive_young_weight": 1.5,
+  "role": "Provisional vertical-slice model; nested model-family selection is pending."
+}

@@ -1,0 +1,131 @@
+{
+  "artifacts": {
+    "selected": {
+      "model_id": "clinical12_nested_v1_selected",
+      "artifact_directory": "selected",
+      "candidate": {
+        "id": "catboost_d6",
+        "family": "catboost",
+        "depth": 6
+      },
+      "threshold": 0.5150067156527389,
+      "bundle_sha256": "52f410f0218028beccea9e8988ce0f4d505bcb6a95d6cedd377a2ca2f2dd4c2f"
+    },
+    "deep_learning": {
+      "model_id": "clinical12_nested_v1_deep_learning",
+      "artifact_directory": "deep_learning",
+      "candidate": {
+        "id": "mlp_128_64",
+        "family": "mlp",
+        "hidden": [
+          128,
+          64
+        ]
+      },
+      "threshold": 0.5186514854431152,
+      "bundle_sha256": "78f2b9fac42919ecf913f57a3ef1f24d79646585a21c6f659b535df407313f91"
+    }
+  },
+  "calibration_rows": 252368,
+  "calibration_years": [
+    2025
+  ],
+  "inner_selection": [
+    {
+      "config": {
+        "id": "lr_c0.1",
+        "family": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.4840569579812966,
+      "precision": 0.2978403011690113,
+      "recall": 0.8001064537591484,
+      "ap": 0.4037922365529644
+    },
+    {
+      "config": {
+        "id": "lr_c1",
+        "family": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.4841744579873651,
+      "precision": 0.29789616592839235,
+      "recall": 0.8000266134397871,
+      "ap": 0.4037975959279801
+    },
+    {
+      "config": {
+        "id": "hgb_l31",
+        "family": "hgb",
+        "leaves": 31
+      },
+      "threshold": 0.513936893125687,
+      "precision": 0.30284470948505116,
+      "recall": 0.8001064537591484,
+      "ap": 0.41959094793369067
+    },
+    {
+      "config": {
+        "id": "hgb_l63",
+        "family": "hgb",
+        "leaves": 63
+      },
+      "threshold": 0.5133323997416237,
+      "precision": 0.3026285323105111,
+      "recall": 0.8000266134397871,
+      "ap": 0.4196624601129964
+    },
+    {
+      "config": {
+        "id": "catboost_d4",
+        "family": "catboost",
+        "depth": 4
+      },
+      "threshold": 0.5116140302951568,
+      "precision": 0.3031910601904147,
+      "recall": 0.8000532268795741,
+      "ap": 0.42058408774976513
+    },
+    {
+      "config": {
+        "id": "catboost_d6",
+        "family": "catboost",
+        "depth": 6
+      },
+      "threshold": 0.5150067156527389,
+      "precision": 0.30371612746781984,
+      "recall": 0.8,
+      "ap": 0.421449510147225
+    },
+    {
+      "config": {
+        "id": "mlp_64_32",
+        "family": "mlp",
+        "hidden": [
+          64,
+          32
+        ]
+      },
+      "threshold": 0.5174360871315002,
+      "precision": 0.30218647901482787,
+      "recall": 0.8,
+      "ap": 0.4186956137099094
+    },
+    {
+      "config": {
+        "id": "mlp_128_64",
+        "family": "mlp",
+        "hidden": [
+          128,
+          64
+        ]
+      },
+      "threshold": 0.5186514854431152,
+      "precision": 0.30256363801068936,
+      "recall": 0.8,
+      "ap": 0.4187427975052267
+    }
+  ],
+  "external_holdouts_read": false,
+  "deployment_registry_updated": false
+}

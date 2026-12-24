@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "engine": "Chrome headless via Playwright",
+  "synthetic_inputs_only": true,
+  "gemini_live_evaluation": "not_asserted_by_this_test",
+  "assessment_browser_seconds": 22.790174599998863,
+  "kg_explorer": true,
+  "corpus_version": "v2-initial",
+  "numeric_unchanged": true,
+  "source_text_matches_snapshot": true,
+  "actual_backend": "local",
+  "assessment_status": "complete",
+  "llm_calls": 3,
+  "qa_answerable": true,
+  "gemini_assessment_success": true,
+  "qa_out_of_scope_abstained": true,
+  "browser_errors": [],
+  "qa_frozen_score_explanation": true,
+  "qa_explicit_secret_refused": true,
+  "print_pdf": "assessment.pdf",
+  "screenshots": [
+    "01_form.png",
+    "02_report.png",
+    "03_graph.png",
+    "04_qa.png"
+  ]
+}

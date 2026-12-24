@@ -1,0 +1,73 @@
+{
+  "code_sha256": "d809da94d43f7bee46fd645e7e9f2eca2870c347da45a616133d03f597144fcf",
+  "schema_sha256": "599e861124d678c9222b1c2e562dba2c1773e32acd353ae8873aaa5a265fcf2d",
+  "raw_hashes": {
+    "2021": "e8a6e290cdcb6bff82d8f37dff6c3f3e435d428191eb529a716cf9f5316aa621",
+    "2023": "d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43",
+    "2025": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98"
+  },
+  "states": {
+    "validation": [
+      1,
+      4,
+      16,
+      21,
+      25,
+      27,
+      47
+    ],
+    "train": [
+      2,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26,
+      29,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      41,
+      42,
+      45,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      66,
+      72
+    ],
+    "test": [
+      8,
+      30,
+      31,
+      36,
+      40,
+      44,
+      46
+    ]
+  },
+  "permutation_repeats": 5,
+  "threshold_train_oof_recall": 0.8,
+  "folds": 3,
+  "young_positive_weight": 1.5,
+  "selection_rule": "smallest subset with AP loss <=0.005, precision loss <=0.005, youth recall loss <=0.02 and recall>=0.8 on pooled validation and all-state minimum AP loss >=-0.01; otherwise full22",
+  "test_role": "2025 previously examined benchmark; final metrics only after selection"
+}

@@ -1,0 +1,27 @@
+{
+  "backend_failure": {
+    "status": "insufficient_evidence",
+    "knowledge_status": "failed",
+    "answer": "Chưa có bằng chứng truy xuất phù hợp để trả lời câu hỏi."
+  },
+  "no_hits": {
+    "status": "insufficient_evidence",
+    "knowledge_status": "insufficient_evidence",
+    "answer": "Chưa có bằng chứng truy xuất phù hợp để trả lời câu hỏi."
+  },
+  "local_same_evidence_same_simulated_verdict": {
+    "status": "partial",
+    "semantic": "supported"
+  },
+  "neo4j_same_evidence_same_simulated_verdict": {
+    "status": "complete",
+    "semantic": "supported"
+  },
+  "deterministic_numeric_guard_wrong_unit_errors": [],
+  "followup_assessment_context": {
+    "status": true,
+    "answer": true,
+    "evidence": true,
+    "claims": true
+  }
+}

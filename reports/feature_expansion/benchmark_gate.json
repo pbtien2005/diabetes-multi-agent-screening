@@ -1,0 +1,8 @@
+{
+  "candidate": "history27",
+  "joint_80_40_passed_on_validation": false,
+  "recall": 0.8084685397704788,
+  "precision": 0.31921875,
+  "precision_gap_pp": 8.078125000000004,
+  "independent_final_evaluation": "pending"
+}

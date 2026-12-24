@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scenario": "actual Docker Neo4j stop and recovery",
+  "before_evidence": 8,
+  "outage_evidence": 0,
+  "recovered_evidence": 8,
+  "outage_status": "partial",
+  "prediction_unchanged": true,
+  "recovered_without_api_restart": true,
+  "outage_request_seconds": 4.030153500032611
+}

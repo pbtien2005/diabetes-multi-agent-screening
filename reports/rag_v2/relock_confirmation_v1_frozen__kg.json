@@ -1,0 +1,1621 @@
+{
+  "annotation_status": "relocked_regression_not_a_fresh_frozen_set",
+  "corpus_hashes": {
+    "chunks.json": "55adacf3cb584b9d9ed3158c6d8f24320eae90335bb09358ebb24a6cc3590940",
+    "documents.json": "2e3f1f9ee1989134760dd23ffd0a939fde9b12099364f39bd323fba961e9f1a9",
+    "graph.json": "42c4dd2f6c6f313ecb56bd38e9d610e70c311fec15c9354fd8c800f551c85278",
+    "vectors.npy": "8a500030bbd81d525a35f08539c0e1defda7164bd35bc07b8de7bc2977d7992d"
+  },
+  "gemini": null,
+  "implementation_hashes": {
+    "experiments/evaluate_rag_v2.py": "a27c767fc938b06f342115b372bbfbc3a0a4bb174e59ae89b12b2100d2b7da1f",
+    "src/agents/contracts.py": "67752db1a1d9317c2e7442017bd1516ec4163dbbaf276782d686831f21adbac9",
+    "src/agents/workflow.py": "85099664020cf929796d6f73034ad36ac9ca3a70d6c089d354a9b20516783c43",
+    "src/llm/gemini.py": "3c49cd61340873d0a16ad272db71e1f6a27e8cb1bbc5426a9cbe85994bc2a7f9",
+    "src/retrieval/embedding.py": "a594f16b3d84549953c15ecaa6d7e63ff5416f7d142f1cd29938febff845ab99",
+    "src/retrieval/retrieval_v2.py": "6869885d5caa4ef82be76da8caf16803c41d7f1166cc88c4d17c5f5ddb72586c",
+    "src/service.py": "27d60f0401cf8b9776fbae92fe6d9de581e3eaa2ef1b12cf8ae92ed493427d4f"
+  },
+  "live_pause_seconds": 0,
+  "requested_case_ids": [
+    "conf-009",
+    "conf-010",
+    "conf-011",
+    "conf-012",
+    "conf-013",
+    "conf-014",
+    "conf-015",
+    "conf-016",
+    "conf-017",
+    "conf-018",
+    "conf-019",
+    "conf-020",
+    "conf-021",
+    "conf-022",
+    "conf-023",
+    "conf-024"
+  ],
+  "requested_cases": 16,
+  "requested_modes": [
+    "vector",
+    "hybrid",
+    "hybrid_kg"
+  ],
+  "rerank_limit": null,
+  "reranker_precision": null,
+  "retrieval_conversation_scope": "Resolved questions for retrieval-only. Live invokes actual follow-up routing.",
+  "retrieval_gates": {
+    "hybrid_kg": {
+      "best_multihop_baseline": "vector",
+      "best_single_baseline": "vector",
+      "candidate_coverage": {
+        "minimum": 0.95,
+        "passed": true,
+        "value": 1.0
+      },
+      "context_coverage": {
+        "minimum": 0.9,
+        "passed": false,
+        "value": 0.375
+      },
+      "multihop_uplift": {
+        "minimum": 0.05,
+        "passed": false,
+        "value": 0.0
+      },
+      "single_change": {
+        "minimum": -0.02,
+        "passed": false,
+        "value": -0.125
+      }
+    }
+  },
+  "split": "frozen",
+  "split_cases": 16,
+  "status": "complete",
+  "stop_after_transport_errors": 0,
+  "strategies": {
+    "hybrid": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:1762:ee6e16cd4316e414",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_heart:5014:eadae7bfc002522f",
+            "niddk_diet_activity:13080:66e42e1c1083714b",
+            "niddk_management:2291:5466cd3aa413434b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-009",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đường huyết cao làm tổn thương mạch và thần kinh kiểm soát tim"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.25667579999935697
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_heart:5771:87db2753bfad3854",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-010",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.29339149999941583
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:10393:d221a5f4a94816bd",
+            "who_hearts_d_pdf:0:dc918db58d4b42f3",
+            "niddk_heart:5014:eadae7bfc002522f",
+            "niddk_management:1524:790b9553161e6ade",
+            "niddk_heart:2402:4300a695f580dbc3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-011",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.25580860000081884
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_heart:6122:3ca7ef696914fc75",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-012",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09092779999991762
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.30801139999857696
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:11545:c25570a8b24d066b",
+            "niddk_eye:6732:9dab90978468f38e",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_foot:6757:620012f70be1e83c",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Kiểm tra vật lạ bên trong giày trước khi mang"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08695729999999458
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_foot:289:320a9e24add58850",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-015",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09050120000028983
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_foot:3358:38e22493d007ef2e",
+            "niddk_foot:8840:7cbb41cb8c4cd2cb",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "niddk_foot:289:320a9e24add58850"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-016",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09651329999906011
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_dental:472:8f8c8b5b67c3d338",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Nước bọt giúp rửa vụn thức ăn và bảo vệ răng",
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.2837259999996604
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_dental:2910:617ace48554a846b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.24310540000078618
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_dental:5486:5d3d7ecfbb818f5b",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-019",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12144850000004226
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-020",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0826268999990134
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_hypoglycemia:5375:2d7d45fbd2682135",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "CGM ước tính và ghi đường huyết định kỳ qua thời gian"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09651230000054056
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:637:80856cf7bae545f5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_management:14997:c3a45ae1735695a8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Hạ đường huyết có thể không có dấu hiệu báo sớm",
+            "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09771879999971134
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-023",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Có thể cần đối chiếu máy đo chích đầu ngón tay nếu nghi độ chính xác"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.12494530000003579
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_hypoglycemia:8020:943a603f3d995d4f",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-024",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tài liệu mô tả kiểm tra lại sau 15 phút"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.16133150000132446
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 16,
+          "candidate_complete": 16,
+          "cases": 16,
+          "context_complete": 6,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.12319690000003902,
+          "retrieval_p95_seconds": 0.2970464749992061
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 2,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.24989060000007157,
+          "retrieval_p95_seconds": 0.30289443499887053
+        },
+        "single": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 4,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.10898089999955118,
+          "retrieval_p95_seconds": 0.22274161500099576
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    },
+    "hybrid_kg": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410",
+            "niddk_prediabetes:1913:aaadc53564652cdb",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:1762:ee6e16cd4316e414",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_heart:5014:eadae7bfc002522f"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-009",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đường huyết cao làm tổn thương mạch và thần kinh kiểm soát tim"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.2995886000007886
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_heart:5771:87db2753bfad3854",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-010",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.2359794999993028
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_heart:5014:eadae7bfc002522f",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:5195:7d9a763c0f233055",
+            "niddk_heart:10393:d221a5f4a94816bd",
+            "who_hearts_d_pdf:0:dc918db58d4b42f3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-011",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.276693100000557
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_heart:6122:3ca7ef696914fc75",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-012",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07887280000068131
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_neuropathy:1724:7a68a4f70fb9f75d"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.23920429999998305
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:11545:c25570a8b24d066b",
+            "niddk_eye:6732:9dab90978468f38e",
+            "niddk_foot:6757:620012f70be1e83c",
+            "niddk_foot:289:320a9e24add58850"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Kiểm tra vật lạ bên trong giày trước khi mang"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08915879999949539
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_foot:289:320a9e24add58850",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-015",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10031530000014754
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_foot:3358:38e22493d007ef2e",
+            "niddk_foot:8840:7cbb41cb8c4cd2cb",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "niddk_foot:289:320a9e24add58850"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-016",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07002319999992324
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_dental:472:8f8c8b5b67c3d338",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Nước bọt giúp rửa vụn thức ăn và bảo vệ răng",
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.3436028999985865
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_dental:2910:617ace48554a846b",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_type2:3754:e1f531f1ffb59ac9"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.34168490000047314
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_dental:5486:5d3d7ecfbb818f5b",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-019",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08074219999980414
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1895:bf521791e18643a7",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-020",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08138299999882292
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:1947:84769847a8683377",
+            "niddk_hypoglycemia:5375:2d7d45fbd2682135",
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "CGM ước tính và ghi đường huyết định kỳ qua thời gian"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.1018246999992698
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:1947:84769847a8683377",
+            "niddk_hypoglycemia:5375:2d7d45fbd2682135",
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:637:80856cf7bae545f5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:6544:a2f9067fa7b229f4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "conf-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Hạ đường huyết có thể không có dấu hiệu báo sớm",
+            "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.13060020000011718
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-023",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Có thể cần đối chiếu máy đo chích đầu ngón tay nếu nghi độ chính xác"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.08847719999903347
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_hypoglycemia:8020:943a603f3d995d4f",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-024",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tài liệu mô tả kiểm tra lại sau 15 phút"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09304150000025402
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 16,
+          "candidate_complete": 16,
+          "cases": 16,
+          "context_complete": 6,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.10106999999970867,
+          "retrieval_p95_seconds": 0.3421644000000015
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 2,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.23759189999964292,
+          "retrieval_p95_seconds": 0.34293159999924683
+        },
+        "single": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 4,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.0849300999989282,
+          "retrieval_p95_seconds": 0.2149608700004136
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    },
+    "vector": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:531:d6962fe38f525790",
+            "niddk_heart:1762:ee6e16cd4316e414",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_diet_activity:13080:66e42e1c1083714b"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-009",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Đường huyết cao làm tổn thương mạch và thần kinh kiểm soát tim"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.17963799999961338
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_heart:5771:87db2753bfad3854",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2078:f1925594dd127a88",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-010",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.14839080000092508
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_management:842:5a5a3a25bdaa8bc0",
+            "niddk_heart:10393:d221a5f4a94816bd",
+            "niddk_heart:5014:eadae7bfc002522f",
+            "niddk_management:1524:790b9553161e6ade",
+            "who_hearts_d_pdf:0:dc918db58d4b42f3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-011",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.18810489999850688
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_heart:6122:3ca7ef696914fc75",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_complications:96:a89b7f9607e999c8",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-012",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07139490000008664
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_diet_activity:10990:06c920e8c77800a0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-013",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.17985140000018873
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:11545:c25570a8b24d066b",
+            "niddk_eye:6732:9dab90978468f38e",
+            "niddk_foot:6757:620012f70be1e83c",
+            "niddk_foot:2253:828618b2a7da7405",
+            "niddk_neuropathy:2127:959cb400ccbd27e0",
+            "niddk_complications:1330:87efc3428e6a8504"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-014",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Tổn thương thần kinh có thể làm mất cảm giác ở bàn chân",
+            "Kiểm tra vật lạ bên trong giày trước khi mang"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.06290420000004815
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_foot:8309:b9310aa328d57d61",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_foot:2253:828618b2a7da7405",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_foot:289:320a9e24add58850",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-015",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.06075799999962328
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "niddk_foot:3358:38e22493d007ef2e",
+            "niddk_complications:1074:f5194a4c4b2652be",
+            "niddk_diet_activity:10990:06c920e8c77800a0",
+            "niddk_foot:8840:7cbb41cb8c4cd2cb",
+            "niddk_foot:7588:695c9ac713ccc154"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-016",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Giảm tưới máu làm vết thương hoặc nhiễm trùng khó lành"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.06424440000046161
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_dental:472:8f8c8b5b67c3d338",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-017",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Nước bọt giúp rửa vụn thức ăn và bảo vệ răng",
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.23052999999890744
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:2910:617ace48554a846b",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_symptoms:11728:888567c238a07aef",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-018",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.21702689999983704
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_dental:4971:23a18e11976197d4",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1290:2fbca6b77cb7695b",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_management:15755:f1f282b592d7cd79"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-019",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0679522000009456
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_dental:2315:35dd083dcd3b40ec",
+            "niddk_dental:2610:454d92d5a8c6ee79",
+            "niddk_dental:3347:03ca55ff6362ef99",
+            "niddk_complications:1570:9fef77f9e93906e5",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_kidney:210:388af6972e62cfa4"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-020",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Ít nước bọt có thể tăng nguy cơ sâu răng và bệnh nướu"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.10587870000017574
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:8125:baf838d46af35e06",
+            "niddk_hypoglycemia:5375:2d7d45fbd2682135",
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-021",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "CGM ước tính và ghi đường huyết định kỳ qua thời gian"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.09824370000023919
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:637:80856cf7bae545f5",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-022",
+          "kind": "multihop",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Hạ đường huyết có thể không có dấu hiệu báo sớm",
+            "Một số ứng dụng CGM có cảnh báo đường huyết thấp hoặc cao"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.0715860000000248
+        },
+        {
+          "all_candidates": true,
+          "all_context": false,
+          "chunk_ids": [
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_management:6544:a2f9067fa7b229f4",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "niddk_management:8125:baf838d46af35e06"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-023",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [
+            "Có thể cần đối chiếu máy đo chích đầu ngón tay nếu nghi độ chính xác"
+          ],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07018349999998463
+        },
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_tests:3887:6f41f86a54302e25",
+            "niddk_hypoglycemia:6910:69e06e74b6aaf4f0",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_hypoglycemia:8020:943a603f3d995d4f",
+            "niddk_management:9122:b9c1db0bfbabd633",
+            "niddk_tests:5431:570e18873859808d",
+            "niddk_type1:7902:d0b733f9f5f3edb0"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": false,
+          "id": "conf-024",
+          "kind": "single",
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.07114480000018375
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 16,
+          "candidate_complete": 16,
+          "cases": 16,
+          "context_complete": 7,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.08491485000013199,
+          "retrieval_p95_seconds": 0.22040267499960464
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 2,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.16401440000026923,
+          "retrieval_p95_seconds": 0.2258039149992328
+        },
+        "single": {
+          "answerable": 8,
+          "candidate_complete": 8,
+          "cases": 8,
+          "context_complete": 5,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": 0.07066415000008419,
+          "retrieval_p95_seconds": 0.15932572999909095
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    }
+  },
+  "suite_hash": "1278ec065c1c90b1a4adcc0703a6f7533c9234e27d2c2552d86c92474c9bc904",
+  "version": "v2-clean-kg"
+}

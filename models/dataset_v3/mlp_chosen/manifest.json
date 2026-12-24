@@ -1,0 +1,29 @@
+{
+  "family": "mlp",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS",
+    "BLIND",
+    "EMPLOY1",
+    "CHCCOPD3",
+    "HAVARTH",
+    "_SMOKER3",
+    "CVDCRHD4"
+  ],
+  "threshold": 0.46787795424461365,
+  "threshold_rule": "highest precision with recall >= 0.85 on validation",
+  "model_sha256": "4e24b9bb9c8eab9d5f49fd0032b2c45873cb2240ded56f553de9a2af397c860b",
+  "status": "research_only",
+  "deployed": false
+}

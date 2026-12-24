@@ -1,0 +1,179 @@
+{
+  "schema_version": "clinical12.v1",
+  "model_id": "clinical12_ft_v1_transformer",
+  "model_version": "ft_v1",
+  "family": "ft_transformer",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "threshold": 0.5230685472488403,
+  "bundle_sha256": "94c80dee7e3dc7df9fd2190111b5f13a654c317795571d5089cf8f03d65f0ba4",
+  "target": "self_reported_diabetes_diagnosis",
+  "status": "research_only",
+  "negative_label_includes_prediabetes": true,
+  "calibration": "sigmoid_train_oof2025",
+  "feature_schema": {
+    "_AGE80": {
+      "label": "Tuổi",
+      "kind": "integer",
+      "min": 18,
+      "max": 80,
+      "required_for_score": true,
+      "help": "80 đại diện cho tuổi từ 80 trở lên."
+    },
+    "BMI": {
+      "label": "Chỉ số BMI",
+      "kind": "number",
+      "min": 0.01,
+      "max": 99.99,
+      "unit": "kg/m²",
+      "required_for_score": true,
+      "help": "BMI = cân nặng (kg) / bình phương chiều cao (m)."
+    },
+    "SEXVAR": {
+      "label": "Giới tính theo biến khảo sát",
+      "kind": "category",
+      "choices": {
+        "1": "Nam",
+        "2": "Nữ"
+      }
+    },
+    "GENHLTH": {
+      "label": "Tự đánh giá sức khỏe tổng quát",
+      "kind": "category",
+      "choices": {
+        "1": "Rất tốt (excellent)",
+        "2": "Tốt (very good)",
+        "3": "Khá (good)",
+        "4": "Trung bình (fair)",
+        "5": "Kém (poor)"
+      }
+    },
+    "BPHIGH6": {
+      "label": "Từng được thông báo tăng huyết áp",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Chỉ trong thai kỳ",
+        "3": "Không",
+        "4": "Huyết áp ranh giới / tiền tăng huyết áp"
+      }
+    },
+    "TOLDHI3": {
+      "label": "Từng được thông báo cholesterol cao",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "CHCKDNY2": {
+      "label": "Từng được thông báo bệnh thận",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Câu hỏi BRFSS không tính sỏi thận, nhiễm trùng bàng quang hoặc tiểu không tự chủ."
+    },
+    "CHECKUP1": {
+      "label": "Lần khám sức khỏe định kỳ gần nhất",
+      "kind": "category",
+      "choices": {
+        "1": "Trong 1 năm",
+        "2": "Từ 1 đến dưới 2 năm",
+        "3": "Từ 2 đến dưới 5 năm",
+        "4": "Từ 5 năm trở lên",
+        "8": "Chưa từng"
+      }
+    },
+    "EXERANY2": {
+      "label": "Có tập thể dục trong 30 ngày qua",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Không tính hoạt động trong công việc."
+    },
+    "CVDINFR4": {
+      "label": "Từng được thông báo nhồi máu cơ tim",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "DIFFWALK": {
+      "label": "Khó đi lại hoặc leo cầu thang",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "MENTHLTH": {
+      "label": "Số ngày sức khỏe tinh thần kém trong 30 ngày qua",
+      "kind": "integer",
+      "min": 0,
+      "max": 30,
+      "unit": "ngày"
+    }
+  },
+  "candidate": {
+    "id": "ft_d64_l3",
+    "family": "ft_transformer",
+    "d": 64,
+    "blocks": 3,
+    "heads": 4,
+    "ffn": 128,
+    "dropout": 0.1,
+    "lr": 0.0003,
+    "epochs": 15,
+    "batch": 2048,
+    "weight_decay": 1e-05,
+    "warmup_epochs": 1,
+    "clip": 1.0
+  },
+  "source_signature": {
+    "code_hashes": {
+      "experiments/run_ft_study.py": "1ea824e2cfa97f1c25bee1310fca3c8f1356594921ed53c74fad343898749a3c",
+      "src/prediction/ft_transformer.py": "ae3bd4d3b6e4fcf72d55f739d9bd00cea14d9ed76943b03ab7c1ded6aaea93f8",
+      "src/data/profile.py": "9d1d9541019f45517a70551b184423e8ad3bbea932fd44f6349f5c239d84c5b8",
+      "src/data/protocol.py": "0ab574d0271d58cc14cd77b712d5fe15db6c0a88c6f080d00ad33acf5be9a808",
+      "src/prediction/training.py": "8e1dcdff53f2e15d61c5928c68da6bd238bdd56670b73ac77db2351ccebebebd",
+      "src/prediction/study.py": "e4b0b5242a3de30c63bc9b5df536f79f23ea4044c7809045b597d7d437c2c11a",
+      "src/prediction/candidates.py": "792569bc043a4756c7ca4bba1339a83cf208bf6f6a9d903e0f13e7350c05215e"
+    },
+    "run_id": "ft_v1",
+    "train_sha256": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "pilot_sha256": "3b69378298fa2d1057e3c3a448fe85e8c658784ec1f880effa3621fde8d90c30",
+    "python": "3.13.5",
+    "versions": {
+      "numpy": "2.3.3",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.7.2",
+      "torch": "2.11.0",
+      "joblib": "1.5.2"
+    },
+    "external_holdouts_read": false
+  },
+  "additional_artifact_hashes": {
+    "weights.pt": "a1303f94dd5375ae7e91ae390a806bc12e63a6918fa9e5353b2247fb068f93cc",
+    "preprocessor.joblib": "79b26b0a96be59e33223de84565ce40d2a2ce7bf852c15d58b737a10ae11ea3d",
+    "training_history.json": "b897be61a67e1e031e6605c9e9b4659882416faedd61f9c99829d1baa5f08ef0"
+  },
+  "selection": "single preregistered recipe; train-only inner geographic 3-fold OOF2025",
+  "intended_use": "BRFSS research comparison; not registered for the demo; not validated in Vietnam."
+}

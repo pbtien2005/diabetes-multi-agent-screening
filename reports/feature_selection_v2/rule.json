@@ -1,0 +1,70 @@
+{
+  "model": "HGB 200 rounds, 31 leaves, project class/age weights",
+  "folds": "3 geographic folds of train, scored on 2025 rows",
+  "add_group_if_mean_ap_gain_at_least": 0.003,
+  "and_share_of_states_improved_at_least": 0.6,
+  "drop_added_variable_if_ap_loss_below": 0.0005,
+  "groups": {
+    "alcohol": [
+      "ALC_DAYS",
+      "ALC_AVG"
+    ],
+    "alcohol_heavy": [
+      "BINGE",
+      "MAX_DRINKS"
+    ],
+    "chronic": [
+      "HAVARTH",
+      "CHCCOPD3",
+      "ADDEPEV3",
+      "ASTHMA3"
+    ],
+    "heart": [
+      "CVDCRHD4",
+      "CVDSTRK3"
+    ],
+    "social": [
+      "EDUCA",
+      "EMPLOY1",
+      "INCOME3",
+      "MARITAL",
+      "RENTHOM1"
+    ],
+    "disability": [
+      "BLIND",
+      "DEAF",
+      "DECIDE",
+      "DIFFDRES",
+      "DIFFALON"
+    ],
+    "bad_days": [
+      "PHYSHLTH",
+      "POORHLTH"
+    ],
+    "smoking": [
+      "SMOKE100",
+      "_SMOKER3",
+      "USENOW3"
+    ],
+    "body": [
+      "HTIN4",
+      "WTKG3"
+    ],
+    "household": [
+      "CHILDREN"
+    ]
+  },
+  "reference_only": {
+    "ref_cholesterol_drug": [
+      "CHOLMED3"
+    ],
+    "ref_vaccines": [
+      "PNEUVAC4",
+      "FLUSHOT7"
+    ],
+    "ref_care_contact": [
+      "PERSDOC3",
+      "CHOLCHK3"
+    ]
+  }
+}

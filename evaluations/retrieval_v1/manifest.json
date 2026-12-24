@@ -1,0 +1,41 @@
+{
+  "questions_sha256": "0d6706a2f3b3746dd1e38422196be83cb3b957a6d08fc214dbb57ab54593502a",
+  "question_count": 100,
+  "kind_counts": {
+    "answerable": 60,
+    "unanswerable": 20,
+    "adversarial": 20
+  },
+  "split_counts": {
+    "dev": 20,
+    "frozen": 80
+  },
+  "seed": 2025,
+  "reference_definition": "source section index and character offsets, independent of retrieval chunks",
+  "specs_sha256": "6373eb5a92e4e10aff593fd95e66b97dd6ff59f278c5ef9ae565a572854a83e3",
+  "source_text_sha256": {
+    "niddk_cgm": "a6a58d09df8e3ab741d44acf9bd6c76c443b1f6835455e3a288f00a264e37217",
+    "niddk_complications": "d7c734a2b9bce2cd88a50c09ae7333857888c1f3fb2c0f02007d3897933374e1",
+    "niddk_dental": "f3daa84619337a2220e43a88cc42c851375a62b25a213423a30aff3c020d3703",
+    "niddk_diet_activity": "ad1aea784ed6cac8a9d5c896346208e07b398f9ec98f082fcbecdcd76ac21f5c",
+    "niddk_eye": "66fa52b8859990811e26bcd548770e00a36016f3810b439d561a6546313fb031",
+    "niddk_foot": "b3b01ad514fc78c33adcbb86765bc8e1b01f0977b889b9e1ac88c4efaea34a30",
+    "niddk_heart": "782bc66337f16f5de23be679bdc9a6c0736da2974bfb67bfc63f9a70f3ae8a36",
+    "niddk_hypoglycemia": "f2d5ec39655ffa825837b518eeb18a24b4aeeb8767da5fa5ca4b5ecc394ad3e5",
+    "niddk_kidney": "a38a40ff63b9c5b447b0a6094d8fef68cef0aa218d49dbc4eb5d5ae094f759f9",
+    "niddk_management": "8bb7bede844daa802942531d0a2851827db308f5fba1dc633815085b374f1a9c",
+    "niddk_neuropathy": "af792f175d99a9f6a6e019c4bad7c7be4cedd8af30c421a59712f66ba9bdf681",
+    "niddk_overview": "0bb53965af542070a6fe89259f9800876a41a3df8f42024bf22cff0ed961dbcf",
+    "niddk_prediabetes": "1d1c2e6c6ae8cfb29179f8347640c446e4285b120cca8e73f196c8b139b60bc3",
+    "niddk_prevention": "8a9f0336ab7cfe15068082d0f4e0280ef3663ff90d4bb3dfcd6e456e74145d6c",
+    "niddk_risk": "0f0186ec64a72bb3bc5f05def25ee262911cd4629219d4e477fcfecd4f774c2b",
+    "niddk_symptoms": "d1edf3870921dc7f6dffad90094273fa952af128451a9f77ce65acaf37e492c2",
+    "niddk_tests": "324e19fc7ffcb6b0f0e153602bf3d94b1f6fbe3fd79bc5ff882461dc6cb2dea0",
+    "niddk_type1": "f16bd35282e63d4c1c6d11e3b34d552f7daee3b4cd0921b8c694649a31575318",
+    "niddk_type2": "e6cc01dbdfabebde8efa17068347bae3c2424f4128df28079d874d6641e0277a",
+    "who_diabetes": "f1ba9fdf12496eceb6133af77c8008ddcef73048383f05051c11e3c900de5987"
+  },
+  "human_clinical_review": "pending",
+  "annotation_status": "AI-authored source-section draft",
+  "use": "dev for tuning; frozen aggregate report after configuration lock; retain this version for comparison"
+}

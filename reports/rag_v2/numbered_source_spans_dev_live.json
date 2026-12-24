@@ -1,0 +1,231 @@
+{
+  "cases": [
+    {
+      "all_cited": true,
+      "answer_seconds": 4.47090119999848,
+      "answer_status": "complete",
+      "citation_provenance_check": true,
+      "citations": [
+        "niddk_hypoglycemia:592:ecb112ad22db58b2",
+        "niddk_management:9122:b9c1db0bfbabd633"
+      ],
+      "claims": 3,
+      "conversation_seconds": 4.470942700001615,
+      "exact_quote_check": true,
+      "expected_status_matched": true,
+      "final_context_complete": true,
+      "id": "r2-022",
+      "llm_usage": {
+        "calls": 2,
+        "events": [
+          {
+            "call": 1,
+            "input_tokens": 2409,
+            "output_tokens": 385,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 2.6699058000012883,
+            "status": "completed",
+            "thought_tokens": 112
+          },
+          {
+            "call": 2,
+            "input_tokens": 2423,
+            "output_tokens": 178,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "VerificationAgent",
+            "seconds": 1.726645800001279,
+            "status": "completed",
+            "thought_tokens": 118
+          }
+        ],
+        "input_tokens": 4832,
+        "max_calls": 6,
+        "output_tokens": 563,
+        "seconds": 4.468356900000799
+      },
+      "missing_final_context_ideas": [],
+      "semantic_verification": "supported",
+      "service_status": "ready",
+      "span_selectors_emitted": 4,
+      "verification_errors": []
+    },
+    {
+      "all_cited": true,
+      "answer_seconds": 10.010714799998823,
+      "answer_status": "complete",
+      "citation_provenance_check": true,
+      "citations": [
+        "niddk_tests:3887:6f41f86a54302e25"
+      ],
+      "claims": 3,
+      "conversation_seconds": 10.01074890000018,
+      "exact_quote_check": true,
+      "expected_status_matched": true,
+      "final_context_complete": true,
+      "id": "r2-049",
+      "llm_usage": {
+        "calls": 3,
+        "events": [
+          {
+            "call": 1,
+            "input_tokens": 2802,
+            "output_tokens": 269,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 3.567554699999164,
+            "status": "completed",
+            "thought_tokens": 743
+          },
+          {
+            "call": 2,
+            "input_tokens": 2818,
+            "output_tokens": 332,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 4.615291899997828,
+            "status": "completed",
+            "thought_tokens": 1289
+          },
+          {
+            "call": 3,
+            "input_tokens": 2484,
+            "output_tokens": 187,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "VerificationAgent",
+            "seconds": 1.7668929999999818,
+            "status": "completed",
+            "thought_tokens": 112
+          }
+        ],
+        "input_tokens": 8104,
+        "max_calls": 6,
+        "output_tokens": 788,
+        "seconds": 10.009382299998833
+      },
+      "missing_final_context_ideas": [],
+      "semantic_verification": "supported",
+      "service_status": "ready",
+      "span_selectors_emitted": 6,
+      "verification_errors": []
+    },
+    {
+      "all_cited": false,
+      "answer_seconds": 3.9197491000013542,
+      "answer_status": "partial",
+      "citation_provenance_check": true,
+      "citations": [
+        "niddk_tests:5912:81c5210b820fcba2",
+        "niddk_type1:7902:d0b733f9f5f3edb0"
+      ],
+      "claims": 2,
+      "conversation_seconds": 3.9198183000007703,
+      "exact_quote_check": true,
+      "expected_status_matched": false,
+      "final_context_complete": true,
+      "id": "r2-082",
+      "llm_usage": {
+        "calls": 2,
+        "events": [
+          {
+            "call": 1,
+            "input_tokens": 3172,
+            "output_tokens": 274,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 2.1920651999971597,
+            "status": "completed",
+            "thought_tokens": 144
+          },
+          {
+            "call": 2,
+            "input_tokens": 3020,
+            "output_tokens": 188,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "VerificationAgent",
+            "seconds": 1.5600811000003887,
+            "status": "completed",
+            "thought_tokens": 114
+          }
+        ],
+        "input_tokens": 6192,
+        "max_calls": 6,
+        "output_tokens": 462,
+        "seconds": 3.9175340000001597
+      },
+      "missing_final_context_ideas": [],
+      "semantic_verification": "supported",
+      "service_status": "ready",
+      "span_selectors_emitted": 2,
+      "verification_errors": []
+    },
+    {
+      "all_cited": true,
+      "answer_seconds": 4.472333300000173,
+      "answer_status": "partial",
+      "citation_provenance_check": true,
+      "citations": [
+        "niddk_overview:799:4da3f8d654a3591e",
+        "niddk_tests:3887:6f41f86a54302e25",
+        "niddk_type1:7902:d0b733f9f5f3edb0",
+        "who_vi_diabetes:0:45b68f96168bf370"
+      ],
+      "claims": 4,
+      "conversation_seconds": 4.472372299998824,
+      "exact_quote_check": true,
+      "expected_status_matched": false,
+      "final_context_complete": true,
+      "id": "r2-101",
+      "llm_usage": {
+        "calls": 2,
+        "events": [
+          {
+            "call": 1,
+            "input_tokens": 2522,
+            "output_tokens": 400,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 2.129225199998473,
+            "status": "completed",
+            "thought_tokens": 103
+          },
+          {
+            "call": 2,
+            "input_tokens": 2527,
+            "output_tokens": 343,
+            "requested_model": "gemini-3.1-flash-lite",
+            "returned_model": "gemini-3.1-flash-lite",
+            "role": "ReportAgent",
+            "seconds": 2.1461115999991307,
+            "status": "completed",
+            "thought_tokens": 96
+          }
+        ],
+        "input_tokens": 5049,
+        "max_calls": 6,
+        "output_tokens": 743,
+        "seconds": 4.471101199997065
+      },
+      "missing_final_context_ideas": [],
+      "semantic_verification": "not_run",
+      "service_status": "ready",
+      "span_selectors_emitted": 7,
+      "verification_errors": [
+        "unsupported_number"
+      ]
+    }
+  ],
+  "gemini": "gemini-3.1-flash-lite",
+  "scope": "targeted smoke, no comparative or acceptance claim",
+  "split": "dev",
+  "status": "complete",
+  "version": "v2-vi-reviewed4"
+}

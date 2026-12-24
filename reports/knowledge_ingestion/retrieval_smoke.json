@@ -1,0 +1,111 @@
+[
+  {
+    "question": "Xét nghiệm đường huyết lúc đói có cần nhịn ăn không?",
+    "results": [
+      {
+        "chunk_id": "niddk_tests:007:00000:6f41f86a54",
+        "source_id": "niddk_tests",
+        "heading": "Fasting plasma glucose test",
+        "graph_paths": 5
+      },
+      {
+        "chunk_id": "niddk_tests:010:00000:570e188738",
+        "source_id": "niddk_tests",
+        "heading": "Glucose challenge test",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_tests:011:00000:4b782949a9",
+        "source_id": "niddk_tests",
+        "heading": "Oral glucose tolerance test",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_tests:008:00000:63b194c60f",
+        "source_id": "niddk_tests",
+        "heading": "A1C test",
+        "graph_paths": 1
+      },
+      {
+        "chunk_id": "niddk_type1:012:00000:e518a1cc33",
+        "source_id": "niddk_type1",
+        "heading": "Blood glucose tests",
+        "graph_paths": 0
+      }
+    ]
+  },
+  {
+    "question": "Bệnh thận và huyết áp có liên quan gì trong tiểu đường?",
+    "results": [
+      {
+        "chunk_id": "niddk_complications:004:00000:23b50bcfb6",
+        "source_id": "niddk_complications",
+        "heading": "Kidney Disease",
+        "graph_paths": 3
+      },
+      {
+        "chunk_id": "niddk_kidney:008:00000:bd84f5c81f",
+        "source_id": "niddk_kidney",
+        "heading": "Control your blood pressure",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_kidney:003:00000:cb6f2b9200",
+        "source_id": "niddk_kidney",
+        "heading": "How does diabetes cause kidney disease?",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_heart:007:00000:6802a16a11",
+        "source_id": "niddk_heart",
+        "heading": "Chronic kidney disease",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_complications:001:00000:a89b7f9607",
+        "source_id": "niddk_complications",
+        "heading": "Heart Disease & Stroke",
+        "graph_paths": 1
+      }
+    ]
+  },
+  {
+    "question": "Làm sao phòng ngừa đái tháo đường type 2?",
+    "results": [
+      {
+        "chunk_id": "who_diabetes:007:00000:c54be83dd9",
+        "source_id": "who_diabetes",
+        "heading": "Prevention",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_type2:009:00000:152654bc75",
+        "source_id": "niddk_type2",
+        "heading": "How can I lower my chances of developing type 2 diabetes?",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_prevention:001:00000:5cf5c41f16",
+        "source_id": "niddk_prevention",
+        "heading": "How can I lower my chances of developing type 2 diabetes?",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_prediabetes:016:00000:c46e1b8184",
+        "source_id": "niddk_prediabetes",
+        "heading": "What have we learned about insulin resistance and prediabetes from NIDDK-funded research?",
+        "graph_paths": 0
+      },
+      {
+        "chunk_id": "niddk_prevention:002:00000:e642b4cd2a",
+        "source_id": "niddk_prevention",
+        "heading": "What should I do if my health care professional told me I have prediabetes?",
+        "graph_paths": 0
+      }
+    ]
+  },
+  {
+    "question": "Dự báo thời tiết ngày mai?",
+    "results": []
+  }
+]

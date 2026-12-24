@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "recipe_sha256": "723b5bbd02f8d5acdb02a53914cb4368a340f8de5cf5fdf2f866640643e459ba",
+    "config": {
+      "id": "hgb_l63",
+      "family": "hgb",
+      "leaves": 63
+    },
+    "fit_rows_sha256": "b549e158a5781854a697dced8edde5c6bde05044f3bba349eff744840bc00a49",
+    "hold_rows_sha256": "35cbc7b21ead55b8774c8f35b545381eee2ca2e2e7f59305f0847a77bb8d8aec"
+  },
+  "scores_sha256": "bfd04cc3373b0aebc3990a867d27e7422b27bfa873f6586586ad1046c78a3350",
+  "seconds": 5.991293200058863,
+  "train_rows": 444644,
+  "hold_rows": 68267,
+  "history": []
+}

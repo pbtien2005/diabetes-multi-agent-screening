@@ -1,0 +1,22 @@
+{
+  "models_reloaded": 14,
+  "split_files_match_combined": true,
+  "original_label_mapping_verified": true,
+  "jurisdictions_disjoint_in_source": true,
+  "selected_model": "hgb_balanced",
+  "missing_value_agent_roundtrip": true,
+  "invalid_profile_checks": 3,
+  "example_result": {
+    "model_id": "hgb_balanced",
+    "model_score": 0.77474280887367,
+    "threshold": 0.5419791222881479,
+    "flagged": true,
+    "target": "self_reported_diabetes_diagnosis",
+    "score_type": "uncalibrated_model_score",
+    "missing_features": [
+      "BMI",
+      "TOLDHI3"
+    ]
+  },
+  "test_metrics_and_frozen_model_hashes_verified": true
+}

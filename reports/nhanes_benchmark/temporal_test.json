@@ -1,0 +1,16 @@
+{
+  "model": "lr_glucose",
+  "rows": 3302,
+  "positive": 546,
+  "threshold": 0.18269593463406564,
+  "recall": 0.8223443223443223,
+  "precision": 0.5741687979539642,
+  "young_recall": 0.7727272727272727,
+  "young_precision": 0.6415094339622641,
+  "brier": 0.063404585707931,
+  "constant_brier": 0.1390086708120026,
+  "brier_gain": 0.07560408510407161,
+  "ap": 0.8142846017815772,
+  "roc_auc": 0.9255284507461575,
+  "joint_80_40_passed": true
+}

@@ -1,0 +1,36 @@
+{
+  "name": "top15",
+  "features": [
+    "GENHLTH",
+    "BMI",
+    "BPHIGH6",
+    "_AGE80",
+    "CHCKDNY2",
+    "TOLDHI3",
+    "CHECKUP1",
+    "SEXVAR",
+    "EMPLOY1",
+    "EXERANY2",
+    "EDUCA",
+    "CVDINFR4",
+    "INCOME3",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "threshold": 0.5144363646582545,
+  "ap": 0.4039781741900148,
+  "metrics": {
+    "recall": 0.774696447309249,
+    "precision": 0.2974217311233886,
+    "young_recall": 0.4431239388794567,
+    "young_precision": 0.20232558139534884,
+    "brier": 0.0945862274896467,
+    "constant_brier": 0.11496007773742205,
+    "brier_gain": 0.020373850247775365
+  },
+  "rows": 50387,
+  "positive": 6671,
+  "bundle_sha256": "a0f27ce3930b2712e2638ee92b1272792f5545d90f93bebb4823da5d4befa6c7",
+  "test_sha256": "4b32572c4b8c8d8cd9e5bfe6cb2976e8d187d06b8747a276ce2e56758e0f56e4",
+  "role": "Previously examined BRFSS 2025 test; excluded from current feature selection"
+}

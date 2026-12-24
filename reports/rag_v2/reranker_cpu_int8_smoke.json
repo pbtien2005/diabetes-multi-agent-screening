@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {
+      "rerank_limit": 40,
+      "results": 8,
+      "seconds": 15.596209499999532
+    },
+    {
+      "rerank_limit": 80,
+      "results": 8,
+      "seconds": 27.03576769999927
+    }
+  ],
+  "scope": "one CPU smoke question for each candidate count, dynamic INT8 linear layers"
+}

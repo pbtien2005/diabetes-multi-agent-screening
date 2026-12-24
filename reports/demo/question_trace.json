@@ -1,0 +1,807 @@
+[
+ {
+  "question": "Tiểu đường thai kỳ là gì?",
+  "seconds": 6.5,
+  "interpreted": null,
+  "status": "complete",
+  "evidence": [
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "kcb_vi_gestational:0:8fdc53d5689a9887"
+   ],
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "Definition & Facts of Gestational Diabetes › What is gestational diabetes?",
+    "niddk_gestational_facts:125:5f4e944572bf8fd3"
+   ],
+   [
+    "CÁC YẾU TỐ NGUY CƠ",
+    "CÁC YẾU TỐ NGUY CƠ",
+    "kcb_vi_risk:763:cde22c8c2b0726c3"
+   ],
+   [
+    "Gestational Diabetes",
+    "Gestational Diabetes › Definition & Facts",
+    "niddk_gestational_overview:106:d1ce0864bc36b824"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › b) Thời điểm tầm soát đái tháo đường thai kỳ",
+    "kcb_vi_gestational:324:d4c940294d143b17"
+   ],
+   [
+    "Diabetes",
+    "Diabetes › Gestational diabetes",
+    "who_diabetes:4076:dc6115501adae173"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › c) Tầm soát và chẩn đoán ĐTĐ thai kỳ: có thể thực hiện một trong 2 phương pháp sau : › Phương pháp 2 bước (two-step strategy)",
+    "kcb_vi_gestational:2074:50f86d46c74d9bb0"
+   ],
+   [
+    "What Is Diabetes?",
+    "What Is Diabetes? › What are the different types of diabetes? › Gestational diabetes",
+    "niddk_overview:1845:88eb5c1f0edc244e"
+   ],
+   [
+    "Symptoms & Causes of Gestational Diabetes",
+    "Symptoms & Causes of Gestational Diabetes › What causes gestational diabetes?",
+    "niddk_gestational_symptoms:283:bb870421d77abb3d"
+   ],
+   [
+    "CÁC YẾU TỐ NGUY CƠ",
+    "CÁC YẾU TỐ NGUY CƠ › Đái tháo đường típ 2",
+    "kcb_vi_risk:324:4c00f297f3adbac9"
+   ],
+   [
+    "Symptoms & Causes of Diabetes",
+    "Symptoms & Causes of Diabetes › What are the symptoms of diabetes? › Gestational diabetes symptoms",
+    "niddk_symptoms:3288:599df2b0e7ae76af"
+   ],
+   [
+    "BIẾN CHỨNG",
+    "BIẾN CHỨNG",
+    "kcb_vi_complications:2724:8a64683917370cb7"
+   ],
+   [
+    "Symptoms & Causes of Diabetes",
+    "Symptoms & Causes of Diabetes › What causes gestational diabetes?",
+    "niddk_symptoms:6611:2924d9f17bc7eca7"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "bvnt_retinopathy_pregnancy:0:acb6c6805b4f76e5"
+   ],
+   [
+    "Gestational Diabetes",
+    "Gestational Diabetes › Tests & Diagnosis",
+    "niddk_gestational_overview:619:0ca18bc2e1316d6f"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý › Vì sao thai kỳ làm tăng nguy cơ bệnh võng mạc đái tháo đường?",
+    "bvnt_retinopathy_pregnancy:254:efdf0abc48420ca2"
+   ],
+   [
+    "Tests & Diagnosis for Gestational Diabetes",
+    "Tests & Diagnosis for Gestational Diabetes › When will I be tested for gestational diabetes?",
+    "niddk_gestational_tests:124:351dc0a17c1e44c1"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý › Chủ động bảo vệ thị lực trước và trong thai kỳ",
+    "bvnt_retinopathy_pregnancy:1748:3ab2dccbdac4fd17"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › c) Tầm soát và chẩn đoán ĐTĐ thai kỳ: có thể thực hiện một trong 2 phương pháp sau : › Phương pháp 1 bước (one-step strategy)",
+    "kcb_vi_gestational:1399:0cc98766cea06de7"
+   ],
+   [
+    "Preventing Type 2 Diabetes",
+    "Preventing Type 2 Diabetes › If I had gestational diabetes when I was pregnant, how can I lower my chances of developing type 2 diabetes?",
+    "niddk_prevention:3525:2fef1516e7a1a8f1"
+   ]
+  ],
+  "claims": [
+   {
+    "statement": "Tiểu đường thai kỳ (đái tháo đường thai kỳ) là tình trạng đái tháo đường được chẩn đoán trong 3 tháng giữa hoặc 3 tháng cuối của thai kỳ và không có bằng chứng đái tháo đường típ 1 hoặc típ 2 trước đó.",
+    "citation_ids": [
+     "kcb_vi_gestational:0:8fdc53d5689a9887"
+    ],
+    "supports": [
+     {
+      "chunk_id": "kcb_vi_gestational:0:8fdc53d5689a9887",
+      "quote": "a) Khái niệm : là ĐTĐ được chẩn đoán trong 3 tháng giữa hoặc 3 tháng cuối của thai kỳ và không có bằng chứng ĐTĐ típ 1, típ 2 trước đó."
+     }
+    ],
+    "kind": "llm_grounded_claim"
+   },
+   {
+    "statement": "Tình trạng này xảy ra khi cơ thể không tạo đủ insulin bổ sung cần thiết trong thai kỳ, thường được chẩn đoán vào tuần 24 đến 28 của thai kỳ.",
+    "citation_ids": [
+     "niddk_symptoms:6611:2924d9f17bc7eca7",
+     "niddk_gestational_facts:125:5f4e944572bf8fd3"
+    ],
+    "supports": [
+     {
+      "chunk_id": "niddk_symptoms:6611:2924d9f17bc7eca7",
+      "quote": "Gestational diabetes occurs when your body can’t make the extra insulin that you need during pregnancy."
+     },
+     {
+      "chunk_id": "niddk_gestational_facts:125:5f4e944572bf8fd3",
+      "quote": "Gestational diabetes is usually diagnosed in the 24th to 28th week of pregnancy."
+     }
+    ],
+    "kind": "llm_grounded_claim"
+   }
+  ],
+  "citations": [
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "https://daithaoduong.kcb.vn/dai-thao-duong-thai-ky"
+   ],
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/definition-facts"
+   ],
+   [
+    "Symptoms & Causes of Diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+   ]
+  ],
+  "verification": {
+   "numeric_contract": true,
+   "citation_ids_valid": true,
+   "claim_support": "llm_verified",
+   "semantic_llm_verification": "supported",
+   "dropped_claims": 0,
+   "errors": []
+  },
+  "missing": [],
+  "trace": [
+   {
+    "agent": "ProfileAgent",
+    "status": "ready",
+    "seconds": 2.0400038920342922e-05
+   },
+   {
+    "agent": "KnowledgeAgent",
+    "status": "ready",
+    "tools": [
+     {
+      "tool": "rewrite",
+      "status": "rewritten",
+      "count": 1
+     }
+    ],
+    "backend": "local",
+    "seconds": 1.5402078999904916
+   },
+   {
+    "agent": "PredictionAgent",
+    "status": "not_requested",
+    "seconds": 1.200009137392044e-06
+   },
+   {
+    "agent": "ReportAgent",
+    "status": "generated",
+    "attempt": 1,
+    "tools": [],
+    "seconds": 2.3066933000227436
+   },
+   {
+    "agent": "VerificationAgent",
+    "status": "supported",
+    "seconds": 2.612117199925706
+   }
+  ],
+  "usage": {
+   "calls": 5,
+   "max_calls": 12,
+   "seconds": 6.47001900000032,
+   "events": [
+    {
+     "call": 1,
+     "role": "QueryRewriter",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "completed",
+     "input_tokens": 572,
+     "output_tokens": 181,
+     "thought_tokens": 0,
+     "returned_model": "openai/gpt-oss-120b",
+     "seconds": 0.8109769000438973
+    },
+    {
+     "call": 2,
+     "role": "ReportAgent",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.21754990005865693,
+     "recovered": true
+    },
+    {
+     "call": 3,
+     "role": "ReportAgent",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 11784,
+     "output_tokens": 375,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 2.0884944000281394
+    },
+    {
+     "call": 4,
+     "role": "VerificationAgent",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.18551169999409467,
+     "recovered": true
+    },
+    {
+     "call": 5,
+     "role": "VerificationAgent",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 10070,
+     "output_tokens": 389,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 2.425050900084898
+    }
+   ],
+   "input_tokens": 22426,
+   "output_tokens": 945
+  },
+  "calls": [
+   {
+    "role": "QueryRewriter",
+    "seconds": 0.81,
+    "input_keys": [
+     "question"
+    ],
+    "output": {
+     "queries": [
+      {
+       "vi": "Tiểu đường thai kỳ là gì?",
+       "en": "What is gestational diabetes?"
+      }
+     ],
+     "standalone_question": "",
+     "unclear": false
+    }
+   },
+   {
+    "role": "ReportAgent",
+    "seconds": 2.31,
+    "input_keys": [
+     "evidence",
+     "question",
+     "repair_errors"
+    ],
+    "output": {
+     "claims": [
+      {
+       "statement": "Tiểu đường thai kỳ (đái tháo đường thai kỳ) là tình trạng đái tháo đường được chẩn đoán trong 3 tháng giữa hoặc 3 tháng cuối của thai kỳ và không có bằng chứng đái tháo đường típ 1 hoặc típ 2 trước đó.",
+       "supports": [
+        {
+         "chunk_id": "kcb_vi_gestational:0:8fdc53d5689a9887",
+         "quote": "",
+         "span_id": 1
+        }
+       ]
+      },
+      {
+       "statement": "Tình trạng này xảy ra khi cơ thể không tạo đủ insulin bổ sung cần thiết trong thai kỳ, thường được chẩn đoán vào tuần 24 đến 28 của thai kỳ.",
+       "supports": [
+        {
+         "chunk_id": "niddk_symptoms:6611:2924d9f17bc7eca7",
+         "quote": "",
+         "span_id": 1
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:125:5f4e944572bf8fd3",
+         "quote": "",
+         "span_id": 4
+        }
+       ]
+      }
+     ],
+     "abstain": false,
+     "missing_aspects": [],
+     "followup_query": ""
+    }
+   },
+   {
+    "role": "VerificationAgent",
+    "seconds": 2.61,
+    "input_keys": [
+     "claims",
+     "evidence",
+     "question"
+    ],
+    "output": {
+     "verdicts": [
+      {
+       "claim_id": "1",
+       "supported": true,
+       "reason": "Passage kcb_vi_gestational states that gestational diabetes is diabetes diagnosed in the second or third trimester with no prior type 1 or type 2 evidence, matching the claim."
+      },
+      {
+       "claim_id": "2",
+       "supported": true,
+       "reason": "The cited NIDDK passages say GDM occurs when the body cannot make the extra insulin needed in pregnancy and is usually diagnosed at weeks 24 to 28, matching the claim's numbers and meaning."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "Thế em bé có bị ảnh hưởng gì không?",
+  "seconds": 12.7,
+  "interpreted": "Tiểu đường thai kỳ có ảnh hưởng gì đến em bé không?",
+  "status": "complete",
+  "evidence": [
+   [
+    "CÁC YẾU TỐ NGUY CƠ",
+    "CÁC YẾU TỐ NGUY CƠ",
+    "kcb_vi_risk:763:cde22c8c2b0726c3"
+   ],
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "Definition & Facts of Gestational Diabetes › How can gestational diabetes affect my baby?",
+    "niddk_gestational_facts:609:00e925b36d51cfed"
+   ],
+   [
+    "BIẾN CHỨNG",
+    "BIẾN CHỨNG",
+    "kcb_vi_complications:2724:8a64683917370cb7"
+   ],
+   [
+    "Preventing Type 2 Diabetes",
+    "Preventing Type 2 Diabetes › If I had gestational diabetes when I was pregnant, how can I lower my chances of developing type 2 diabetes?",
+    "niddk_prevention:3525:2fef1516e7a1a8f1"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › c) Tầm soát và chẩn đoán ĐTĐ thai kỳ: có thể thực hiện một trong 2 phương pháp sau : › Phương pháp 2 bước (two-step strategy)",
+    "kcb_vi_gestational:2074:50f86d46c74d9bb0"
+   ],
+   [
+    "Gestational Diabetes",
+    "Gestational Diabetes › After Your Baby is Born",
+    "niddk_gestational_overview:1397:33b8e25e562df6c8"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › c) Tầm soát và chẩn đoán ĐTĐ thai kỳ: có thể thực hiện một trong 2 phương pháp sau : › Phương pháp 1 bước (one-step strategy)",
+    "kcb_vi_gestational:1399:0cc98766cea06de7"
+   ],
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "Definition & Facts of Gestational Diabetes › How can gestational diabetes affect me?",
+    "niddk_gestational_facts:1178:4d6dbd74e35644f8"
+   ],
+   [
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ",
+    "ĐÁI THÁO ĐƯỜNG THAI KỲ › b) Thời điểm tầm soát đái tháo đường thai kỳ",
+    "kcb_vi_gestational:324:d4c940294d143b17"
+   ],
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "Definition & Facts of Gestational Diabetes › What is gestational diabetes?",
+    "niddk_gestational_facts:125:5f4e944572bf8fd3"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý › Vì sao thai kỳ làm tăng nguy cơ bệnh võng mạc đái tháo đường?",
+    "bvnt_retinopathy_pregnancy:254:efdf0abc48420ca2"
+   ],
+   [
+    "Pregnancy if You Have Diabetes",
+    "Pregnancy if You Have Diabetes › How can my diabetes affect my baby?",
+    "niddk_diabetes_pregnancy:3594:ee6e49232b73f80d"
+   ],
+   [
+    "Pregnancy if You Have Diabetes",
+    "Pregnancy if You Have Diabetes › How can my diabetes affect me after I have my baby?",
+    "niddk_diabetes_pregnancy:14710:1172ad00b51c0308"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý › Chủ động bảo vệ thị lực trước và trong thai kỳ",
+    "bvnt_retinopathy_pregnancy:1748:3ab2dccbdac4fd17"
+   ],
+   [
+    "What Is Diabetes?",
+    "What Is Diabetes? › What are the different types of diabetes? › Gestational diabetes",
+    "niddk_overview:1845:88eb5c1f0edc244e"
+   ],
+   [
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý",
+    "Bệnh võng mạc đái tháo đường ở phụ nữ mang thai: Nguy cơ tiến triển và những điều cần lưu ý › Những yếu tố làm tăng nguy cơ tổn thương võng mạc",
+    "bvnt_retinopathy_pregnancy:906:b87d7a3e6a6babb8"
+   ],
+   [
+    "Gestational Diabetes",
+    "Gestational Diabetes › Definition & Facts",
+    "niddk_gestational_overview:106:d1ce0864bc36b824"
+   ],
+   [
+    "Ảnh hưởng của hạ đường huyết lên chất lượng cuộc sống của bệnh nhân và gia đình",
+    "Ảnh hưởng của hạ đường huyết lên chất lượng cuộc sống của bệnh nhân và gia đình › Hạ đường huyết tác động xấu lên khả năng làm việc và các hoạt động của bệnh nhân.",
+    "kcb_vi_hypo_quality_of_life:2782:aa31c2c346dad18d"
+   ],
+   [
+    "Managing & Treating Gestational Diabetes",
+    "Managing & Treating Gestational Diabetes › How is gestational diabetes treated if diet and physical activity aren’t enough?",
+    "niddk_gestational_management:3204:5249bec68ec0cfa1"
+   ],
+   [
+    "Symptoms & Causes of Gestational Diabetes",
+    "Symptoms & Causes of Gestational Diabetes › What causes gestational diabetes?",
+    "niddk_gestational_symptoms:283:bb870421d77abb3d"
+   ]
+  ],
+  "claims": [
+   {
+    "statement": "Đái tháo đường thai kỳ có thể gây sinh non, thai nhi quá cân làm khó sinh hoặc chấn thương khi sinh, hạ đường huyết ngay sau sinh, khó thở, và tăng nguy cơ sẩy thai hoặc thai chết lưu.",
+    "citation_ids": [
+     "niddk_gestational_facts:609:00e925b36d51cfed"
+    ],
+    "supports": [
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "being born too early"
+     },
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "weighing too much, which can make delivery difficult and injure your baby"
+     },
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "having low blood glucose, also called hypoglycemia , right after birth"
+     },
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "having breathing problems"
+     },
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "High blood glucose also can increase the chance that you will have a miscarriage or a stillborn baby."
+     }
+    ],
+    "kind": "llm_grounded_claim"
+   },
+   {
+    "statement": "Em bé cũng có nguy cơ cao hơn bị thừa cân và đái tháo đường típ 2 khi lớn lên.",
+    "citation_ids": [
+     "niddk_gestational_facts:609:00e925b36d51cfed"
+    ],
+    "supports": [
+     {
+      "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+      "quote": "Your baby also will be more likely to become overweight and develop type 2 diabetes as he or she gets older."
+     }
+    ],
+    "kind": "llm_grounded_claim"
+   }
+  ],
+  "citations": [
+   [
+    "Definition & Facts of Gestational Diabetes",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/definition-facts"
+   ]
+  ],
+  "verification": {
+   "numeric_contract": true,
+   "citation_ids_valid": true,
+   "claim_support": "llm_verified",
+   "semantic_llm_verification": "supported",
+   "dropped_claims": 0,
+   "errors": []
+  },
+  "missing": [],
+  "trace": [
+   {
+    "agent": "ProfileAgent",
+    "status": "ready",
+    "seconds": 1.8000020645558834e-05
+   },
+   {
+    "agent": "KnowledgeAgent",
+    "status": "ready",
+    "tools": [
+     {
+      "tool": "rewrite",
+      "status": "rewritten",
+      "count": 1
+     }
+    ],
+    "backend": "local",
+    "seconds": 3.208578299963847
+   },
+   {
+    "agent": "PredictionAgent",
+    "status": "not_requested",
+    "seconds": 1.500011421740055e-06
+   },
+   {
+    "agent": "ReportAgent",
+    "status": "generated",
+    "attempt": 1,
+    "tools": [],
+    "seconds": 2.64402320003137
+   },
+   {
+    "agent": "VerificationAgent",
+    "status": "repair_requested",
+    "seconds": 0.001642199931666255
+   },
+   {
+    "agent": "ReportAgent",
+    "status": "generated",
+    "attempt": 2,
+    "tools": [],
+    "seconds": 4.927826899918728
+   },
+   {
+    "agent": "VerificationAgent",
+    "status": "supported",
+    "seconds": 1.8325887999963015
+   }
+  ],
+  "usage": {
+   "calls": 8,
+   "max_calls": 12,
+   "seconds": 12.622217299998738,
+   "events": [
+    {
+     "call": 1,
+     "role": "QueryRewriter",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.17910900001879781,
+     "recovered": true
+    },
+    {
+     "call": 2,
+     "role": "QueryRewriter",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 1486,
+     "output_tokens": 302,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 1.9896716999355704
+    },
+    {
+     "call": 3,
+     "role": "ReportAgent",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.20916929992381483,
+     "recovered": true
+    },
+    {
+     "call": 4,
+     "role": "ReportAgent",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 13186,
+     "output_tokens": 440,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 2.4337720999028534
+    },
+    {
+     "call": 5,
+     "role": "ReportAgent",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.19223929999861866,
+     "recovered": true
+    },
+    {
+     "call": 6,
+     "role": "ReportAgent",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 13498,
+     "output_tokens": 1045,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 4.734779999940656
+    },
+    {
+     "call": 7,
+     "role": "VerificationAgent",
+     "requested_model": "openai/gpt-oss-120b",
+     "status": "failed",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "thought_tokens": 0,
+     "http_status": 429,
+     "failure_kind": "quota",
+     "seconds": 0.19216340000275522,
+     "recovered": true
+    },
+    {
+     "call": 8,
+     "role": "VerificationAgent",
+     "requested_model": "claude-haiku-5-5",
+     "status": "completed",
+     "input_tokens": 11223,
+     "output_tokens": 237,
+     "thought_tokens": 0,
+     "returned_model": "claude-haiku-5-5",
+     "seconds": 1.6383397999452427
+    }
+   ],
+   "input_tokens": 39393,
+   "output_tokens": 2024
+  },
+  "calls": [
+   {
+    "role": "QueryRewriter",
+    "seconds": 2.17,
+    "input_keys": [
+     "earlier_turns",
+     "question"
+    ],
+    "output": {
+     "queries": [
+      {
+       "vi": "Tiểu đường thai kỳ ảnh hưởng đến em bé như thế nào?",
+       "en": "How gestational diabetes affects the baby"
+      }
+     ],
+     "standalone_question": "Tiểu đường thai kỳ có ảnh hưởng gì đến em bé không?",
+     "unclear": false
+    }
+   },
+   {
+    "role": "ReportAgent",
+    "seconds": 2.64,
+    "input_keys": [
+     "evidence",
+     "question",
+     "repair_errors"
+    ],
+    "output": {
+     "claims": [
+      {
+       "statement": "Tiểu đường thai kỳ có thể gây ra nhiều vấn đề cho em bé, như sinh non, thai nhi quá cân gây khó sinh hoặc chấn thương khi sinh, hạ đường huyết ngay sau sinh, khó thở, và tăng nguy cơ sẩy thai hoặc thai chết lưu.",
+       "supports": [
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "High blood glucose levels during pregnancy can cause problems for your baby, such as being born too early",
+         "span_id": null
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "High blood glucose also can increase the chance that you will have a miscarriage or a stillborn baby.",
+         "span_id": null
+        }
+       ]
+      },
+      {
+       "statement": "Em bé cũng có nguy cơ cao hơn bị thừa cân và đái tháo đường típ 2 khi lớn lên.",
+       "supports": [
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "Your baby also will be more likely to become overweight and develop type 2 diabetes as he or she gets older.",
+         "span_id": null
+        }
+       ]
+      }
+     ],
+     "abstain": false,
+     "missing_aspects": [],
+     "followup_query": ""
+    }
+   },
+   {
+    "role": "ReportAgent",
+    "seconds": 4.93,
+    "input_keys": [
+     "accepted_claims",
+     "evidence",
+     "question",
+     "repair_claims",
+     "repair_errors"
+    ],
+    "output": {
+     "claims": [
+      {
+       "statement": "Đái tháo đường thai kỳ có thể gây sinh non, thai nhi quá cân làm khó sinh hoặc chấn thương khi sinh, hạ đường huyết ngay sau sinh, khó thở, và tăng nguy cơ sẩy thai hoặc thai chết lưu.",
+       "supports": [
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "",
+         "span_id": 2
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "",
+         "span_id": 3
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "",
+         "span_id": 4
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "",
+         "span_id": 5
+        },
+        {
+         "chunk_id": "niddk_gestational_facts:609:00e925b36d51cfed",
+         "quote": "",
+         "span_id": 6
+        }
+       ]
+      }
+     ],
+     "abstain": false,
+     "missing_aspects": [],
+     "followup_query": ""
+    }
+   },
+   {
+    "role": "VerificationAgent",
+    "seconds": 1.83,
+    "input_keys": [
+     "claims",
+     "evidence",
+     "question"
+    ],
+    "output": {
+     "verdicts": [
+      {
+       "claim_id": "1",
+       "supported": true,
+       "reason": "Các trích dẫn từ niddk_gestational_facts nêu sinh non, thai nặng cân gây khó sinh hoặc chấn thương, hạ đường huyết sau sinh, vấn đề hô hấp và tăng nguy cơ sẩy thai hoặc thai chết lưu; claim khớp với các đoạn này."
+      },
+      {
+       "claim_id": "2",
+       "supported": true,
+       "reason": "Trích dẫn niddk_gestational_facts nêu trẻ có nhiều khả năng thừa cân và đái tháo đường típ 2 khi lớn lên, đúng với claim."
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,644 @@
+{
+  "mapped_questions": 12,
+  "questions": 12,
+  "scope": "Legacy dev references projected to v2 by exact source text. Retrieval only.",
+  "strategies": {
+    "hybrid:40": {
+      "matched_at_5": 9,
+      "matched_at_8": 10,
+      "p50_seconds": 0.02813850000529783,
+      "p95_seconds": 0.04352480499910598,
+      "rows": [
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:2165:5587afe0ae5e5955",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_cgm:6443:bd9d677b33df7857",
+            "niddk_cgm:0:b5636d23907c713f"
+          ],
+          "id": "a001",
+          "mapped": true,
+          "seconds": 0.02511450000019977
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_management:4152:545a888c34ffb955",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "niddk_management:0:ad50e4dacc28f8b6"
+          ],
+          "id": "a006",
+          "mapped": true,
+          "seconds": 0.029884200004744343
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_management:2790:9b5e72e7edbcb247",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_diet_activity:4701:8db7591821d6ab90",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "niddk_diet_activity:4423:b9c35f05933d0add",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "id": "a012",
+          "mapped": true,
+          "seconds": 0.03088269999716431
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:4193:0c56a05f55dc8c3e",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:3827:f6cc97ef53a9c554"
+          ],
+          "id": "a015",
+          "mapped": true,
+          "seconds": 0.031457199998840224
+        },
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_hypoglycemia:5205:7a6adf5f2dc94860",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "niddk_hypoglycemia:1678:93ba141f615fd3ed",
+            "niddk_hypoglycemia:2142:3208f600b076722e"
+          ],
+          "id": "a024",
+          "mapped": true,
+          "seconds": 0.02401770000142278
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_kidney:3304:8d495bef019c0951",
+            "niddk_kidney:0:5b65ada5c4cfc720",
+            "niddk_kidney:3045:49b3217f059bbf47"
+          ],
+          "id": "a025",
+          "mapped": true,
+          "seconds": 0.024846699998306576
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_neuropathy:1474:0d13ef3af23e590c",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_neuropathy:2127:5220a9a139ab217e"
+          ],
+          "id": "a031",
+          "mapped": true,
+          "seconds": 0.025747400002728682
+        },
+        {
+          "all_at_5": false,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_heart:1031:5cb61d9ac5896bcc",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_overview:3144:84e705eac83b4994"
+          ],
+          "id": "a034",
+          "mapped": true,
+          "seconds": 0.03330989999813028
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:1520:9339d2d80fad141c",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215",
+            "niddk_prediabetes:3811:ce851457644a2807",
+            "niddk_prediabetes:3974:945cf7b2f1017783"
+          ],
+          "id": "a036",
+          "mapped": true,
+          "seconds": 0.026392800005851313
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:3974:945cf7b2f1017783",
+            "niddk_prediabetes:6770:9fc4ed6c167e9101",
+            "niddk_prediabetes:9474:89b479cf3d45a6b6",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_prediabetes:11851:2601a9b907e6983c",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "id": "a037",
+          "mapped": true,
+          "seconds": 0.023363700005575083
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_prevention:3525:2fef1516e7a1a8f1",
+            "niddk_type2:4435:970fc3dfd7e37322",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_prevention:0:97fea7a748accdde",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f",
+            "niddk_symptoms:11728:888567c238a07aef",
+            "niddk_symptoms:3288:599df2b0e7ae76af",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "id": "a042",
+          "mapped": true,
+          "seconds": 0.04737639999802923
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_type1:10713:ca860c885325d549",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_type1:10142:6fa2293ea2788270",
+            "niddk_type1:566:bc372fae18d7044c",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_type1:13961:3802a4736572eeac",
+            "niddk_type1:11648:2b3957377e82c987",
+            "niddk_overview:879:9de7f6c1dfe3385a"
+          ],
+          "id": "a054",
+          "mapped": true,
+          "seconds": 0.04037349999998696
+        }
+      ]
+    },
+    "hybrid_kg:40": {
+      "matched_at_5": 10,
+      "matched_at_8": 10,
+      "p50_seconds": 0.030652700002974598,
+      "p95_seconds": 0.03500760999959311,
+      "rows": [
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:2165:5587afe0ae5e5955",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_cgm:6443:bd9d677b33df7857",
+            "niddk_cgm:0:b5636d23907c713f"
+          ],
+          "id": "a001",
+          "mapped": true,
+          "seconds": 0.03220589999546064
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_type1:2923:73dc504f23f41a7b",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_management:4152:545a888c34ffb955",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_type1:4645:84fbdd02fba4c216"
+          ],
+          "id": "a006",
+          "mapped": true,
+          "seconds": 0.03373060000012629
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_management:2790:9b5e72e7edbcb247",
+            "niddk_management:0:ad50e4dacc28f8b6",
+            "niddk_diet_activity:4701:8db7591821d6ab90",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "niddk_diet_activity:4423:b9c35f05933d0add",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "id": "a012",
+          "mapped": true,
+          "seconds": 0.029770300003292505
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:4193:0c56a05f55dc8c3e",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:3827:f6cc97ef53a9c554"
+          ],
+          "id": "a015",
+          "mapped": true,
+          "seconds": 0.0231329000016558
+        },
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_hypoglycemia:5205:7a6adf5f2dc94860",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "niddk_hypoglycemia:1678:93ba141f615fd3ed"
+          ],
+          "id": "a024",
+          "mapped": true,
+          "seconds": 0.023771899999701418
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_complications:878:23b50bcfb6a5c5d7",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_heart:3701:c6c2fb73bc3072f9",
+            "niddk_kidney:3304:8d495bef019c0951"
+          ],
+          "id": "a025",
+          "mapped": true,
+          "seconds": 0.03153510000265669
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_neuropathy:1474:0d13ef3af23e590c",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_neuropathy:2127:5220a9a139ab217e"
+          ],
+          "id": "a031",
+          "mapped": true,
+          "seconds": 0.02962409999599913
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_heart:1031:5cb61d9ac5896bcc",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_overview:3144:84e705eac83b4994"
+          ],
+          "id": "a034",
+          "mapped": true,
+          "seconds": 0.03656839999894146
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:1520:9339d2d80fad141c",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215",
+            "niddk_prediabetes:3811:ce851457644a2807",
+            "niddk_prediabetes:3974:945cf7b2f1017783"
+          ],
+          "id": "a036",
+          "mapped": true,
+          "seconds": 0.03337240000109887
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:3974:945cf7b2f1017783",
+            "niddk_prediabetes:6770:9fc4ed6c167e9101",
+            "niddk_prediabetes:9474:89b479cf3d45a6b6",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_prediabetes:11851:2601a9b907e6983c",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "id": "a037",
+          "mapped": true,
+          "seconds": 0.02554289999534376
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06",
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_prevention:3525:2fef1516e7a1a8f1",
+            "niddk_type2:4435:970fc3dfd7e37322",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_prevention:0:97fea7a748accdde",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f",
+            "niddk_symptoms:11728:888567c238a07aef"
+          ],
+          "id": "a042",
+          "mapped": true,
+          "seconds": 0.03247620000183815
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_overview:879:9de7f6c1dfe3385a",
+            "niddk_type1:10713:ca860c885325d549",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_type1:10142:6fa2293ea2788270",
+            "niddk_type1:566:bc372fae18d7044c",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_type1:13961:3802a4736572eeac"
+          ],
+          "id": "a054",
+          "mapped": true,
+          "seconds": 0.02733270000317134
+        }
+      ]
+    },
+    "vector:40": {
+      "matched_at_5": 10,
+      "matched_at_8": 10,
+      "p50_seconds": 0.026640649997716537,
+      "p95_seconds": 0.0372563100001571,
+      "rows": [
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_type1:12285:85e4ea0819f9fa99",
+            "niddk_cgm:1255:c7d485b5e986307c",
+            "niddk_cgm:4603:bd89350e5417148f",
+            "niddk_cgm:2611:c1451e860cf3c7da",
+            "niddk_cgm:3643:69de394d9e0e9d9a",
+            "niddk_cgm:2165:5587afe0ae5e5955",
+            "niddk_cgm:6443:bd9d677b33df7857",
+            "niddk_management:6544:a2f9067fa7b229f4"
+          ],
+          "id": "a001",
+          "mapped": true,
+          "seconds": 0.024988999997731298
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d",
+            "niddk_type2:3754:e1f531f1ffb59ac9",
+            "niddk_management:4152:545a888c34ffb955",
+            "niddk_hypoglycemia:2584:872b8077adf2c65e",
+            "niddk_type1:4645:84fbdd02fba4c216",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "niddk_diet_activity:13521:758b443465ead7de"
+          ],
+          "id": "a006",
+          "mapped": true,
+          "seconds": 0.03036920000158716
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_management:2790:9b5e72e7edbcb247",
+            "niddk_diet_activity:4701:8db7591821d6ab90",
+            "niddk_management:15755:f1f282b592d7cd79",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_management:14997:c3a45ae1735695a8",
+            "niddk_diet_activity:4423:b9c35f05933d0add",
+            "niddk_type1:17803:752902426ac60b76",
+            "niddk_diet_activity:3982:823eca226718762d"
+          ],
+          "id": "a012",
+          "mapped": true,
+          "seconds": 0.02657349999935832
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_eye:10869:34881166d4d03195",
+            "niddk_complications:1330:87efc3428e6a8504",
+            "niddk_eye:7765:8a008bfc4fbde283",
+            "niddk_eye:553:62411bf245de2014",
+            "niddk_eye:0:fa0ad2cdf53421c5",
+            "niddk_eye:7061:c5faefac527dffe4",
+            "niddk_eye:1512:183ce3294123cae6",
+            "niddk_eye:3827:f6cc97ef53a9c554"
+          ],
+          "id": "a015",
+          "mapped": true,
+          "seconds": 0.03807349999988219
+        },
+        {
+          "all_at_5": false,
+          "all_at_8": false,
+          "chunk_ids": [
+            "niddk_hypoglycemia:6883:cf6735e11c9d3282",
+            "niddk_hypoglycemia:3197:d3c532ba2ba18087",
+            "niddk_hypoglycemia:5205:7a6adf5f2dc94860",
+            "niddk_complications:313:4dd9f45e5771f6d5",
+            "niddk_management:10111:08cafd2eab8199bd",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_hypoglycemia:0:b647b325e6ac6c09",
+            "niddk_hypoglycemia:1678:93ba141f615fd3ed"
+          ],
+          "id": "a024",
+          "mapped": true,
+          "seconds": 0.03658770000038203
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_kidney:4163:b53507880b222cfc",
+            "niddk_heart:2078:f1925594dd127a88",
+            "niddk_kidney:6419:b1d08eae92284b4f",
+            "niddk_kidney:1747:7c0f99cf29c45515",
+            "niddk_kidney:0:5b65ada5c4cfc720",
+            "niddk_heart:5771:87db2753bfad3854",
+            "niddk_heart:3701:c6c2fb73bc3072f9"
+          ],
+          "id": "a025",
+          "mapped": true,
+          "seconds": 0.026707799996074755
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_neuropathy:393:fbd5fed18fac17c2",
+            "niddk_neuropathy:0:a781fe20839ff1cd",
+            "niddk_neuropathy:682:77cfa16401098a32",
+            "niddk_neuropathy:933:9f26f380fa558f19",
+            "niddk_neuropathy:1187:d9ea10379d9bff53",
+            "niddk_complications:624:e35f298bd76eacbf",
+            "niddk_neuropathy:1474:0d13ef3af23e590c",
+            "niddk_neuropathy:2127:5220a9a139ab217e"
+          ],
+          "id": "a031",
+          "mapped": true,
+          "seconds": 0.02237530000275001
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_heart:1031:5cb61d9ac5896bcc",
+            "niddk_type2:514:f38c1c1768ca1d75",
+            "niddk_heart:2402:4300a695f580dbc3",
+            "niddk_hypoglycemia:592:ecb112ad22db58b2",
+            "niddk_overview:0:d95036da73fd7dde",
+            "niddk_kidney:1439:cb6f2b92008b62da",
+            "niddk_overview:2175:ee36dddfef9f7410",
+            "niddk_overview:3144:84e705eac83b4994"
+          ],
+          "id": "a034",
+          "mapped": true,
+          "seconds": 0.025065099995117635
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410",
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215",
+            "niddk_prevention:2382:49411c35618d6658",
+            "niddk_prediabetes:1520:9339d2d80fad141c",
+            "niddk_prediabetes:11851:2601a9b907e6983c",
+            "niddk_prediabetes:3974:945cf7b2f1017783"
+          ],
+          "id": "a036",
+          "mapped": true,
+          "seconds": 0.020054699998581782
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_prediabetes:658:84ca6a49624cfffc",
+            "niddk_prediabetes:0:67e8a900eac7be05",
+            "niddk_prediabetes:3974:945cf7b2f1017783",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_prediabetes:6770:9fc4ed6c167e9101",
+            "niddk_prediabetes:11851:2601a9b907e6983c",
+            "niddk_prediabetes:9474:89b479cf3d45a6b6",
+            "niddk_prediabetes:3132:a0c81bd0c84b4215"
+          ],
+          "id": "a037",
+          "mapped": true,
+          "seconds": 0.028817400001571514
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_prevention:3525:2fef1516e7a1a8f1",
+            "niddk_type2:4435:970fc3dfd7e37322",
+            "niddk_prevention:0:97fea7a748accdde",
+            "niddk_prevention:1134:688625822e1511a5",
+            "niddk_symptoms:11728:888567c238a07aef",
+            "niddk_prediabetes:10905:56e14ec5b7aad77f",
+            "niddk_complications:0:d40b78c84f9a5416",
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "id": "a042",
+          "mapped": true,
+          "seconds": 0.028214700003445614
+        },
+        {
+          "all_at_5": true,
+          "all_at_8": true,
+          "chunk_ids": [
+            "niddk_type1:10713:ca860c885325d549",
+            "niddk_type1:10142:6fa2293ea2788270",
+            "niddk_type1:11767:cd207d5cff5a839d",
+            "niddk_type1:13138:810f8bc7074d0aac",
+            "niddk_type1:566:bc372fae18d7044c",
+            "niddk_type1:13961:3802a4736572eeac",
+            "niddk_type1:11648:2b3957377e82c987",
+            "niddk_type1:12285:85e4ea0819f9fa99"
+          ],
+          "id": "a054",
+          "mapped": true,
+          "seconds": 0.02417289999721106
+        }
+      ]
+    }
+  },
+  "version": "v2-initial"
+}

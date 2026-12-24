@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "reference_manifest_sha256": "8babaeb116ed72ab6a087d68e07436c79cce531faf11db94604ab401632c221f",
+  "reference_preserved": true,
+  "chunks_and_graph_sha256_match": true,
+  "embedding_files_verified": 11,
+  "cached_vectors_used": false,
+  "vector_shape": [
+    344,
+    384
+  ],
+  "vector_sha256_match": true,
+  "max_vector_difference": 0.0,
+  "vector_tolerance": {
+    "atol": 1e-06,
+    "rtol": 1e-05
+  }
+}

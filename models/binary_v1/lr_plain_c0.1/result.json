@@ -1,0 +1,35 @@
+{
+  "model_id": "lr_plain_c0.1",
+  "family": "lr",
+  "config": {
+    "id": "lr_plain_c0.1",
+    "family": "lr",
+    "balanced": false,
+    "C": 0.1,
+    "seed": 2025
+  },
+  "selection_eligible": true,
+  "threshold": 0.15202214658964253,
+  "seconds": 0.7478993000113405,
+  "validation": {
+    "ap": 0.39532159792610755,
+    "roc_auc": 0.8056259720967277,
+    "brier": 0.10833495594875474,
+    "accuracy": 0.7188188188188188,
+    "recall": 0.7500329771797916,
+    "precision": 0.31879345144651267,
+    "specificity": 0.7132337322098704,
+    "flag_rate": 0.3570770770770771,
+    "false_alarms_per_100": 24.324324324324323,
+    "confusion": [
+      [
+        30219,
+        12150
+      ],
+      [
+        1895,
+        5686
+      ]
+    ]
+  }
+}

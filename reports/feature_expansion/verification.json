@@ -1,0 +1,6 @@
+{
+  "train_validation_jurisdictions_disjoint": true,
+  "oof_complete": true,
+  "reloaded_models_checked": 4,
+  "original_test_hash_verified": true
+}

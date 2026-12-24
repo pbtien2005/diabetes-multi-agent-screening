@@ -1,0 +1,469 @@
+column,y2021,y2023,y2025,codebook_label,codebook_section,topic,attribute,lowest_answered_share,reason_excluded
+ACEADNED,True,True,True,Did an adult make sure basic needs were met,Adverse Childhood Experiences,Chuyên đề khác,,0.1274,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEADSAF,True,True,True,Did an adult make you feel safe and protected,Adverse Childhood Experiences,Chuyên đề khác,,0.1276,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEDEPRS,True,True,True,"Live With Anyone Depressed, Mentally Ill, Or Suicidal?",Adverse Childhood Experiences,Chuyên đề khác,,0.1293,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEDIVRC,True,True,True,Were Your Parents Divorced/Separated?,Adverse Childhood Experiences,Chuyên đề khác,,0.1288,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEDRINK,True,True,True,Live With a Problem Drinker/Alcoholic?,Adverse Childhood Experiences,Chuyên đề khác,,0.1291,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEDRUGS,True,True,True,Live With Anyone Who Used Illegal Drugs or Abused Prescriptions?,Adverse Childhood Experiences,Chuyên đề khác,,0.129,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEHURT1,True,True,True,How Often Did A Parent Physically Hurt You In Any Way?,Adverse Childhood Experiences,Chuyên đề khác,,0.1285,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEHVSEX,True,True,True,How Often Did Anyone Ever Force You to Have Sex?,Adverse Childhood Experiences,Chuyên đề khác,,0.1279,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEPRISN,True,True,True,Live With Anyone Who Served Time in Prison or Jail?,Adverse Childhood Experiences,Chuyên đề khác,,0.1289,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACEPUNCH,True,True,True,How Often Did Your Parents Beat Each Other Up?,Adverse Childhood Experiences,Chuyên đề khác,,0.1287,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACESWEAR,True,True,True,How Often Did A Parent Swear At You?,Adverse Childhood Experiences,Chuyên đề khác,,0.1284,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACETOUCH,True,True,True,How Often Did Anyone Ever Touch You Sexually?,Adverse Childhood Experiences,Chuyên đề khác,,0.1282,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACETTHEM,True,True,True,How Often Did Anyone Make You Touch Them Sexually?,Adverse Childhood Experiences,Chuyên đề khác,,0.128,Chỉ hỏi ở một số bang hoặc một nhóm người
+ACTIN13_,False,True,False,Estimated Activity Intensity for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+ACTIN23_,False,True,False,Estimated Activity Intensity for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+ADDEPEV3,True,True,True,(Ever told) you had a depressive disorder,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,ADDEPEV3,,
+ALCDAY4,False,True,True,Days in past 30 had alcoholic beverage,Alcohol Consumption,Lối sống,ALCDAY,,
+ALCDAY5,True,False,False,Days in past 30 had alcoholic beverage,Alcohol Consumption,Lối sống,ALCDAY,,
+ARTHDIS2,True,True,True,Does Arthritis Affect Whether You Work,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,,0.0444,Chỉ hỏi ở một số bang hoặc một nhóm người
+ARTHEDU,True,True,True,Ever Taken Class in Managing Arthritis or Joint Symptoms,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,,0.0445,Chỉ hỏi ở một số bang hoặc một nhóm người
+ARTHEXER,True,True,True,Dr. Suggest Use of Physical Activity or Exercise for Arthritis or Joint Symptoms,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,,0.0445,Chỉ hỏi ở một số bang hoặc một nhóm người
+ASPIRIN,False,True,False,How often do you take an aspirin,Aspirin for CVD Prevention,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+ASTHMA3,True,True,True,Ever Told Had Asthma,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,ASTHMA3,,
+ASTHNOW,True,True,True,Still Have Asthma,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,,0.1398,Chỉ hỏi ở một số bang hoặc một nhóm người
+AVEDRNK3,True,True,False,Avg alcoholic drinks per day in past 30,Alcohol Consumption,Lối sống,AVEDRNK,,
+AVEDRNK4,False,False,True,Avg alcoholic drinks per day in past 30,Alcohol Consumption,Lối sống,AVEDRNK,,
+BIRTHSEX,True,True,False,Are you male or female?,Sex at Birth,Thông tin cá nhân,,,Không có cùng tên cột ở cả ba năm
+BLDSTFIT,True,True,False,Was test part of Cologuard test?,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+BLDSUGAR,True,False,False,How Often Check Blood for Glucose,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+BLIND,True,True,True,Blind or Diﬃculty seeing,Disability,Tình trạng sức khỏe và bệnh mạn tính,BLIND,,
+BPHIGH6,True,True,True,Ever Told Blood Pressure High,Hypertension Awareness,Tình trạng sức khỏe và bệnh mạn tính,BPHIGH6,,
+BPMEDS,True,False,False,Currently Taking Blood Pressure Medication,Hypertension Awareness,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+BPMEDS1,False,True,True,Currently Taking Prescription Blood Pressure Medication,Hypertension Awareness,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CADULT1,True,True,True,Are you 18 years of age or older?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+CAGEG,True,True,True,Four level child age,Child Weighting Variables,Quản lý khảo sát,,0.0664,"Quản lý khảo sát, không nói về sức khỏe"
+CAREGIV1,True,True,True,Provided regular care for family or friend,Caregiver,Chuyên đề khác,,0.1171,Chỉ hỏi ở một số bang hoặc một nhóm người
+CASTHDX2,True,True,True,Hlth pro ever said child has asthma,Childhood Asthma Prevalence,Chuyên đề khác,,0.0796,Chỉ hỏi ở một số bang hoặc một nhóm người
+CASTHNO2,True,True,True,Child still have asthma?,Childhood Asthma Prevalence,Chuyên đề khác,,0.0082,Chỉ hỏi ở một số bang hoặc một nhóm người
+CCLGHOUS,True,True,True,Do you live in college housing?,Cell Phone Introduction,Quản lý khảo sát,,0.0028,"Quản lý khảo sát, không nói về sức khỏe"
+CDASSIST,True,False,False,Need assistance with day-to_day activities due to confusion or memory loss,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDDISCU1,False,True,True,Have you discussed your diﬃculties with thinking with a health care provider?,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDDISCUS,True,False,False,Have you discussed your confusion or memory loss with a health care professional?,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDHELP,True,False,False,When you need help with day-to-day activities are you able to get it,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDHOUS1,False,True,True,Given up day-to-day chores due to diﬃculties with thinking or memory,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDHOUSE,True,False,False,Given up day-to-day chores due to confusion or memory loss,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDSOCIA1,False,True,True,Does diﬃculties with thinking or memory interfere with work or social activities,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDSOCIAL,True,False,False,Does confusion or memory loss interfere with work or social activities,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CDWORRY,False,True,True,Are you worried about these diﬃculties with thinking or memory?,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CELLFON5,True,True,True,Is this a cell phone?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+CELLSEX,True,False,False,Are you male or female?,Cell Phone Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CELLSEX2,False,True,False,Are you male or female?,Cell Phone Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CELLSEX4,False,False,True,Are you male or female?,Cell Phone Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CELPHON1,True,True,True,Cellular Telephone,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+CELSXBRT,False,True,False,,,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CERVSCRN,True,True,False,Have you ever had a cervical cancer screening test?,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+CHCCOPD3,True,True,True,Ever told you had C.O.P.D. emphysema or chronic bronchitis?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,CHCCOPD3,,
+CHCKDNY2,True,True,True,Ever told you have kidney disease?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,CHCKDNY2,,
+CHCOCNC1,False,True,True,(Ever told) (you had) melanoma or any other types of cancer?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,OTHER_CANCER,,
+CHCOCNCR,True,False,False,(Ever told) you had any other types of cancer?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,OTHER_CANCER,,
+CHCSCNC1,False,True,True,(Ever told) (you had) skin cancer that is not melanoma?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,SKIN_CANCER,,
+CHCSCNCR,True,False,False,(Ever told) you had skin cancer?,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,SKIN_CANCER,,
+CHECKUP1,True,True,True,Length of time since last routine checkup,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",CHECKUP1,,
+CHILDREN,True,True,True,Number of Children in Household,Demographics,Thông tin cá nhân,CHILDREN,,
+CHKHEMO3,True,True,True,Times Checked for Glycosylated Hemoglobin,Diabetes,Đái tháo đường và tiền đái tháo đường,,0.0512,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+CHOLCHK3,True,True,True,How Long since Cholesterol Checked,Cholesterol Awareness,Tình trạng sức khỏe và bệnh mạn tính,,0.9927,Có thể là hệ quả của việc đã được chẩn đoán
+CHOLMED3,True,True,True,Currently taking medicine for high cholesterol,Cholesterol Awareness,Tình trạng sức khỏe và bệnh mạn tính,,0.8416,Có thể là hệ quả của việc đã được chẩn đoán
+CIMEMLO1,False,True,True,Have you experienced diﬃculties with thinking or memory that is happening more often or is getting worse?,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CIMEMLOS,True,False,False,Have you experienced confusion or memory loss that is happening more often or is getting worse?,Cognitive Decline,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CNCRAGE,True,True,True,Age Told Had Cancer,Cancer Survivorship: Type of Cancer,Tình trạng sức khỏe và bệnh mạn tính,,0.0203,Chỉ hỏi ở một số bang hoặc một nhóm người
+CNCRDIFF,True,True,True,How Many Types of Cancer?,Cancer Survivorship: Type of Cancer,Tình trạng sức khỏe và bệnh mạn tính,,0.0208,Chỉ hỏi ở một số bang hoặc một nhóm người
+CNCRTYP1,True,False,False,Type of Cancer,Cancer Survivorship: Type of Cancer,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+CNCRTYP2,False,True,True,Type of Cancer,Cancer Survivorship: Type of Cancer,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+COLGHOUS,True,True,True,Do you live in college housing?,Land Line Introduction,Quản lý khảo sát,,0.0,"Quản lý khảo sát, không nói về sức khỏe"
+COLGSEX,True,False,False,Are you male or female?,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+COLNCNCR,True,True,False,Ever had any other kind of test for colorectal cancer,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COLNSIGM,True,True,False,"Ever had a colonoscopy, sigmoidoscopy, or both",Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COLNTES1,True,True,False,How long since you had colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COVACGE1,False,True,False,Will you get COVID-19 vaccination?,COVID Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COVIDACT,False,True,False,Do long-term symptoms reduce ability to carry out activities?,Long-term COVID Effects,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+COVIDNU2,False,True,False,Number of COVID-19 vaccinations received,COVID Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COVIDPO1,False,True,False,Have you ever tested positive for COVID-19?,Long-term COVID Effects,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+COVIDSM1,False,True,False,Do you currently have Covid-19 symptoms?,Long-term COVID Effects,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+COVIDVA1,False,True,True,Received at least one COVID-19 vaccination,COVID Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+COVIDWHN,False,False,True,Month/Year of most recent COVID-19 vaccination,COVID Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+CPDEMO1B,True,False,False,Do you have a cell phone for personal use?,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CPDEMO1C,False,True,True,Do you have a cell phone for your personal use?,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+CRGVALZD,True,True,True,Does Person Being Cared For Have Alzheimer´s Disease?,Caregiver,Chuyên đề khác,,0.0232,Chỉ hỏi ở một số bang hoặc một nhóm người
+CRGVEXPT,True,True,False,Do you expect to have a relative you will need to provide care for?,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVHOU1,True,True,False,Managed household tasks,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVHOU2,False,False,True,Managed household tasks,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVHRS1,True,True,False,How Many Hours Do You Provide Care For Person?,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVHRS2,False,False,True,How Many Hours Do You Provide Care For Person?,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVLNG1,True,True,False,How Long Provided Care For Person.,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVLNG2,False,False,True,How Long Provided Care For Person.,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVNURS,False,False,True,Help with Nursing or Medical Tasks,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVPER1,True,True,False,Managed personal care,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVPER2,False,False,True,Managed personal care,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVPRB3,True,True,False,"What Is The Major Health Problem, Illness, Disability For Care For Person?",Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVPRB4,False,False,True,"What Is The Main Health Problem, Illness, Disability For Care For Person?",Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVREL4,True,True,False,Relationship Of Person To Whom You Are Giving Care?,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRGVREL5,False,False,True,Relationship Of Person To Whom You Are Giving Care?,Caregiver,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+CRVCLCNC,True,True,False,Time since last cervical cancer screening test,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+CRVCLHPV,True,True,False,Have an H.P.V. test and recent cervical cancer screening,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+CRVCLPAP,True,True,False,Have a PAP test and recent cervical cancer screening,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+CSRVCLIN,True,True,True,Participate In Clinical Trial As Part Of Cancer Treatment?,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVCTL2,True,True,True,Is Pain Under Control?,Cancer Survivorship: Pain Management,Tình trạng sức khỏe và bệnh mạn tính,,0.0005,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVDEIN,True,True,True,Ever Denied Insurance Coverage Because Of Your Cancer?,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVDOC1,True,True,True,What Type of Doctor Provides Majority of Your Care,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVINSR,True,True,True,Did Health Insurance Pay For All Of Your Cancer Treatment,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVINST,True,True,True,Instructions Written or Printed,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0031,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVPAIN,True,True,True,Currently Have Physical Pain From Cancer Or Treatment?,Cancer Survivorship: Pain Management,Tình trạng sức khỏe và bệnh mạn tính,,0.0064,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVRTRN,True,True,True,Ever Receive Instructions From A Doctor For Follow-Up Check-Ups,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVSUM,True,True,True,Did You Receive a Summary of Cancer Treatments Received,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0042,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSRVTRT3,True,True,True,Currently Receiving Treatment for Cancer,Cancer Survivorship: Course of Treatment,Tình trạng sức khỏe và bệnh mạn tính,,0.0085,Chỉ hỏi ở một số bang hoặc một nhóm người
+CSTATE1,True,True,True,Do you currently live in (state) ?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+CTELENM1,True,True,True,Correct telephone number?,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+CTELNUM1,True,True,True,Correct Phone Number?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+CVDCRHD4,True,True,True,Ever Diagnosed with Angina or Coronary Heart Disease,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,CVDCRHD4,,
+CVDINFR4,True,True,True,Ever Diagnosed with Heart Attack,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,CVDINFR4,,
+CVDSTRK3,True,True,True,Ever Diagnosed with a Stroke,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,CVDSTRK3,,
+DEAF,True,True,True,Are you deaf or do you have serious diﬃculty hearing?,Disability,Tình trạng sức khỏe và bệnh mạn tính,DEAF,,
+DECIDE,True,True,True,Diﬃculty Concentrating or Remembering,Disability,Tình trạng sức khỏe và bệnh mạn tính,DECIDE,,
+DIABAGE3,True,False,False,Age When Told Had Diabetes,Chronic Health Conditions,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABAGE4,False,True,True,Age When First Told You Had Diabetes,Chronic Health Conditions,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABEDU,True,False,False,Ever Taken Class in Managing Diabetes,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABEDU1,False,True,True,When was the last time you took a course or class in how to manage your diabetes?,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABETE4,True,True,True,(Ever told) you had diabetes,Chronic Health Conditions,Đái tháo đường và tiền đái tháo đường,,1.0,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABEYE,True,False,False,Ever Told Diabetes Has Affected Eyes,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABEYE1,False,True,True,When was the last time they took a photo of the back of your eye?,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIABTYPE,False,True,True,What type of diabetes do you have?,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DIFFALON,True,True,True,Diﬃculty Doing Errands Alone,Disability,Tình trạng sức khỏe và bệnh mạn tính,DIFFALON,,
+DIFFDRES,True,True,True,Diﬃculty Dressing or Bathing,Disability,Tình trạng sức khỏe và bệnh mạn tính,DIFFDRES,,
+DIFFWALK,True,True,True,Diﬃculty Walking or Climbing Stairs,Disability,Tình trạng sức khỏe và bệnh mạn tính,DIFFWALK,,
+DISPCODE,True,True,True,Final Disposition,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+DOCTDIAB,True,False,False,Times Seen Health Professional for Diabetes,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+DRADVISE,True,False,True,Doctor Advised Reduced Sodium/Salt Intake,Sodium or Salt-Related Behavior,Lối sống,,,Không có cùng tên cột ở cả ba năm
+DRNK3GE5,True,True,True,Binge Drinking,Alcohol Consumption,Lối sống,DRNK3GE5,,
+DRNKANY5,True,False,False,Drink any alcoholic beverages in past 30 days,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+DRNKANY6,False,True,True,Drink any alcoholic beverages in past 30 days,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+DRNKDRI2,False,True,False,Did you drive after having too much to drink in the past 30 days?,Seatbelt Use and Drinking and Driving,Lối sống,,,Không có cùng tên cột ở cả ba năm
+DROCDY3_,True,False,False,Computed drink-occasions-per-day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+DROCDY4_,False,True,True,Computed drink-occasions-per-day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+ECIGNOW1,True,False,False,"Do you now use e-cigarettes, every day, some days, or not at all?",Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+ECIGNOW2,False,True,False,"Do you now use e-cigarettes, or vaping products every day, some days, or not at all?",Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+ECIGNOW3,False,False,True,"Do you now use e-cigarettes, or vaping products every day, some days, or not at all?",Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+EDUCA,True,True,True,Education Level,Demographics,Thông tin cá nhân,EDUCA,,
+EMPLOY1,True,True,True,Employment Status,Demographics,Thông tin cá nhân,EMPLOY1,,
+EMTSUPRT,False,True,True,How often get emotional support needed,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+EXERANY2,True,True,True,Exercise in Past 30 Days,Exercise (Physical Activity),Lối sống,EXERANY2,,
+EXERHMM1,False,True,False,"Minutes or Hours Walking, Running, Jogging, or Swimming",Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EXERHMM2,False,True,False,"Minutes or Hours Walking, Running, Jogging, or Swimming",Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EXEROFT1,False,True,False,"How Many Times Walking, Running, Jogging, or Swimming",Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EXEROFT2,False,True,False,"How Many Times Walking, Running, Jogging, or Swimming",Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EXRACT12,False,True,False,Type of Physical Activity,Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EXRACT22,False,True,False,Other Type of Physical Activity Giving Most Exercise During Past Month,Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+EYEEXAM1,True,True,True,Last Eye Exam Where Pupils Were Dilated,Diabetes,Đái tháo đường và tiền đái tháo đường,,0.0512,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+FALL12MN,False,True,False,Had Fall Past Twelve Months,Falls,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+FALLINJ5,False,True,False,Injured in Fall or Had to see Doctor,Falls,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+FC601_,False,True,False,Estimated Functional Capacity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+FEETCHK,True,False,False,Times Feet Check for Sores/irritations,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+FEETCHK3,True,False,False,How Often Check Feet for Sores or Irritations,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+FEETSORE,False,True,True,Ever Had Feet Sores or Irritations Lasting More Than Four Weeks,Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+FIREARM5,True,True,True,Any Firearms in Home,Firearm Safety,Chuyên đề khác,,0.0698,Chỉ hỏi ở một số bang hoặc một nhóm người
+FIRSTAID,False,True,False,First Aid for Heart Attack and Stroke,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+FLSHTMY3,True,True,True,When did you receive your most recent seasonal flu shot/spray?,Immunization,"Khám bệnh, tiêm chủng và tầm soát",,0.4126,Chỉ hỏi ở một số bang hoặc một nhóm người
+FLUSHOT7,True,True,True,Adult flu shot/spray past 12 mos,Immunization,"Khám bệnh, tiêm chủng và tầm soát",,0.9284,Có thể là hệ quả của việc đã được chẩn đoán
+FMONTH,True,True,True,File Month,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+FOODSTMP,False,True,True,During the past 12 months have you received food stamps,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+FRENCHF1,True,False,True,How often do you eat french fries or fried potatoes?,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+FRNCHDA_,True,False,True,Computed French Fry intake in times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+FRUIT2,True,False,True,How many times did you eat fruit?,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+FRUITJU2,True,False,True,How many times did you drink 100 percent PURE fruit juices?,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+FRUTDA2_,True,False,True,Computed Fruit intake in times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+FTJUDA2_,True,False,True,Computed Fruit Juice intake in times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+FVGREEN1,True,False,True,How many times did you eat dark green vegetables?,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+GENHLTH,True,True,True,General Health,Health Status,Tình trạng sức khỏe và bệnh mạn tính,GENHLTH,,
+GRENDA1_,True,False,True,Computed Dark Green Vegetable intake in times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+GUNLOAD,True,True,True,Any Firearms Loaded,Firearm Safety,Chuyên đề khác,,0.0278,Chỉ hỏi ở một số bang hoặc một nhóm người
+HADHYST2,True,True,False,Had Hysterectomy,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HADMAM,True,True,False,Have You Ever Had a Mammogram,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HADSEX,False,False,True,Have you had sexual intercourse?,Family Planning,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HADSIGM4,True,True,False,Ever Had Sigmoidoscopy/Colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HASYMP1,False,True,False,Heart Attack Symptoms - Jaw/Back/Neck Pain,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HASYMP2,False,True,False,Heart Attack Symptoms - Weak/Light-headed/Faint,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HASYMP3,False,True,False,Heart Attack Symptoms - Chest Pain/Discomfort,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HASYMP4,False,True,False,Heart Attack Symptoms - Vision Problems,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HASYMP5,False,True,False,Heart Attack Symptoms - Pain or Discomfort in Arms/Shoulder,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HASYMP6,False,True,False,Heart Attack Symptoms - Shortness of Breath,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HAVARTH4,False,True,True,Told Had Arthritis,Chronic Health Conditions,Tình trạng sức khỏe và bệnh mạn tính,HAVARTH,,
+HAVARTH5,True,False,False,Told Had Arthritis,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,HAVARTH,,
+HAVECFS,True,False,False,Still have Chronic Fatigue Syndrome or Myalgic Encephalomyelitis,ME/CFS,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+HAVEHEPB,True,False,False,Told had hepatitis B,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+HAVEHEPC,True,False,False,Still have Hepatitis C,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+HEATTBCO,False,True,True,Have you heard of heated tobacco products?,Other Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+HEIGHT3,True,True,True,Reported Height in Feet and Inches,Demographics,Thông tin cá nhân,,0.9704,Trùng hoặc gần trùng với thuộc tính đã giữ
+HHADULT,True,True,True,Number of Adults in Household,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+HIVTST7,True,True,True,Ever tested H.I.V.,HIV/AIDS,"Khám bệnh, tiêm chủng và tầm soát",HIVTST7,,
+HIVTSTD3,True,True,True,Month and Year of Last HIV Test,HIV/AIDS,"Khám bệnh, tiêm chủng và tầm soát",,0.2928,Chỉ hỏi ở một số bang hoặc một nhóm người
+HOMBPCHK,True,False,True,Told check blood pressure at home,Home/ Self-measured Blood Pressure,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HOMRGCHK,True,False,True,Regularly check blood pressure at home,Home/ Self-measured Blood Pressure,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HOWLONG,True,True,False,How Long since Last Mammogram,Breast and Cervical Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+HOWSAFE1,False,False,True,Neighborhood Safe From Crime,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+HPVADSHT,True,True,True,How many HPV shots did you receive?,HPV - Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,0.0053,Chỉ hỏi ở một số bang hoặc một nhóm người
+HPVADVC4,True,True,True,Have you ever had an H.P.V. vaccination?,HPV - Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,0.0204,Chỉ hỏi ở một số bang hoặc một nhóm người
+HTIN4,True,True,True,Computed Height in Inches,Calculated Variables,Biến CDC tính sẵn,HTIN4,,
+HTM4,True,True,True,Computed Height in Meters,Calculated Variables,Biến CDC tính sẵn,,0.9446,Trùng hoặc gần trùng với thuộc tính đã giữ
+ICFQSTVR,False,False,True,,,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+IDATE,True,True,True,Interview Date,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+IDAY,True,True,True,Interview Day,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+IMFVPLA2,True,False,False,Where did you get your last flu shot/vaccine?,Immunization,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+IMFVPLA4,False,True,False,Where did you get your last flu shot/vaccine?,Place of Flu Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+IMONTH,True,True,True,Interview Month,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+INCOME3,True,True,True,Income Level,Demographics,Thông tin cá nhân,INCOME3,,
+INDORTAN,False,True,False,Times used an indoor tanning device,Indoor Tanning,Lối sống,,,Không có cùng tên cột ở cả ba năm
+INSULIN1,True,True,True,Now Taking Insulin,Diabetes,Đái tháo đường và tiền đái tháo đường,,0.0513,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+IYEAR,True,True,True,Interview Year,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+JOINPAI2,True,True,True,How Bad Was Joint Pain,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,,0.0443,Chỉ hỏi ở một số bang hoặc một nhóm người
+LADULT1,True,True,True,Are you 18 years of age or older?,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+LANDLINE,True,True,True,Do you also have a landline telephone?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+LANDSEX,True,False,False,Are you male or female?,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+LANDSEX2,False,True,False,Are you male or female?,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+LANDSEX4,False,False,True,Are you male or female?,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+LASTSIG4,True,True,False,Time Since Last Sigmoidoscopy/Colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+LASTSMK2,True,True,True,Interval Since Last Smoked,Tobacco Cessation,Lối sống,,0.1077,Chỉ hỏi ở một số bang hoặc một nhóm người
+LCSCTSC1,False,True,False,Did you have a CT or CAT scan?,Lung Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+LCSCTSCN,True,False,False,Did you have a CT or CAT scan?,Lung Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+LCSCTWHN,False,True,False,When did you have your most recent CT or CAT scan?,Lung Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+LCSFIRST,True,True,False,How old when you first started smoking?,Lung Cancer Screening,Lối sống,,,Không có cùng tên cột ở cả ba năm
+LCSLAST,True,True,False,How old when you last smoked?,Lung Cancer Screening,Lối sống,,,Không có cùng tên cột ở cả ba năm
+LCSNUMCG,True,True,False,"On average, how many cigarettes do you smoke each day?",Lung Cancer Screening,Lối sống,,,Không có cùng tên cột ở cả ba năm
+LCSSCNCR,False,True,False,Were any CT or CAT scans done to check for lung cancer?,Lung Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+LMTJOIN3,True,True,True,Limited Because of Joint Symptoms,Arthritis,Tình trạng sức khỏe và bệnh mạn tính,,0.0444,Chỉ hỏi ở một số bang hoặc một nhóm người
+LNDSXBRT,False,True,False,,,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+LOADULK2,True,True,True,Any Loaded Firearms Also Unlocked,Firearm Safety,Chuyên đề khác,,0.0099,Chỉ hỏi ở một số bang hoặc một nhóm người
+LSATISFY,False,True,True,Satisfaction with life,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+MARIJAN1,True,True,True,"During the past 30 days, on how many days did you use marijuana or cannabis?",Marijuana Use,Lối sống,,0.1739,Chỉ hỏi ở một số bang hoặc một nhóm người
+MARITAL,True,True,True,Marital Status,Demographics,Thông tin cá nhân,MARITAL,,
+MARJDAB,False,True,True,Did you dab marijuana or cannabis?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MARJEAT,False,True,True,Did you eat marijuana or cannabis?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MARJOTHR,False,True,True,Did you use marijuana or cannabis some other way?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MARJSMOK,False,True,True,Did you smoke marijuana or cannabis?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MARJVAPE,False,True,True,Did you vape marijuana or cannabis?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MAXDRNKS,True,True,True,Most drinks on single occasion past 30 days,Alcohol Consumption,Lối sống,MAXDRNKS,,
+MAXVO21_,False,True,False,Estimated Age-Sex Specific Maximum Oxygen Consumption,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+MEDCOST1,True,True,True,Could Not Afford To See Doctor,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",,1.0,"Đã thử ở vòng trước trên dữ liệu cũ, gần như không giúp mô hình"
+MEDSHEPB,True,False,False,Currently taking medicine for hepatitis B,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+MENTCIGS,False,True,True,Do you usually smoke menthol cigarettes?,Other Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MENTECIG,False,True,True,Do you usually use menthol e-cigarettes?,Other Tobacco Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+MENTHLTH,True,True,True,Number of Days Mental Health Not Good,Healthy Days,Tình trạng sức khỏe và bệnh mạn tính,MENTHLTH,,
+METVL12_,False,True,False,Activity MET Value for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+METVL22_,False,True,False,Activity MET Value for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+MSCODE,True,True,True,Metropolitan Status Code,Weighting Variables,Quản lý khảo sát,,0.1815,"Quản lý khảo sát, không nói về sức khỏe"
+NOBCUSE9,False,False,True,What was main reason for not doing anything to keep you from getting pregnant?,Family Planning,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+NUMADULT,True,True,True,Number of Adults in Household,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+NUMBURN3,False,True,False,Number Of Sunburns In Past 12 Months,Excess Sun Exposure,Lối sống,,,Không có cùng tên cột ở cả ba năm
+NUMHHOL3,True,False,False,Household Telephones,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+NUMHHOL4,False,True,True,Household Landline Telephones,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+NUMMEN,True,False,False,Number of Adult men in Household,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+NUMPHON3,True,False,False,Residential Phones,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+NUMPHON4,False,True,True,Residential Landline Phones,Demographics,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+NUMWOMEN,True,False,False,Number of Adult women in Household,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+PA3MIN_,False,True,False,Minutes of total Physical Activity per week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PA3VIGM_,False,True,False,Minutes of total Vigorous Physical Activity per week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PADUR1_,False,True,False,Minutes of First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PADUR2_,False,True,False,Minutes of Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAFREQ1_,False,True,False,Physical Activity Frequency per Week for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAFREQ2_,False,True,False,Physical Activity Frequency per Week for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAMIN13_,False,True,False,Minutes of Physical Activity per week for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAMIN23_,False,True,False,Minutes of Physical Activity per week for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAMISS3_,False,True,False,Missing Physical Activity Data,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAVIG13_,False,True,False,Minutes of Vigorous Physical Activity per week for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PAVIG23_,False,True,False,Minutes of Vigorous Physical Activity per week for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+PCPSARS2,True,True,True,What was the MAIN reason you had this PSA test?,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,0.0026,Chỉ hỏi ở một số bang hoặc một nhóm người
+PCSTALK,True,False,False,Did you talk about the advantages or disadvantages of P.S.A. test,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+PCSTALK2,False,True,True,Did you talk about the advantages or disadvantages of P.S.A. test,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+PDIABTS1,False,True,True,When was your last blood test for high blood sugar?,Pre-Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+PDIABTST,True,False,False,Had a test for high blood sugar or diabetes in the past three years?,Pre-Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+PERSDOC3,True,True,True,Have Personal Health Care Provider?,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",,1.0,Có thể là hệ quả của việc đã được chẩn đoán
+PFPPRVN4,False,False,True,Did you do anything to keep from getting pregnant?,Family Planning,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+PHYSHLTH,True,True,True,Number of Days Physical Health Not Good,Healthy Days,Tình trạng sức khỏe và bệnh mạn tính,PHYSHLTH,,
+PNEUVAC4,True,True,True,Pneumonia shot ever,Immunization,"Khám bệnh, tiêm chủng và tầm soát",,0.9259,Có thể là hệ quả của việc đã được chẩn đoán
+POORHLTH,True,True,True,Poor Physical or Mental Health,Healthy Days,Tình trạng sức khỏe và bệnh mạn tính,POORHLTH,,
+POTADA1_,True,False,True,Computed Potato Servings per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+POTATOE1,True,False,True,How Often Do You Eat Potatoes,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+PREDIAB1,True,False,False,Ever been told by a doctor or other health professional that you have pre-diabetes or borderline diabetes?,Pre-Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+PREDIAB2,False,True,True,Ever been told by a doctor or other health professional that you have pre-diabetes or borderline diabetes?,Pre-Diabetes,Đái tháo đường và tiền đái tháo đường,,,"Là nhãn, hoặc việc được hỏi phụ thuộc vào nhãn"
+PREGNANT,True,True,True,Pregnancy Status,Demographics,Thông tin cá nhân,PREGNANT,,
+PRIMINS1,False,True,False,What is Current Primary Source of Health Insurance?,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",INSURANCE,,
+PRIMINS2,False,False,True,What is Your Current Primary Source of Health Care Coverage?,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",INSURANCE,,
+PRIMINSR,True,False,False,What is Primary Source of Health Insurance?,Health Care Access,"Khám bệnh, tiêm chủng và tầm soát",INSURANCE,,
+PRIRHEPC,True,False,False,Were you treated for Hepatitis C prior to 2015,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+PSASUGS1,False,True,True,Who first suggested this P.S.A. test?,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+PSATEST1,True,True,True,Ever Had PSA Test,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,0.0052,Chỉ hỏi ở một số bang hoặc một nhóm người
+PSATIME1,True,True,True,Time Since Most Recent PSA Test,Prostate Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,0.0026,Chỉ hỏi ở một số bang hoặc một nhóm người
+PVTRESD1,True,True,True,Private Residence?,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+PVTRESD3,True,True,True,Do you live in a private residence?,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+QSTLANG,True,True,True,Language identifier,Questionnaire Language,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+QSTVER,True,True,True,Questionnaire Version Identifier,Questionnaire Version,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+RCSBORG1,False,False,True,Sex of child,Random Child Selection,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RCSGEND1,False,True,False,,,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RCSGENDR,True,False,False,Gender of child,Random Child Selection,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RCSRLTN2,True,True,True,Relationship to child,Random Child Selection,Chuyên đề khác,,0.0796,Chỉ hỏi ở một số bang hoặc một nhóm người
+RCSXBRTH,False,True,False,,,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RENTHOM1,True,True,True,Own or Rent Home,Demographics,Thông tin cá nhân,RENTHOM1,,
+RESPSLC1,False,True,True,Respondent selection,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+RESPSLCT,True,False,False,Respondent selection,Land Line Introduction,Quản lý khảo sát,,,Không có cùng tên cột ở cả ba năm
+RRATWRK2,False,True,False,How do you feel you were treated at work compared to people of other races in past 12 months?,Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RRCLASS3,False,True,False,How do other people usually classify you in this country?,Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RRCOGNT2,False,True,False,How often do you think about your race?,Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RRHCARE4,False,True,False,"When seeking health care past 12 months, was experience worse, same, better than people of other races?",Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RRPHYSM2,False,True,False,Times past 30 days felt physical symptoms because of treatment due to your race,Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RRTREAT,False,True,False,"Were you treated worse than, the same, or better than people of other races?",Reactions to Race,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+RSNMRJN2,True,False,False,What was the reason you used marijuana?,Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+SAFETIME,True,True,True,Safe time to talk,Cell Phone Introduction,Quản lý khảo sát,,0.7309,"Quản lý khảo sát, không nói về sức khỏe"
+SDHBILLS,False,True,True,Were you not able to pay your bills?,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDHEMPLY,False,True,True,Have you lost employment or had hours reduced?,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDHFOOD1,False,True,True,"How often did the food that you bought not last, and you didn’t have money to get more?",Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDHSTRE1,False,True,False,How often have you felt this kind of stress?,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDHTRNSP,False,True,True,"Has a lack of reliable transportation kept you from appointments, meetings, work, or getting things needed",Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDHUTILS,False,True,True,Were you not able to pay utility bills or threatened to lose service?,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDLONELY,False,True,True,How often do you feel lonely?,Social Determinants,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SDNATES1,True,True,False,How long since you had stool DNA,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+SEATBELT,False,True,False,How often use seatbelts in car?,Seatbelt Use and Drinking and Driving,Lối sống,,,Không có cùng tên cột ở cả ba năm
+SEQNO,True,True,True,Annual Sequence Number,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+SEXVAR,True,True,True,Sex of Respondent,Respondent Sex,Thông tin cá nhân,SEXVAR,,
+SHAREBP,True,False,True,How do you share your blood pressure numbers,Home/ Self-measured Blood Pressure,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+SHINGLE2,True,True,True,Have you ever had the shingles or zoster vaccine?,Shingles Vaccination,"Khám bệnh, tiêm chủng và tầm soát",,0.031,Chỉ hỏi ở một số bang hoặc một nhóm người
+SIGMTES1,True,True,False,How long since you had sigmoidoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+SLEPTIM1,False,False,True,How Much Time Do You Sleep,Inadequate Sleep,Lối sống,,,Không có cùng tên cột ở cả ba năm
+SMALSTOL,True,True,False,Ever had stool test?,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+SMOKDAY2,True,True,True,Frequency of Days Now Smoking,Tobacco Use,Lối sống,,0.3665,Trùng hoặc gần trùng với thuộc tính đã giữ
+SMOKE100,True,True,True,Smoked at Least 100 Cigarettes,Tobacco Use,Lối sống,SMOKE100,,
+SOFEMALE,True,True,True,Sexual orientation,Sexual Orientation,Thông tin cá nhân,,0.1056,Chỉ hỏi ở một số bang hoặc một nhóm người
+SOMALE,True,True,True,Sexual orientation,Sexual Orientation,Thông tin cá nhân,,0.0967,Chỉ hỏi ở một số bang hoặc một nhóm người
+STATERE1,True,True,True,Resident of State,Land Line Introduction,Quản lý khảo sát,,0.1845,"Quản lý khảo sát, không nói về sức khỏe"
+STOLTEST,True,True,False,How long since you had stool test?,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+STOOLDN1,True,False,False,Ever had stool DNA test?,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+STOOLDN2,False,True,False,Ever had stool DNA test?,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+STOPSMK2,True,True,True,Stopped Smoking in past 12 months,Tobacco Cessation,Lối sống,,0.0365,Chỉ hỏi ở một số bang hoặc một nhóm người
+STRENGTH,False,True,False,How many times did you do physical activities or exercises to STRENGTHEN your muscles?,Exercise (Physical Activity),Lối sống,,,Không có cùng tên cột ở cả ba năm
+STRFREQ_,False,True,False,Strength Activity Frequency per Week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+STRSYMP1,False,True,False,Stroke Symptoms - Confusion/Trouble speaking,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+STRSYMP2,False,True,False,Stroke Symptoms - Numbness or Weakness of Face/Arm/Leg,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+STRSYMP3,False,True,False,Stroke Symptoms - Vision Problems,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+STRSYMP4,False,True,False,Stroke Symptoms - Chest Pain/Discomfort,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+STRSYMP5,False,True,False,Stroke Symptoms - Trouble Walking/Dizziness/Loss of Balance,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+STRSYMP6,False,True,False,Stroke Symptoms - Severe Headache,Heart Attack and Stroke,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+SUNPRTCT,False,True,False,How often protect yourself from the sun,Excess Sun Exposure,Lối sống,,,Không có cùng tên cột ở cả ba năm
+TETANUS1,True,True,True,Received Tetanus Shot Since 2005?,Immunization,"Khám bệnh, tiêm chủng và tầm soát",,0.0297,Chỉ hỏi ở một số bang hoặc một nhóm người
+TOLDCFS,True,False,False,Told had Chronic Fatigue Syndrome (CFS) or (Myalgic Encephalomyelitis) ME,ME/CFS,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+TOLDHEPC,True,False,False,Told had Hepatitis C,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+TOLDHI3,True,True,True,Ever Told Cholesterol Is High,Cholesterol Awareness,Tình trạng sức khỏe và bệnh mạn tính,TOLDHI3,,
+TRETHEPC,True,False,False,Treated for Hepatitis C,Hepatitis Treatment,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+TRNSGNDR,True,True,False,Do you consider yourself to be transgender?,Sexual Orientation and Gender Identity (SOGI),Thông tin cá nhân,,,Không có cùng tên cột ở cả ba năm
+TYPCNT10,False,False,True,What did you do to keep you from getting pregnant?,Family Planning,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+USEMRJN3,True,False,False,,,Lối sống,,,Không có cùng tên cột ở cả ba năm
+USEMRJN4,False,True,True,"During the past 30 days, how did you primarily use marijuana?",Marijuana Use,Lối sống,,,Không có cùng tên cột ở cả ba năm
+USENOW3,True,True,True,Use of Smokeless Tobacco Products,Tobacco Use,Lối sống,USENOW3,,
+VCLNTES1,True,False,False,How long since you had virtual colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+VCLNTES2,False,True,False,How long since you had virtual colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+VEGEDA2_,True,False,True,Computed Other Vegetable intake in times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+VEGETAB2,True,False,True,How many times did you eat OTHER vegetables?,Fruits and Vegetables,Lối sống,,,Không có cùng tên cột ở cả ba năm
+VETERAN3,True,True,True,Are You A Veteran,Demographics,Thông tin cá nhân,VETERAN3,,
+VIRCOLO1,True,True,False,Ever had a virtual colonoscopy,Colorectal Cancer Screening,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+WEIGHT2,True,True,True,Reported Weight in Pounds,Demographics,Thông tin cá nhân,,0.973,Trùng hoặc gần trùng với thuộc tính đã giữ
+WHEREBP,True,False,True,Where do you get blood pressure taken,Home/ Self-measured Blood Pressure,"Khám bệnh, tiêm chủng và tầm soát",,,Không có cùng tên cột ở cả ba năm
+WKDAYOUT,False,True,False,How often outside on weekdays,Excess Sun Exposure,Lối sống,,,Không có cùng tên cột ở cả ba năm
+WKENDOUT,False,True,False,How often outside on weekends,Excess Sun Exposure,Lối sống,,,Không có cùng tên cột ở cả ba năm
+WORKCFS,True,False,False,How many hours a week are you been able to work,ME/CFS,Tình trạng sức khỏe và bệnh mạn tính,,,Không có cùng tên cột ở cả ba năm
+WTCHSALT,True,False,True,Watching Sodium or Salt Intake,Sodium or Salt-Related Behavior,Lối sống,,,Không có cùng tên cột ở cả ba năm
+WTKG3,True,True,True,Computed Weight in Kilograms,Calculated Variables,Biến CDC tính sẵn,WTKG3,,
+_AGE65YR,True,True,True,Reported age in two age groups calculated variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_AGE80,True,True,True,Imputed Age value collapsed above 80,Calculated Variables,Biến CDC tính sẵn,_AGE80,,
+_AGEG5YR,True,True,True,Reported age in five-year age categories calculated variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_AGE_G,True,True,True,Imputed age in six groups,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_AIDTST4,True,True,True,Ever been tested for HIV calculated variable,Calculated Variables,Biến CDC tính sẵn,,0.9013,Trùng hoặc gần trùng với thuộc tính đã giữ
+_ASTHMS1,True,True,True,Computed Asthma Status,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_BMI5,True,True,True,Computed body mass index,Calculated Variables,Biến CDC tính sẵn,_BMI5,,
+_BMI5CAT,True,True,True,Computed body mass index categories,Calculated Variables,Biến CDC tính sẵn,,0.8941,Trùng hoặc gần trùng với thuộc tính đã giữ
+_CASTHM1,True,True,True,Current Asthma Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_CHISPNC,True,True,True,"Child Hispanic, Latino/a, or Spanish origin calculated variable",Child Demographic Variables,Chuyên đề khác,,0.4429,Chỉ hỏi ở một số bang hoặc một nhóm người
+_CHLDCNT,True,True,True,Computed number of children in household,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_CHOLCH3,True,True,True,Cholesterol Checked Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Có thể là hệ quả của việc đã được chẩn đoán
+_CLLCPWT,True,True,True,Final child weight: Land-line and Cell-Phone data,Child Weighting Variables,Quản lý khảo sát,,0.0722,"Quản lý khảo sát, không nói về sức khỏe"
+_CPRACE1,True,False,False,Preferred Child Race Categories,Child Demographic Variables,Chuyên đề khác,,,Không có cùng tên cột ở cả ba năm
+_CRACE1,True,True,True,Child Non-Hispanic Race including Multiracial,Child Demographic Variables,Chuyên đề khác,,0.0805,Chỉ hỏi ở một số bang hoặc một nhóm người
+_CURECI1,True,False,False,Current E-cigarette User Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_CURECI2,False,True,False,Current E-cigarette User Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_CURECI3,False,False,True,Current E-cigarette User Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRDXAR2,False,True,True,Respondents diagnosed with arthritis,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRDXAR3,True,False,False,Respondents diagnosed with arthritis,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRNKDRV,False,True,False,Drinking and Driving,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRNKWK1,True,False,False,Computed number of drinks of alcohol beverages per week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRNKWK2,False,True,False,Computed number of drinks of alcohol beverages per week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DRNKWK3,False,False,True,Computed number of drinks of alcohol beverages per week,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_DUALCOR,True,True,True,Dual Phone Use Correction Factor,Weighting Variables,Quản lý khảo sát,,0.2882,"Quản lý khảo sát, không nói về sức khỏe"
+_DUALUSE,True,True,True,Dual Phone Use Categories,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_EDUCAG,True,True,True,Computed level of education completed categories,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_FLSHOT7,True,True,True,Flu Shot Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,0.3719,Có thể là hệ quả của việc đã được chẩn đoán
+_FRT16A,True,False,True,Reported consuming Fruit >16 per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_FRTLT1A,True,False,True,Consume Fruit 1 or more times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_FRTRES1,True,False,True,Missing any fruit responses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_FRUITE1,True,False,True,Fruit Exclusion from analyses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_FRUTSU1,True,False,True,Total fruits consumed per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HCVU652,True,False,False,Respondents aged 18-64 with health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HCVU653,False,True,False,Respondents aged 18-64 with health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HCVU654,False,False,True,Respondents aged 18-64 with health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HISPANC,True,True,True,"Hispanic, Latino/a, or Spanish origin calculated variable",Calculated Race Variables,Thông tin cá nhân,,1.0,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_HLTHPL1,False,True,False,Have any health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HLTHPL2,False,False,True,Have any health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_HLTHPLN,True,False,False,Have any health insurance,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_IMPRACE,True,True,True,Imputed race/ethnicity value,Weighting Variables,Thông tin cá nhân,,1.0,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_INCOMG1,True,True,True,Computed income categories,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_LLCPWT,True,True,True,Final weight: Land-line and cell-phone data,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_LLCPWT2,True,True,True,Truncated design weight used in adult combined land line and cell phone raking,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_LMTACT3,True,False,False,Limited usual activities,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_LMTWRK3,True,False,False,Limited work activities,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_LTASTH1,True,True,True,Lifetime Asthma Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_MENT14D,True,True,True,Computed Mental Health Status,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_METSTAT,True,True,True,Metropolitan Status,Urban Rural,Thông tin cá nhân,,0.9807,Trùng hoặc gần trùng với thuộc tính đã giữ
+_MICHD,True,True,True,Ever had CHD or MI,Calculated Variables,Biến CDC tính sẵn,,0.9892,Trùng hoặc gần trùng với thuộc tính đã giữ
+_MINAC12,False,True,False,Minutes of Physical Activity per week for First Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_MINAC22,False,True,False,Minutes of Physical Activity per week for Second Activity,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_MISFRT1,True,False,True,The number of missing fruit responses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_MISVEG1,True,False,True,The number of missing vegetable responses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_MRACE1,True,True,True,Calculated non-Hispanic Race including multiracial,Calculated Race Variables,Thông tin cá nhân,,0.9994,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_PA150R4,False,True,False,150 Minute Physical Activity Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PA30023,False,True,False,300 Minute Physical Activity 2-Level Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PA300R4,False,True,False,300 Minute Physical Activity Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PACAT3,False,True,False,Physical Activity Categories,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PAINDX3,False,True,False,Physical Activity Index,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PAREC3,False,True,False,Aerobic and Strengthening Guideline,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PASTAE3,False,True,False,Aerobic and Strengthening (2-level),Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PASTRNG,False,True,False,Muscle Strengthening Recommendation,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_PHYS14D,True,True,True,Computed Physical Health Status,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_PNEUMO3,True,True,True,Pneumonia Vaccination Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,0.3719,Có thể là hệ quả của việc đã được chẩn đoán
+_PRACE1,True,False,False,Computed Preferred Race,Calculated Race Variables,Thông tin cá nhân,,,Không có cùng tên cột ở cả ba năm
+_PSU,True,True,True,Primary Sampling Unit,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_RACE,True,True,True,Computed Race-Ethnicity grouping,Calculated Race Variables,Thông tin cá nhân,,0.9998,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_RACEG21,True,True,True,Create Computed Non-Hispanic Whites/All Others Race Categories Race/Ethnic Group Codes Used In Post-Stratification Variable,Calculated Race Variables,Thông tin cá nhân,,0.9998,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_RACEGR3,True,True,True,Computed Five level race/ethnicity category.,Calculated Race Variables,Thông tin cá nhân,,0.9998,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_RACEPRV,True,True,True,Computed race groups used for internet prevalence tables,Calculated Race Variables,Thông tin cá nhân,,0.9998,Phân nhóm chủng tộc theo xã hội Hoa Kỳ
+_RAWRAKE,True,True,True,Raw weighting factor used in raking,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_RFBING5,True,False,False,Binge Drinking Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFBING6,False,True,True,Binge Drinking Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFBMI5,True,True,True,Overweight or obese calculated variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_RFCHOL3,True,True,True,High Cholesterol Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,0.8613,Trùng hoặc gần trùng với thuộc tính đã giữ
+_RFDRHV7,True,False,False,Heavy Alcohol Consumption Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFDRHV8,False,True,False,Heavy Alcohol Consumption Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFDRHV9,False,False,True,Heavy Alcohol Consumption Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFHLTH,True,True,True,Adults with good or better health,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_RFHYPE6,True,True,True,High Blood Pressure Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_RFSEAT2,False,True,False,Always or Nearly Always Wear Seat Belts,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFSEAT3,False,True,False,Always Wear Seat Belts,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_RFSMOK3,True,True,True,Current Smoking Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_SEX,True,True,True,Calculated sex variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_SMOKER3,True,True,True,Computed Smoking Status,Calculated Variables,Biến CDC tính sẵn,_SMOKER3,,
+_STATE,True,True,True,State FIPS Code,Record Identification,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_STRWT,True,True,True,Stratum weight,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_STSTR,True,True,True,Sample Design Stratification Variable,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"
+_TOTINDA,True,True,True,Leisure Time Physical Activity Calculated Variable,Calculated Variables,Biến CDC tính sẵn,,1.0,Trùng hoặc gần trùng với thuộc tính đã giữ
+_URBSTAT,True,True,True,Urban/Rural Status,Urban Rural,Thông tin cá nhân,_URBSTAT,,
+_VEG23A,True,False,True,Reported consuming Vegetables >23 per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_VEGESU1,True,False,True,Total vegetables consumed per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_VEGETE1,True,False,True,Vegetable Exclusion from analyses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_VEGLT1A,True,False,True,Consume Vegetables 1 or more times per day,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_VEGRES1,True,False,True,Missing any vegetable responses,Calculated Variables,Biến CDC tính sẵn,,,Không có cùng tên cột ở cả ba năm
+_WT2RAKE,True,True,True,Design weight use in raking,Weighting Variables,Quản lý khảo sát,,1.0,"Quản lý khảo sát, không nói về sức khỏe"

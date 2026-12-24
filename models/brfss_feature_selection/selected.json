@@ -1,0 +1,29 @@
+{
+  "name": "top15",
+  "columns": [
+    "GENHLTH",
+    "BMI",
+    "BPHIGH6",
+    "_AGE80",
+    "CHCKDNY2",
+    "TOLDHI3",
+    "CHECKUP1",
+    "SEXVAR",
+    "EMPLOY1",
+    "EXERANY2",
+    "EDUCA",
+    "CVDINFR4",
+    "INCOME3",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "ap": 0.43641095125677837,
+  "threshold": 0.5144363646582545,
+  "recall": 0.8043793694763224,
+  "precision": 0.31699329417268807,
+  "young_recall": 0.4657039711191336,
+  "young_precision": 0.2144638403990025,
+  "brier": 0.10435838665193022,
+  "constant_brier": 0.128831505108704,
+  "brier_gain": 0.024473118456773774
+}

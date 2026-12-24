@@ -1,0 +1,90 @@
+{
+  "phase": "submission_package_verified",
+  "notebook": "notebooks/01_full_system.ipynb",
+  "executed_code_cells": 17,
+  "output_items": 52,
+  "images": 5,
+  "notebook_errors": 0,
+  "tests": 163,
+  "test_failures": 0,
+  "coverage_pct": 88.80135059088352,
+  "full_system_complete": false,
+  "actual_orchestrator": "langgraph",
+  "actual_graph_backend_verified": "neo4j",
+  "docker_services_verified": 3,
+  "browser_e2e": "passed",
+  "browser_print_pdf": "verified",
+  "real_db_fault_and_recovery": "passed",
+  "raw_brfss_rebuild": "sha256_match_all_three_splits",
+  "neo4j_frozen_hybrid_kg_reference_recall_at_5": 0.875,
+  "gemini_live": "configured_provider_unavailable",
+  "human_adjudication": "pending",
+  "real_api_evidence_checked_in_notebook": true,
+  "remaining": [
+    "gemini_live_evaluation",
+    "human_adjudication",
+    "final_live_evaluation_report"
+  ],
+  "nested_study": {
+    "status": "selection_complete",
+    "exec_session_id": null,
+    "outer_completed": 5,
+    "fit_checkpoints_completed": 164,
+    "command": "python -m experiments.run_clinical_study",
+    "run_id": "nested_v1",
+    "model_directory": "models/clinical12/nested_v1",
+    "report_directory": "reports/clinical12_nested_v1",
+    "resume_rule": "Selection complete. Verify artifacts and registry before replacing this version.",
+    "outer_inner_winners": [
+      "catboost_d6",
+      "catboost_d6",
+      "catboost_d4",
+      "catboost_d6",
+      "catboost_d6"
+    ],
+    "interim_evaluation": {
+      "artifact": "reports/clinical12_nested_v1/interim_outer_evaluation.json",
+      "outer_folds_included": 5,
+      "rows": 252368,
+      "recall": 0.800585495675316,
+      "precision": 0.30255363231315435,
+      "calibration_and_group_metrics_verified": true,
+      "external_holdouts_read": false,
+      "sha256": "79d213a81ae4ca81a7efd55408ada4ea30ca7b1cc799efd3f9309009165b76f7"
+    },
+    "phase": "released_to_local_demo",
+    "outer_predictions_sha256": "35bedccfa5aa301929a1e1a2fe00a3f8fc5c44b5a80d794b2dd348d222341943",
+    "release_verification": "reports\\clinical12_nested_v1\\release_verification.json"
+  },
+  "separate_human_review_scorer_unit_tests": 2,
+  "knowledge_rebuild_bit_exact": true,
+  "indexed_source_snapshots_verified": 20,
+  "source_distribution": "archive_excludes_full_snapshots_and_index_rebuild_verified",
+  "notebook_sha256": "5167a70bc0a75a9b4940d4e4fc02f0d8aecdeb8535f40717e4610c660e0a67b4",
+  "local_demo_complete": true,
+  "real_db_unavailable_cold_start": "passed",
+  "source_distribution_review": "knowledge/source_distribution_review.json",
+  "human_question_review_template": "evaluations/retrieval_v1/question_review_template.jsonl",
+  "notebook_outer_folds_evaluated": 5,
+  "active_demo_model_id": "clinical12_nested_v1_selected",
+  "browser_e2e_model_id": "clinical12_nested_v1_selected",
+  "agent_offline_model_id": "clinical12_nested_v1_selected",
+  "submission_package": {
+    "path": "outputs/diabetes_screening_submission.zip",
+    "sha256": "2f70c363effdedc2efc7d619e4811efdaf4334d1b668475c894d4a0bca5946eb",
+    "entries": 189,
+    "verification_report": "reports/submission_verification.json",
+    "scope": "research demo with reconstructed public-source knowledge base"
+  },
+  "gemini_evaluation_preflight": {
+    "targeted_tests_passed": 10,
+    "offline_frozen_replayed": true,
+    "successful_structured_calls_required_for_live_evidence": true
+  },
+  "gemini_live_smoke": {
+    "report": "reports/agent_evaluation/gemini_unverified_frozen_smoke.json",
+    "calls_attempted": 9,
+    "calls_completed": 0,
+    "structured_probe_http_status": 503
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "model_id": "clinical12_nested_v1_selected",
+  "test_split_read": false,
+  "train_oof_year": 2025,
+  "oof_rows": 252368,
+  "validation_rows": 49950,
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.7.2",
+    "catboost": "1.2.10",
+    "matplotlib": "3.10.6"
+  },
+  "input_sha256": {
+    "experiments\\diagnose_clinical12_errors.py": "87b57f48e20bb9c0616bbeb7d4916d843218b9aab30f9e936d9f1a5f640ba0b3",
+    "data\\processed\\brfss_multiyear\\train.csv": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+    "data\\processed\\brfss_multiyear\\validation.csv": "4a5a05f1edc483418cba5c4663cb24511d93034cf185175d38bed68b8b05c223",
+    "data\\raw\\LLCP2025XPT.zip": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98",
+    "models\\clinical12\\registry.json": "464cc8c504555fa5ff915a91f9c07db10026e1963c91cc62fbcd9defd4523c06",
+    "models\\clinical12\\nested_v1\\selected\\bundle.joblib": "52f410f0218028beccea9e8988ce0f4d505bcb6a95d6cedd377a2ca2f2dd4c2f",
+    "models\\clinical12\\nested_v1\\study_manifest.json": "eb2df3d0bbe942e13e5e17288af4beac733993acd80c0ecabe1e4c76ad01c728",
+    "reports\\clinical12_nested_v1\\final_selection.json": "c71ce777ff86a29d90673ca6b2498ffd6ecb82ea51bf1409c9fd5bffcc6766f8",
+    "reports\\clinical12_nested_v1\\selected_validation_predictions.csv": "b79ca875da1294594975b45d2443feaa8ad7c9fe562370ac2aa39cf7754f82fd",
+    "reports\\clinical12_nested_v1\\evaluation.json": "f34f705d29a46941d610abe2970c67669815bd51e71a38c26b9c0ff3435fcc62",
+    "models\\clinical12\\nested_v1\\folds\\final_inner0\\catboost_d6\\completed.json": "bc2da6a3352f4be7d4fafb02d23026c463918299c484dee9dbf79f42882b94ca",
+    "models\\clinical12\\nested_v1\\folds\\final_inner0\\catboost_d6\\scores.npz": "964df763d8babc908e19cd690fb5a0942b825311a60b0e33cbb8d91da71d496e",
+    "models\\clinical12\\nested_v1\\folds\\final_inner1\\catboost_d6\\completed.json": "444046f68e5bfa1c840ab79bdd47ecc376e9d9da732af1c8f5a7305a7346bcad",
+    "models\\clinical12\\nested_v1\\folds\\final_inner1\\catboost_d6\\scores.npz": "faeac6c0e3f8e30e194c064a00ca420ce947c46f2c14b39895badbb2600dc029",
+    "models\\clinical12\\nested_v1\\folds\\final_inner2\\catboost_d6\\completed.json": "af22d1a5d6528d08b15e8bccd34c907007c237922211510c2eba873e213ed85d",
+    "models\\clinical12\\nested_v1\\folds\\final_inner2\\catboost_d6\\scores.npz": "e643793e9d35873da47d16e934ab8d381065478333b5bc033cefce296af92598"
+  },
+  "output_sha256": {
+    "false_positive_records.csv": "40f4985c7c3262df5698a2c12ee1541d5de785dd556bebf65a1f8ceee581045b",
+    "fp_profiles.csv": "9648eb1523be9265f72624feb26e2a8eec2f041bc7574b16253b573e460e4691",
+    "ket_qua.md": "d42a1c6b49c92dcfe9b57c506794193d95a43ee45ba1ac400f772d6ce5fb8c55",
+    "label_mix.csv": "157ba8810cab7dc66aafcdd443551ae509276d794c79513fc8850fd70e71d722",
+    "precision_recall.png": "d6352c2a2887c59de571bfc6c6b271e6b83d8bdf4da31cdb3fad9fbdc19c742c",
+    "pr_targets.csv": "6e71b79027ea691137de67281edd1eafd9a582cffb2d853553e3e93fa1434004",
+    "subgroups.csv": "408a357657402d90de2e4ba009078c7fb4350097f4889864e781b9d8c5fbfedf",
+    "summary.json": "d63a79b477fc0e8fa31aa5a83e60a9ac527fe94cdf10e032bba4c9925c1f7cc9"
+  }
+}

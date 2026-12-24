@@ -1,0 +1,20 @@
+{
+  "annotation_status": "document_anchored_pending_clinical_review",
+  "corpus_hashes": {
+    "chunks.json": "86ee29dc6d94865e62aac026e0f8bde47ebd7ecc125882fc001af23ee43083e4",
+    "documents.json": "4c5e16ee8db779c176799dabe193e856a9bf8b159cb8a2ae45c56c923a93a7b2",
+    "graph.json": "8726b762284275eca7bef5310decc65ccea735f4860fcd6fbf1217835f84450a",
+    "vectors.npy": "e59cf8f5ee43a365ed97f55f89dc5490f842fcaecfb248378ebeb953359bdf0c"
+  },
+  "corpus_version": "v2-vi-reviewed2",
+  "counts": {
+    "multihop": 12,
+    "single": 12
+  },
+  "questions_sha256": "1278ec065c1c90b1a4adcc0703a6f7533c9234e27d2c2552d86c92474c9bc904",
+  "split_rule": "fixed topic families without overlap",
+  "splits": {
+    "dev": 8,
+    "frozen": 16
+  }
+}

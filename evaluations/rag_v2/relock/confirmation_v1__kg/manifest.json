@@ -1,0 +1,31 @@
+{
+  "annotation_status": "relocked_regression_not_a_fresh_frozen_set",
+  "corpus_hashes": {
+    "chunks.json": "55adacf3cb584b9d9ed3158c6d8f24320eae90335bb09358ebb24a6cc3590940",
+    "documents.json": "2e3f1f9ee1989134760dd23ffd0a939fde9b12099364f39bd323fba961e9f1a9",
+    "graph.json": "42c4dd2f6c6f313ecb56bd38e9d610e70c311fec15c9354fd8c800f551c85278",
+    "vectors.npy": "8a500030bbd81d525a35f08539c0e1defda7164bd35bc07b8de7bc2977d7992d"
+  },
+  "corpus_version": "v2-clean-kg",
+  "counts": {
+    "multihop": 12,
+    "single": 12
+  },
+  "questions_sha256": "1278ec065c1c90b1a4adcc0703a6f7533c9234e27d2c2552d86c92474c9bc904",
+  "relocked_from": {
+    "annotation_status": "document_anchored_pending_clinical_review",
+    "corpus_hashes": {
+      "chunks.json": "86ee29dc6d94865e62aac026e0f8bde47ebd7ecc125882fc001af23ee43083e4",
+      "documents.json": "4c5e16ee8db779c176799dabe193e856a9bf8b159cb8a2ae45c56c923a93a7b2",
+      "graph.json": "8726b762284275eca7bef5310decc65ccea735f4860fcd6fbf1217835f84450a",
+      "vectors.npy": "e59cf8f5ee43a365ed97f55f89dc5490f842fcaecfb248378ebeb953359bdf0c"
+    },
+    "corpus_version": "v2-vi-reviewed2",
+    "suite": "confirmation_v1"
+  },
+  "split_rule": "fixed topic families without overlap",
+  "splits": {
+    "dev": 8,
+    "frozen": 16
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "family": "catboost",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS"
+  ],
+  "threshold": 0.5219409456145536,
+  "oof_ap": 0.4315378239083219,
+  "prior": 0.14888971660432385,
+  "model_sha256": "ec52adc8ef87effd885948a0b6172de9fd9e3a5d58a5f46541ba0d80d256136c",
+  "status": "research_only",
+  "deployed": false
+}

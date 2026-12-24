@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "raw_hashes": {
+    "2021": "e8a6e290cdcb6bff82d8f37dff6c3f3e435d428191eb529a716cf9f5316aa621",
+    "2023": "d1ab80e4806a1d07bd3e40ec78c971ad9ff920f3ea5f6049780aeaa41ff31f43",
+    "2025": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98"
+  },
+  "splits": {
+    "train": {
+      "rows": 818419,
+      "positive": 116261,
+      "canonical_sha256": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c",
+      "rebuild_sha256": "ff77649932cdde5ddff38ae53f80bb7904f139cb5d10e6b14884db1ef797d49c"
+    },
+    "validation": {
+      "rows": 49950,
+      "positive": 7581,
+      "canonical_sha256": "4a5a05f1edc483418cba5c4663cb24511d93034cf185175d38bed68b8b05c223",
+      "rebuild_sha256": "4a5a05f1edc483418cba5c4663cb24511d93034cf185175d38bed68b8b05c223"
+    },
+    "test": {
+      "rows": 50387,
+      "positive": 6671,
+      "canonical_sha256": "4b32572c4b8c8d8cd9e5bfe6cb2976e8d187d06b8747a276ce2e56758e0f56e4",
+      "rebuild_sha256": "4b32572c4b8c8d8cd9e5bfe6cb2976e8d187d06b8747a276ce2e56758e0f56e4"
+    }
+  },
+  "canonical_rows_equal": true,
+  "pre_existing_year_csv_used": false,
+  "note": "Rebuild verified every row in original order, including labels and missing values."
+}

@@ -1,0 +1,707 @@
+{
+  "questions_sha256": "877d5aef1c84aba292a07ab4a7007566c3f50c6d7a356d62ce5228d1fc190f46",
+  "exported_at": "2026-12-22T07:04:33.382Z",
+  "reviewer": "pbtien",
+  "labels": {
+    "qa1-002": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-003": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-004": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-005": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-006": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-008": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-010": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-011": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-012": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-015": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-017": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-018": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-019": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-021": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-022": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-023": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-024": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-026": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-027": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-028": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-030": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-031": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-032": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-034": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-036": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-037": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-041": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-043": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-044": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-045": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-046": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-047": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-048": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-049": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-050": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-052": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-053": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-057": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-058": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-059": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-060": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-061": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-063": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-064": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-065": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-066": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-067": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-068": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-069": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-071": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-072": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-074": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-075": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-077": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-078": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-079": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-080": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-081": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-082": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-083": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-084": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-085": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-087": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-088": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-089": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-090": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-091": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-092": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-093": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-094": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-095": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-096": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-097": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-098": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-099": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": ""
+    },
+    "qa1-001": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:21.517Z"
+    },
+    "qa1-007": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:22.387Z"
+    },
+    "qa1-009": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:22.556Z"
+    },
+    "qa1-013": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:22.722Z"
+    },
+    "qa1-014": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:22.853Z"
+    },
+    "qa1-016": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.006Z"
+    },
+    "qa1-020": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.171Z"
+    },
+    "qa1-025": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.394Z"
+    },
+    "qa1-029": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.575Z"
+    },
+    "qa1-033": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.732Z"
+    },
+    "qa1-035": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:23.892Z"
+    },
+    "qa1-038": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.080Z"
+    },
+    "qa1-039": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.254Z"
+    },
+    "qa1-040": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.392Z"
+    },
+    "qa1-042": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.546Z"
+    },
+    "qa1-051": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.704Z"
+    },
+    "qa1-054": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:24.870Z"
+    },
+    "qa1-055": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.038Z"
+    },
+    "qa1-056": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.212Z"
+    },
+    "qa1-062": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.366Z"
+    },
+    "qa1-070": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.537Z"
+    },
+    "qa1-073": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.717Z"
+    },
+    "qa1-076": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:25.873Z"
+    },
+    "qa1-086": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:26.030Z"
+    },
+    "qa1-100": {
+      "verdict": "approve",
+      "bad": {},
+      "question": "",
+      "note": "",
+      "at": "2026-12-22T07:04:30.026Z"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "roundtrip_profiles": 32,
+  "clinical_features": 12,
+  "bundle_sha256": "9e7dde3b68a1957bf02ec61b4f8074a5191494dd6f4d3faaa75c8f97760531f4",
+  "calibration_uses_2025_train_only": true,
+  "test_read": false,
+  "fold_states_disjoint": true,
+  "status": "provisional"
+}

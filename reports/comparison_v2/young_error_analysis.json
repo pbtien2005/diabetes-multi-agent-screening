@@ -1,0 +1,22 @@
+{
+  "missed": {
+    "rows": 404,
+    "medians": {
+      "_AGE80": 36.0,
+      "BMI": 30.85,
+      "SLEPTIM1": 7.0,
+      "PHYSHLTH": 1.0,
+      "MENTHLTH": 3.0
+    }
+  },
+  "detected": {
+    "rows": 150,
+    "medians": {
+      "_AGE80": 41.0,
+      "BMI": 39.16,
+      "SLEPTIM1": 6.0,
+      "PHYSHLTH": 7.5,
+      "MENTHLTH": 10.0
+    }
+  }
+}

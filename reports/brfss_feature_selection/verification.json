@@ -1,0 +1,10 @@
+{
+  "train_rows": 818419,
+  "validation_rows": 49950,
+  "features_ranked": 22,
+  "permutation_repeats_per_scope": 5,
+  "models_reloaded": 7,
+  "selection": "top15",
+  "test_model_sha256": "a0f27ce3930b2712e2638ee92b1272792f5545d90f93bebb4823da5d4befa6c7",
+  "model_selection_used_test": false
+}

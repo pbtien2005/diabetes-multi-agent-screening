@@ -1,0 +1,22 @@
+{
+  "model_id": "intfloat/multilingual-e5-small",
+  "dimension": 384,
+  "normalized": true,
+  "prefixes": {
+    "query": "query: ",
+    "passage": "passage: "
+  },
+  "files": {
+    "1_Pooling/config.json": "bb80272f7adad76ce93073c25e18113ee66be1e91f60bcdd72aa41d05b28247e",
+    "config.json": "35226b753ea8807faed5df7fd235c1f713c78d7d1b016ad9d590ab8845b4fdc2",
+    "config_sentence_transformers.json": "c38df38b21b00402d90eacf8eaa2da6da84b5c1d04abcf499429109d8edced83",
+    "model.safetensors": "7a77d5da5ee721c7c740e4082447d3026b6521d3eac5edb93edb6aa88f03b7d7",
+    "modules.json": "5286260f53f0f5d318eb02f1565fd30f7ec7c6d305f41ad29e2bb3ec974046a6",
+    "README.md": "d9c82367acdd3c641fbfb7fa16142b3948f4941a593bc63e988d22942ef83d3b",
+    "sentence_bert_config.json": "5fee3fcdc4a727fad422f0fed0c867b0921eefa9051de221521956ed42eb4c19",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "edd71739099fe63dc2f70815facad5253c70ded0e0d4df49ef883ce4511af365",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "tokenizer_config.json": "02570132bfda62bfdd0275e04e095ecd53a1b070bb9f1ac8bc08d760594bd9ab"
+  }
+}

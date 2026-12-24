@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "recipe_sha256": "723b5bbd02f8d5acdb02a53914cb4368a340f8de5cf5fdf2f866640643e459ba",
+    "config": {
+      "id": "lr_c1",
+      "family": "lr",
+      "C": 1.0
+    },
+    "fit_rows_sha256": "84169017e6c9413ec74440a0d721e09e4db7f5a17b5672f7a262450e0f122984",
+    "hold_rows_sha256": "8901f1b93d64cbde41f9cfcedb97a87bf7a20ca9632572a78ddbfa3e586c6f41"
+  },
+  "scores_sha256": "136175de3ece612769ef3a948e00b8a81d12daa1380791e497e7e646a913a643",
+  "seconds": 2.395009799976833,
+  "train_rows": 653668,
+  "hold_rows": 51873,
+  "history": []
+}

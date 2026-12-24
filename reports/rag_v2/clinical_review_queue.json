@@ -1,0 +1,2636 @@
+{
+  "clinical_human_review": "not_performed",
+  "graph_sha256": "403c21b4e763248dcf1100665272e897e09679d1a9f7ae54298f098bb72ed106",
+  "pending_count": 93,
+  "relations": [
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_9a79d1e77a3369b601d7",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "ESTIMATES_RISK",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:2755:803d047b69315134"
+          ],
+          "end": 2850,
+          "heading": "Waist circumference",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 2755,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "waist",
+      "tail_name_vi": "Vòng eo",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "overweight",
+      "head_name_vi": "Thừa cân",
+      "id": "rel_3d54dbd027722aa81a71",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MEASURED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:2150:97e20f8da6ef2480"
+          ],
+          "end": 2237,
+          "heading": "Body mass index",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 2150,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "bmi",
+      "tail_name_vi": "Chỉ số BMI",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "obesity",
+      "head_name_vi": "Béo phì",
+      "id": "rel_4323e2534c5243d8afd9",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MEASURED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:2150:97e20f8da6ef2480"
+          ],
+          "end": 2237,
+          "heading": "Body mass index",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 2150,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "bmi",
+      "tail_name_vi": "Chỉ số BMI",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "blood_glucose",
+      "head_name_vi": "Đường huyết",
+      "id": "rel_7024d54b8094c4efed39",
+      "modality": "stated",
+      "population": null,
+      "predicate": "MEASURED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:4178:d01d3c0c590e6478"
+          ],
+          "end": 4281,
+          "heading": "Diabetes Tests & Diagnosis › What tests are used to diagnose diabetes? › A1C test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 4178,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "a1c",
+      "tail_name_vi": "Xét nghiệm HbA1c",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "blood_glucose",
+      "head_name_vi": "Đường huyết",
+      "id": "rel_d849f010cda2df4e27e9",
+      "modality": "stated",
+      "population": null,
+      "predicate": "MEASURED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25"
+          ],
+          "end": 3958,
+          "heading": "Diabetes Tests & Diagnosis › What tests are used to diagnose diabetes? › Fasting plasma glucose test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 3887,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "fasting_glucose",
+      "tail_name_vi": "Đường huyết lúc đói",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_0f62d486cb2b9902805f",
+      "modality": "can",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_type2:2579:bf14e7316ee4f8c8"
+          ],
+          "end": 2659,
+          "heading": "Type 2 Diabetes › How do health care professionals diagnose type 2 diabetes?",
+          "snapshot_sha256": "2c915659bffbc8bed4d118a680cc22d402800b8e5f9b6e9b45e85658aad7d7ed",
+          "source_id": "niddk_type2",
+          "source_text_sha256": "94747fa45e289a2cbaf452cc7bdec2a48162200ff161b6cae8989919115ce24d",
+          "start": 2579,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+        }
+      ],
+      "tail": "kg_b0ad1317bf2b6f952e42",
+      "tail_name_vi": "Xét nghiệm máu",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_3bd86107b358b2d86bf4",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:4178:d01d3c0c590e6478"
+          ],
+          "end": 4206,
+          "heading": "A1C test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 4178,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "a1c",
+      "tail_name_vi": "Xét nghiệm HbA1c",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_6879543aaa0d5f76998c",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:5694:0fdab97968f25801"
+          ],
+          "end": 5885,
+          "heading": "Blood tests",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 5873,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        },
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:5694:0fdab97968f25801"
+          ],
+          "end": 6174,
+          "heading": "Blood tests",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 6162,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "a1c",
+      "tail_name_vi": "Xét nghiệm HbA1c",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_76c11acfb91b8e5b9ec4",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25"
+          ],
+          "end": 3958,
+          "heading": "Fasting plasma glucose test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 3887,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "fasting_glucose",
+      "tail_name_vi": "Đường huyết lúc đói",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_8a1de83c8a8d9deb5669",
+      "modality": "stated",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:5912:81c5210b820fcba2"
+          ],
+          "end": 5987,
+          "heading": "Diabetes Tests & Diagnosis › What tests are used to diagnose diabetes? › Oral glucose tolerance test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 5912,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "ogtt",
+      "tail_name_vi": "Nghiệm pháp dung nạp glucose",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8a547c441c51727eaab1",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:5216:2e319163d05e89dc"
+          ],
+          "end": 5289,
+          "heading": "Random plasma glucose test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 5226,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "random_glucose",
+      "tail_name_vi": "Đường huyết ngẫu nhiên",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_91e8319c666177681de5",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:5912:81c5210b820fcba2"
+          ],
+          "end": 6026,
+          "heading": "Oral glucose tolerance test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 5951,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "ogtt",
+      "tail_name_vi": "Nghiệm pháp dung nạp glucose",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_ae0e7fc4dac071b5b7fc",
+      "modality": "stated",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:3525:2fef1516e7a1a8f1"
+          ],
+          "end": 4356,
+          "heading": "Preventing Type 2 Diabetes › If I had gestational diabetes when I was pregnant, how can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 4227,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "kg_9ee287c82e970e93655d",
+      "tail_name_vi": "Xét nghiệm đái tháo đường",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_fdd067ce080ce44d0f56",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "SUPPORTS_DIAGNOSTIC_ASSESSMENT",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:5912:81c5210b820fcba2"
+          ],
+          "end": 6026,
+          "heading": "Oral glucose tolerance test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 5951,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "ogtt",
+      "tail_name_vi": "Nghiệm pháp dung nạp glucose",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": "High blood pressure",
+      "direction": "outgoing",
+      "head": "hypertension",
+      "head_name_vi": "Tăng huyết áp",
+      "id": "rel_00ec006d15f2a440fcfb",
+      "modality": "can",
+      "population": "people with diabetes",
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_kidney:1439:cb6f2b92008b62da"
+          ],
+          "end": 1688,
+          "heading": "Diabetic Kidney Disease › How does diabetes cause kidney disease?",
+          "snapshot_sha256": "dd1a8eb9388bbc4633f61056dc5f0851f9428ad562613bbf6aa2de59f2bd5d77",
+          "source_id": "niddk_kidney",
+          "source_text_sha256": "68d0aa0daa819cb94fcbe8774d39d9048c51168a8cd3e2a6870b608cfdd62ac2",
+          "start": 1592,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+        }
+      ],
+      "tail": "kidney_disease",
+      "tail_name_vi": "Bệnh thận",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_026984171ca68f814101",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "end": 1166,
+          "heading": "Foot Problems",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1133,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "foot_problems",
+      "tail_name_vi": "Vấn đề bàn chân",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_0a59437b8a2e9cb068b3",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:624:e35f298bd76eacbf"
+          ],
+          "end": 689,
+          "heading": "Diabetic Neuropathy",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 647,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "neuropathy",
+      "tail_name_vi": "Bệnh thần kinh do đái tháo đường",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_283bf3d1a64679694742",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 166,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 96,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "heart_disease",
+      "tail_name_vi": "Bệnh tim mạch",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_3183f5bf42e946c573ed",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "end": 973,
+          "heading": "Kidney Disease",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 940,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "kidney_disease",
+      "tail_name_vi": "Bệnh thận",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_3d8f5b8bed8a5deeb5ab",
+      "modality": "can",
+      "population": "people with diabetes",
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_neuropathy:682:77cfa16401098a32"
+          ],
+          "end": 932,
+          "heading": "Diabetic Neuropathy › Peripheral Neuropathy",
+          "snapshot_sha256": "66214ea6f35f8b8a45f96550a4cc6c1101fa8e41650833491e65c7370e991455",
+          "source_id": "niddk_neuropathy",
+          "source_text_sha256": "c25b0cef87cb71c4fe81d2cc828993917c8ee2c54c3c8b3c20cd10fd64872eec",
+          "start": 853,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies"
+        }
+      ],
+      "tail": "kg_d803c908793d1af64498",
+      "tail_name_vi": "Bệnh thần kinh ngoại biên",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "hypertension",
+      "head_name_vi": "Tăng huyết áp",
+      "id": "rel_48b58f4da6382aec8164",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_management:1524:790b9553161e6ade"
+          ],
+          "end": 1591,
+          "heading": "B is for blood pressure",
+          "snapshot_sha256": "ff6adaf504b3d9bba5e7983097a60cfc3d460e8547bfd53805321052afa6e828",
+          "source_id": "niddk_management",
+          "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+          "start": 1524,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+        }
+      ],
+      "tail": "kidney_disease",
+      "tail_name_vi": "Bệnh thận",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_655c686558d915526276",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504"
+          ],
+          "end": 1396,
+          "heading": "Eye Disease",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1330,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "eye_disease",
+      "tail_name_vi": "Bệnh mắt",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8e04a962206ade3c6538",
+      "modality": "can",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "end": 407,
+          "heading": "Bệnh đái tháo đường ở Việt Nam",
+          "snapshot_sha256": "d10343014db1b0effd716b4b6fc8cee8a0f8372609d697ea3b1d9ac39b3a9316",
+          "source_id": "who_vi_diabetes",
+          "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+          "start": 206,
+          "url": "https://www.who.int/vietnam/vi/health-topics/diabetes/diabetes"
+        }
+      ],
+      "tail": "neuropathy",
+      "tail_name_vi": "Bệnh thần kinh do đái tháo đường",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_98a82e3315e1ce5cd8c0",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1570:9fef77f9e93906e5"
+          ],
+          "end": 1613,
+          "heading": "Gum Disease & Other Dental Problems",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1570,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "gum_disease",
+      "tail_name_vi": "Bệnh nướu răng",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "hypertension",
+      "head_name_vi": "Tăng huyết áp",
+      "id": "rel_fb44446472e3c2fcd03e",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_management:1524:790b9553161e6ade"
+          ],
+          "end": 1591,
+          "heading": "B is for blood pressure",
+          "snapshot_sha256": "ff6adaf504b3d9bba5e7983097a60cfc3d460e8547bfd53805321052afa6e828",
+          "source_id": "niddk_management",
+          "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+          "start": 1524,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+        }
+      ],
+      "tail": "heart_disease",
+      "tail_name_vi": "Bệnh tim mạch",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_fdd1876dabe4730a60de",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "CAN_COMPLICATE",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 166,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 96,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "stroke",
+      "tail_name_vi": "Đột quỵ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_08885f816ed6901678de",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 1107,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 1091,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "prediabetes",
+      "tail_name_vi": "Tiền đái tháo đường",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_0b9abd5608cb0ff3271d",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2368,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2341,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "physical_inactivity",
+      "tail_name_vi": "Ít vận động",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_0c1ae17daf64faa1616e",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 699,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 669,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "overweight",
+      "tail_name_vi": "Thừa cân",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_0cadb8716380867fc6c5",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 721,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 702,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "age",
+      "tail_name_vi": "Tuổi",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_29468f221a71581c8c13",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2042,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2016,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "obesity",
+      "tail_name_vi": "Béo phì",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_29d535f9c501eb48699b",
+      "modality": "associated",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:1845:88eb5c1f0edc244e"
+          ],
+          "end": 2108,
+          "heading": "What Is Diabetes? › What are the different types of diabetes? › Gestational diabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 2003,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "gestational_diabetes",
+      "tail_name_vi": "Đái tháo đường thai kỳ",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_29dd0715af618b298e42",
+      "modality": "associated",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410"
+          ],
+          "end": 2403,
+          "heading": "What Is Diabetes? › What are the different types of diabetes? › Prediabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 2311,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "prediabetes",
+      "tail_name_vi": "Tiền đái tháo đường",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_2af30579b3e9393499b6",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2243,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2208,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "family_history",
+      "tail_name_vi": "Tiền sử gia đình",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_2c7302f1d71ddea600b2",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 976,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 951,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "physical_inactivity",
+      "tail_name_vi": "Ít vận động",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_3a292fe6e0f9bcf69f85",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 1148,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 1110,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "gestational_history",
+      "tail_name_vi": "Tiền sử đái tháo đường thai kỳ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_4965b08eee8a3e304056",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2042,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2016,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "overweight",
+      "tail_name_vi": "Thừa cân",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_57abc43054fc10b47ddd",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2089,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2068,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "age",
+      "tail_name_vi": "Tuổi",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_5c81c5fa787e44c5c0ef",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2503,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2463,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "gestational_history",
+      "tail_name_vi": "Tiền sử đái tháo đường thai kỳ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_642e3b4075da540a40b8",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prediabetes:1913:aaadc53564652cdb"
+          ],
+          "end": 2423,
+          "heading": "Who is more likely to develop insulin resistance or prediabetes?",
+          "snapshot_sha256": "8a7163b9845d346af32031d371c95484304a5b3e8b388786f95953b1fa15dfab",
+          "source_id": "niddk_prediabetes",
+          "source_text_sha256": "02fc6d1d825e3c0f26ec52fb9f30677360bfe979172606f43e33458b653635cb",
+          "start": 2370,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+        }
+      ],
+      "tail": "smoking",
+      "tail_name_vi": "Hút thuốc",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_882f0cd7e70f39e91437",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 699,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 669,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "obesity",
+      "tail_name_vi": "Béo phì",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_aa13c8d21583d5cac2f8",
+      "modality": "stated",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:3525:2fef1516e7a1a8f1"
+          ],
+          "end": 3802,
+          "heading": "Preventing Type 2 Diabetes › If I had gestational diabetes when I was pregnant, how can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 3674,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "gestational_diabetes",
+      "tail_name_vi": "Đái tháo đường thai kỳ",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_acd2318aa406e4798a59",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_risk:546:4106a952bd27bd06"
+          ],
+          "end": 856,
+          "heading": "What are the risk factors for type 2 diabetes?",
+          "snapshot_sha256": "99399561e9b2b74664cc7f73690a31448189c3d0e612fe93a69e382afb59a82f",
+          "source_id": "niddk_risk",
+          "source_text_sha256": "9223e453ce3c305d56e863a68418faa405bc455e0dac5b99babc7d8ae34aa295",
+          "start": 823,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+        }
+      ],
+      "tail": "family_history",
+      "tail_name_vi": "Tiền sử gia đình",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_c8d4cd7ea132eedc8f18",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_RISK_FACTOR",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:2626:172e05cf779d306d"
+          ],
+          "end": 2752,
+          "heading": "Sleep Apnea & Diabetes",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 2710,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "sleep_apnea",
+      "tail_name_vi": "Ngưng thở khi ngủ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_2f892a4624da4ff592a6",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 366,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 347,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "urination",
+      "tail_name_vi": "Đi tiểu nhiều",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_31b034edb3d211e83c04",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 500,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 481,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "infection",
+      "tail_name_vi": "Nhiễm trùng thường xuyên",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_4704b9f3e4d91fa7a4c5",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 480,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 458,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "slow_healing",
+      "tail_name_vi": "Vết thương lâu lành",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_493ee30540d7d972ff43",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 407,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 388,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "hunger",
+      "tail_name_vi": "Đói nhiều",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_5bc3304fd6fddf944383",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 457,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 450,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "fatigue",
+      "tail_name_vi": "Mệt mỏi",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_a7d787842c4729085900",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 387,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 367,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        },
+        {
+          "chunk_ids": [
+            "niddk_symptoms:1005:47a9fc8d7e37fd79"
+          ],
+          "end": 1619,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 1599,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "thirst",
+      "tail_name_vi": "Khát nước",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_de963c8ad0d71bb93bc8",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "HAS_SYMPTOM",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_symptoms:311:4fa58de97e584cc1"
+          ],
+          "end": 449,
+          "heading": "What are the symptoms of diabetes?",
+          "snapshot_sha256": "b7bafaece5a20bf231393c0e6b8be09040573806ef1da9fc774726ab2ae5e7b5",
+          "source_id": "niddk_symptoms",
+          "source_text_sha256": "c4393e16df2128374ed1fc192a1e9acd587e1f9344428017bf415ea1cd51d953",
+          "start": 435,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+        }
+      ],
+      "tail": "blurred_vision",
+      "tail_name_vi": "Nhìn mờ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "fasting_glucose",
+      "head_name_vi": "Đường huyết lúc đói",
+      "id": "rel_0ef182963623fc5a1d11",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25"
+          ],
+          "end": 4109,
+          "heading": "Fasting plasma glucose test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 4067,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "fasting",
+      "tail_name_vi": "Nhịn ăn trước xét nghiệm",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "eye_exam",
+      "head_name_vi": "Khám mắt",
+      "id": "rel_2af94a0002bf2b59f498",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_eye:7061:c5faefac527dffe4"
+          ],
+          "end": 7457,
+          "heading": "Diabetic Eye Disease › How do doctors diagnose eye problems from diabetes?",
+          "snapshot_sha256": "2ea8e64586859a0853d9f2634d7141b2ed51cd510214d897d56a30a443847c08",
+          "source_id": "niddk_eye",
+          "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+          "start": 7424,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+        }
+      ],
+      "tail": "kg_74871755a2d1a39eb476",
+      "tail_name_vi": "Đo nhãn áp",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "kg_93fe351e470480e69250",
+      "head_name_vi": "Máy theo dõi đường huyết liên tục",
+      "id": "rel_3316daa57be79f122268",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_cgm:1255:c7d485b5e986307c"
+          ],
+          "end": 1970,
+          "heading": "Continuous Glucose Monitoring › How does a continuous glucose monitor work?",
+          "snapshot_sha256": "bde1565b6b8f54bf697ccc8e86b2c591baeeaaf40cd9c2a4fe4cecd3a7ee9f2a",
+          "source_id": "niddk_cgm",
+          "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+          "start": 1926,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/continuous-glucose-monitoring"
+        }
+      ],
+      "tail": "kg_1c983a9f4c474a952dce",
+      "tail_name_vi": "Bộ phát tín hiệu",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "kg_3e925c09ce408ff9390f",
+      "head_name_vi": "Đội ngũ chăm sóc sức khỏe",
+      "id": "rel_339013fcef15bd2df012",
+      "modality": "can",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_foot:1942:acb2de6655968777"
+          ],
+          "end": 2208,
+          "heading": "Diabetes & Foot Problems › What can I do to keep my feet healthy?",
+          "snapshot_sha256": "5a1a71f4108e803e6f74f9c00fad1ff5c7bd38823f8cea4dae67862c09a27582",
+          "source_id": "niddk_foot",
+          "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+          "start": 2108,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+        }
+      ],
+      "tail": "kg_1810265fcbd525f21e3b",
+      "tail_name_vi": "Bác sĩ chuyên khoa chân",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "prediabetes",
+      "head_name_vi": "Tiền đái tháo đường",
+      "id": "rel_3959465d753befbaeacc",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:2175:ee36dddfef9f7410"
+          ],
+          "end": 2252,
+          "heading": "What Is Diabetes? › What are the different types of diabetes? › Prediabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 2175,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "blood_glucose",
+      "tail_name_vi": "Đường huyết",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "kg_c946b91fd2df01daa5fd",
+      "head_name_vi": "Hạ đường huyết",
+      "id": "rel_4500b82d3074bb454adf",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_hypoglycemia:1947:84769847a8683377"
+          ],
+          "end": 2000,
+          "heading": "Low Blood Glucose (Hypoglycemia) › What are the symptoms of low blood glucose?",
+          "snapshot_sha256": "62cd412daf9b67b61a72027141ba87eeb0c9f0aba9e21086729794da03550dfe",
+          "source_id": "niddk_hypoglycemia",
+          "source_text_sha256": "3a7dbda40383db8fbce10db08d9746454eb6189b265ae5fdf3273cb7941206c2",
+          "start": 1947,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+        }
+      ],
+      "tail": "blood_glucose",
+      "tail_name_vi": "Đường huyết",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "a1c",
+      "head_name_vi": "Xét nghiệm HbA1c",
+      "id": "rel_52e317d77a2e008e4753",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:4178:d01d3c0c590e6478"
+          ],
+          "end": 4280,
+          "heading": "A1C test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 4212,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "blood_glucose",
+      "tail_name_vi": "Đường huyết",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_6a7a666ce69cc8ee8bf6",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_type1:566:bc372fae18d7044c"
+          ],
+          "end": 1025,
+          "heading": "Type 1 Diabetes › What is type 1 diabetes?",
+          "snapshot_sha256": "5c4a8238488de24679f34c05ff8313224993a3d9fc329b2e1f78d12c7cc3b81e",
+          "source_id": "niddk_type1",
+          "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+          "start": 962,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+        }
+      ],
+      "tail": "autoimmunity",
+      "tail_name_vi": "Cơ chế tự miễn",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "fasting_glucose",
+      "head_name_vi": "Đường huyết lúc đói",
+      "id": "rel_6df6d1acc1d07dae0956",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_tests:3887:6f41f86a54302e25"
+          ],
+          "end": 4109,
+          "heading": "Diabetes Tests & Diagnosis › What tests are used to diagnose diabetes? › Fasting plasma glucose test",
+          "snapshot_sha256": "6d4b6f18b3ddf926723d5e646f0fb661edce943efc5d406c8e2d62049f030d41",
+          "source_id": "niddk_tests",
+          "source_text_sha256": "84b30d601fcd99e5a3befe12e48d6938a07f575a1af90c6411a1c2f2940faa5e",
+          "start": 4017,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+        }
+      ],
+      "tail": "fasting",
+      "tail_name_vi": "Nhịn ăn trước xét nghiệm",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8a2dc9c1074afb3b6520",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde"
+          ],
+          "end": 180,
+          "heading": "What Is Diabetes?",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 129,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "blood_glucose",
+      "tail_name_vi": "Đường huyết",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_d2381fddb2fa56edbb86",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_type1:566:bc372fae18d7044c"
+          ],
+          "end": 650,
+          "heading": "Type 1 Diabetes › What is type 1 diabetes?",
+          "snapshot_sha256": "5c4a8238488de24679f34c05ff8313224993a3d9fc329b2e1f78d12c7cc3b81e",
+          "source_id": "niddk_type1",
+          "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+          "start": 566,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+        }
+      ],
+      "tail": "insulin",
+      "tail_name_vi": "Insulin",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "kg_93fe351e470480e69250",
+      "head_name_vi": "Máy theo dõi đường huyết liên tục",
+      "id": "rel_f74c9c00fab088fe51dc",
+      "modality": "stated",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_cgm:1255:c7d485b5e986307c"
+          ],
+          "end": 1430,
+          "heading": "Continuous Glucose Monitoring › How does a continuous glucose monitor work?",
+          "snapshot_sha256": "bde1565b6b8f54bf697ccc8e86b2c591baeeaaf40cd9c2a4fe4cecd3a7ee9f2a",
+          "source_id": "niddk_cgm",
+          "source_text_sha256": "ad80ba372f3ed68fb4da795d924e3d643fd4511c9878e536b462ed8310b98037",
+          "start": 1378,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/continuous-glucose-monitoring"
+        }
+      ],
+      "tail": "kg_731dadeb20a1401a920a",
+      "tail_name_vi": "Cảm biến CGM",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_fc8719d7914c3010ca8f",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "INVOLVES",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:879:9de7f6c1dfe3385a"
+          ],
+          "end": 1013,
+          "heading": "Type 1 diabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 947,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "autoimmunity",
+      "tail_name_vi": "Cơ chế tự miễn",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "gestational_diabetes",
+      "head_name_vi": "Đái tháo đường thai kỳ",
+      "id": "rel_0bec9e284f51efdfa9fe",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "IS_A",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e"
+          ],
+          "end": 877,
+          "heading": "What are the different types of diabetes?",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 799,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "diabetes",
+      "tail_name_vi": "Đái tháo đường",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_2db49cc0f38f723e3ec8",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "IS_A",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e"
+          ],
+          "end": 877,
+          "heading": "What are the different types of diabetes?",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 799,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "diabetes",
+      "tail_name_vi": "Đái tháo đường",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_db4834d2a64d11ca314d",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "IS_A",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e"
+          ],
+          "end": 877,
+          "heading": "What are the different types of diabetes?",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 799,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "diabetes",
+      "tail_name_vi": "Đái tháo đường",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": "during pregnancy",
+      "direction": "outgoing",
+      "head": "gestational_diabetes",
+      "head_name_vi": "Đái tháo đường thai kỳ",
+      "id": "rel_eb08add73bf6dc7227a8",
+      "modality": "stated",
+      "population": "pregnant women",
+      "predicate": "IS_A",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:1845:88eb5c1f0edc244e"
+          ],
+          "end": 1919,
+          "heading": "What Is Diabetes? › What are the different types of diabetes? › Gestational diabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 1845,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "diabetes",
+      "tail_name_vi": "Đái tháo đường",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "gum_disease",
+      "head_name_vi": "Bệnh nướu răng",
+      "id": "rel_048271b6cdc9082ed0b7",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1570:9fef77f9e93906e5"
+          ],
+          "end": 1767,
+          "heading": "Gum Disease & Other Dental Problems",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1751,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "dental_care",
+      "tail_name_vi": "Chăm sóc răng miệng",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "kidney_disease",
+      "head_name_vi": "Bệnh thận",
+      "id": "rel_1aa449a69365578f9a7f",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:878:23b50bcfb6a5c5d7"
+          ],
+          "end": 1072,
+          "heading": "Kidney Disease",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1039,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "blood_pressure_management",
+      "tail_name_vi": "Quản lý huyết áp",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_1f53105d98f4aad630fb",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:879:9de7f6c1dfe3385a"
+          ],
+          "end": 1193,
+          "heading": "Type 1 diabetes",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 1135,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "insulin",
+      "tail_name_vi": "Insulin",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_1fe60279f943243e121a",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_foot:1942:acb2de6655968777"
+          ],
+          "end": 2071,
+          "heading": "Diabetes & Foot Problems › What can I do to keep my feet healthy?",
+          "snapshot_sha256": "5a1a71f4108e803e6f74f9c00fad1ff5c7bd38823f8cea4dae67862c09a27582",
+          "source_id": "niddk_foot",
+          "source_text_sha256": "4322818353ba6d9289d518147dafd27584a76087c97ac0ffa1725d79cbd1769c",
+          "start": 1942,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+        }
+      ],
+      "tail": "kg_743c997a4da26ae53e52",
+      "tail_name_vi": "Kế hoạch tự chăm sóc đái tháo đường",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "blood_pressure_management",
+      "head_name_vi": "Quản lý huyết áp",
+      "id": "rel_2240122ed1345f0f2915",
+      "modality": "can",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_diet_activity:1332:0cc37579d1d65479"
+          ],
+          "end": 1577,
+          "heading": "Healthy Living with Diabetes › How can I plan what to eat or drink when I have diabetes?",
+          "snapshot_sha256": "fed39515075a2399f5e4e1cb5726b4473e8a1a4e4f436950ab7c29316562d114",
+          "source_id": "niddk_diet_activity",
+          "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+          "start": 1417,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes?dkrd=/health-information/diabetes/overview/diet-eating-physical-activity"
+        }
+      ],
+      "tail": "healthy_diet",
+      "tail_name_vi": "Ăn uống phù hợp",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "eye_disease",
+      "head_name_vi": "Bệnh mắt",
+      "id": "rel_412c4f5ea3e77a800356",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1330:87efc3428e6a8504"
+          ],
+          "end": 1547,
+          "heading": "Eye Disease",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1524,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "eye_exam",
+      "tail_name_vi": "Khám mắt",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "cholesterol_management",
+      "head_name_vi": "Quản lý cholesterol",
+      "id": "rel_7b867d0ff579bbe30a68",
+      "modality": "can",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_diet_activity:1332:0cc37579d1d65479"
+          ],
+          "end": 1577,
+          "heading": "Healthy Living with Diabetes › How can I plan what to eat or drink when I have diabetes?",
+          "snapshot_sha256": "fed39515075a2399f5e4e1cb5726b4473e8a1a4e4f436950ab7c29316562d114",
+          "source_id": "niddk_diet_activity",
+          "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+          "start": 1417,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes?dkrd=/health-information/diabetes/overview/diet-eating-physical-activity"
+        }
+      ],
+      "tail": "healthy_diet",
+      "tail_name_vi": "Ăn uống phù hợp",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8554af5945e3c80d9b1c",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_management:4341:1fa851cd31f6f883"
+          ],
+          "end": 4649,
+          "heading": "Take care of your mental health",
+          "snapshot_sha256": "ff6adaf504b3d9bba5e7983097a60cfc3d460e8547bfd53805321052afa6e828",
+          "source_id": "niddk_management",
+          "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+          "start": 4578,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+        }
+      ],
+      "tail": "mental_health",
+      "tail_name_vi": "Sức khỏe tinh thần",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8fd087e53b237184264f",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_eye:7061:c5faefac527dffe4"
+          ],
+          "end": 7632,
+          "heading": "Diabetic Eye Disease › How do doctors diagnose eye problems from diabetes?",
+          "snapshot_sha256": "2ea8e64586859a0853d9f2634d7141b2ed51cd510214d897d56a30a443847c08",
+          "source_id": "niddk_eye",
+          "source_text_sha256": "84992da1897e9f6e3dcb89281c3126453df3f0be09bc3872ef284529dab6758d",
+          "start": 7534,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+        }
+      ],
+      "tail": "eye_exam",
+      "tail_name_vi": "Khám mắt",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "blood_glucose",
+      "head_name_vi": "Đường huyết",
+      "id": "rel_97731607e78cd67c9d68",
+      "modality": "can",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_diet_activity:1332:0cc37579d1d65479"
+          ],
+          "end": 1577,
+          "heading": "Healthy Living with Diabetes › How can I plan what to eat or drink when I have diabetes?",
+          "snapshot_sha256": "fed39515075a2399f5e4e1cb5726b4473e8a1a4e4f436950ab7c29316562d114",
+          "source_id": "niddk_diet_activity",
+          "source_text_sha256": "7f2e0d3b258645e52de04803936062369a57bc6f4867f32c22837440bf9113a9",
+          "start": 1417,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes?dkrd=/health-information/diabetes/overview/diet-eating-physical-activity"
+        }
+      ],
+      "tail": "healthy_diet",
+      "tail_name_vi": "Ăn uống phù hợp",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "foot_problems",
+      "head_name_vi": "Vấn đề bàn chân",
+      "id": "rel_af65c21523f85bf863dc",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:1074:f5194a4c4b2652be"
+          ],
+          "end": 1301,
+          "heading": "Foot Problems",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 1269,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "foot_checkup",
+      "tail_name_vi": "Kiểm tra bàn chân",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type1_diabetes",
+      "head_name_vi": "Đái tháo đường type 1",
+      "id": "rel_e1cb1317cd03efb5e89d",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_type1:566:bc372fae18d7044c"
+          ],
+          "end": 1424,
+          "heading": "Type 1 Diabetes › What is type 1 diabetes?",
+          "snapshot_sha256": "5c4a8238488de24679f34c05ff8313224993a3d9fc329b2e1f78d12c7cc3b81e",
+          "source_id": "niddk_type1",
+          "source_text_sha256": "1f349074da0c6077f5652d36dd5f4055c301d808d8eaa0837e16b9281f6b14c2",
+          "start": 1309,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+        }
+      ],
+      "tail": "insulin",
+      "tail_name_vi": "Insulin",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_e60419363886e6402304",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "MANAGED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_management:4152:545a888c34ffb955"
+          ],
+          "end": 4233,
+          "heading": "Get enough sleep",
+          "snapshot_sha256": "ff6adaf504b3d9bba5e7983097a60cfc3d460e8547bfd53805321052afa6e828",
+          "source_id": "niddk_management",
+          "source_text_sha256": "43e4afa5abe9eb05030470b422e503a35d40839984dd43f07337ee5e8edf3e7d",
+          "start": 4152,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+        }
+      ],
+      "tail": "sleep",
+      "tail_name_vi": "Giấc ngủ",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "insulin",
+      "head_name_vi": "Insulin",
+      "id": "rel_93f258f781b0535451a1",
+      "modality": "stated",
+      "population": null,
+      "predicate": "PRODUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "end": 140,
+          "heading": "Bệnh đái tháo đường ở Việt Nam",
+          "snapshot_sha256": "d10343014db1b0effd716b4b6fc8cee8a0f8372609d697ea3b1d9ac39b3a9316",
+          "source_id": "who_vi_diabetes",
+          "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+          "start": 0,
+          "url": "https://www.who.int/vietnam/vi/health-topics/diabetes/diabetes"
+        }
+      ],
+      "tail": "pancreas",
+      "tail_name_vi": "Tuyến tụy",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "insulin",
+      "head_name_vi": "Insulin",
+      "id": "rel_c64bb297201293b990f7",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "PRODUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_overview:0:d95036da73fd7dde"
+          ],
+          "end": 343,
+          "heading": "What Is Diabetes?",
+          "snapshot_sha256": "89e5d6c92cd264c29e55b22c93be9af8eb8f18cd3be0541a061fb5b871d5f390",
+          "source_id": "niddk_overview",
+          "source_text_sha256": "3ada20070201f77a0fbb87201a1f4eaf6d554048730e4847431efe955c32b4ed",
+          "start": 302,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes"
+        }
+      ],
+      "tail": "pancreas",
+      "tail_name_vi": "Tuyến tụy",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "heart_disease",
+      "head_name_vi": "Bệnh tim mạch",
+      "id": "rel_160823dbf883ed642b36",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 291,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 224,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "glucose_management",
+      "tail_name_vi": "Quản lý đường huyết",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "heart_disease",
+      "head_name_vi": "Bệnh tim mạch",
+      "id": "rel_501149dc5fe7808e6248",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 311,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 297,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "smoking_cessation",
+      "tail_name_vi": "Ngừng hút thuốc",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_5d03a8e24317cfc12f80",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "end": 1044,
+          "heading": "Bệnh đái tháo đường ở Việt Nam",
+          "snapshot_sha256": "d10343014db1b0effd716b4b6fc8cee8a0f8372609d697ea3b1d9ac39b3a9316",
+          "source_id": "who_vi_diabetes",
+          "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+          "start": 777,
+          "url": "https://www.who.int/vietnam/vi/health-topics/diabetes/diabetes"
+        }
+      ],
+      "tail": "healthy_diet",
+      "tail_name_vi": "Ăn uống phù hợp",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_5d800c5aee09ac2e3905",
+      "modality": "stated",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:3525:2fef1516e7a1a8f1"
+          ],
+          "end": 4134,
+          "heading": "Preventing Type 2 Diabetes › If I had gestational diabetes when I was pregnant, how can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 4014,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "physical_activity",
+      "tail_name_vi": "Hoạt động thể chất",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "diabetes",
+      "head_name_vi": "Đái tháo đường",
+      "id": "rel_8360690f4641cb6b5664",
+      "modality": "recommended",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "who_vi_diabetes:0:45b68f96168bf370"
+          ],
+          "end": 1044,
+          "heading": "Bệnh đái tháo đường ở Việt Nam",
+          "snapshot_sha256": "d10343014db1b0effd716b4b6fc8cee8a0f8372609d697ea3b1d9ac39b3a9316",
+          "source_id": "who_vi_diabetes",
+          "source_text_sha256": "2a62281d05d749ef9de65365749d9cff5711840277423708bfcbf8a09e77b529",
+          "start": 777,
+          "url": "https://www.who.int/vietnam/vi/health-topics/diabetes/diabetes"
+        }
+      ],
+      "tail": "physical_activity",
+      "tail_name_vi": "Hoạt động thể chất",
+      "verification_method": "gemini_entailment_and_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "heart_disease",
+      "head_name_vi": "Bệnh tim mạch",
+      "id": "rel_9e76b75e695835a3cf9f",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 291,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 224,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "cholesterol_management",
+      "tail_name_vi": "Quản lý cholesterol",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_c1f96ad0edf7eb310128",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:1134:688625822e1511a5"
+          ],
+          "end": 1545,
+          "heading": "How can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 1536,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "physical_activity",
+      "tail_name_vi": "Hoạt động thể chất",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_e6150f5243719c3747f9",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:1134:688625822e1511a5"
+          ],
+          "end": 1782,
+          "heading": "How can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 1748,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "healthy_diet",
+      "tail_name_vi": "Ăn uống phù hợp",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "type2_diabetes",
+      "head_name_vi": "Đái tháo đường type 2",
+      "id": "rel_f43075bfa1e0c8d77662",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_prevention:1134:688625822e1511a5"
+          ],
+          "end": 1348,
+          "heading": "How can I lower my chances of developing type 2 diabetes?",
+          "snapshot_sha256": "29aedc342eaff5ca81cc46b002a1160361b6343cd5c390eaa7c9b6f50d3fee28",
+          "source_id": "niddk_prevention",
+          "source_text_sha256": "44eae25f4049a9333c7b1bb1e31129b3bcf5e093ed3cdf2e49a70c619eeab566",
+          "start": 1321,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+        }
+      ],
+      "tail": "weight_management",
+      "tail_name_vi": "Quản lý cân nặng",
+      "verification_method": "curated_exact_source_span"
+    },
+    {
+      "condition": null,
+      "direction": "outgoing",
+      "head": "heart_disease",
+      "head_name_vi": "Bệnh tim mạch",
+      "id": "rel_fcf6d7bfedd406be2f7f",
+      "modality": "source_dependent",
+      "population": null,
+      "predicate": "RISK_REDUCED_BY",
+      "review_status": "source_checked",
+      "sources": [
+        {
+          "chunk_ids": [
+            "niddk_complications:96:a89b7f9607e999c8"
+          ],
+          "end": 291,
+          "heading": "Heart Disease & Stroke",
+          "snapshot_sha256": "f9d34e220d33acef9cc9a3e78921a335c0de4ae9acd5aac6aaeeb65ed393c9ce",
+          "source_id": "niddk_complications",
+          "source_text_sha256": "affbda69fb72d3dfebee3ca1a538ba9d5f50b7cde6ef68c883ed1d41501ffc3c",
+          "start": 224,
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+        }
+      ],
+      "tail": "blood_pressure_management",
+      "tail_name_vi": "Quản lý huyết áp",
+      "verification_method": "curated_exact_source_span"
+    }
+  ],
+  "version": "v2-vi-kcb-staging"
+}

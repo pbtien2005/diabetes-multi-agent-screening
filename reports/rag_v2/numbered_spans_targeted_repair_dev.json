@@ -1,0 +1,272 @@
+{
+  "annotation_status": "source_projected_pending_independent_review",
+  "corpus_hashes": {
+    "chunks.json": "86ee29dc6d94865e62aac026e0f8bde47ebd7ecc125882fc001af23ee43083e4",
+    "documents.json": "4c5e16ee8db779c176799dabe193e856a9bf8b159cb8a2ae45c56c923a93a7b2",
+    "graph.json": "403c21b4e763248dcf1100665272e897e09679d1a9f7ae54298f098bb72ed106",
+    "vectors.npy": "e59cf8f5ee43a365ed97f55f89dc5490f842fcaecfb248378ebeb953359bdf0c"
+  },
+  "gemini": "gemini-3.1-flash-lite",
+  "implementation_hashes": {
+    "experiments/evaluate_rag_v2.py": "a27c767fc938b06f342115b372bbfbc3a0a4bb174e59ae89b12b2100d2b7da1f",
+    "src/agents/contracts.py": "4c9dcd8557cdea08d7b1b3c6322de128a94c55c0d33e183de1f9b28c9c164877",
+    "src/agents/workflow.py": "f4d8fc2c4696c2b61a0a8c72c3075356210faf5c89b9f065fa13871598a8f794",
+    "src/llm/gemini.py": "3c49cd61340873d0a16ad272db71e1f6a27e8cb1bbc5426a9cbe85994bc2a7f9",
+    "src/retrieval/embedding.py": "a594f16b3d84549953c15ecaa6d7e63ff5416f7d142f1cd29938febff845ab99",
+    "src/retrieval/retrieval_v2.py": "0f3bc974f6f5ca2984206fb1cf8c2e1b28d36c711207a193fcc2d940cc213bb3",
+    "src/service.py": "48d3832b36c3e9942bcc30f32eac74e3afff1931e1016e286fb6cd386a030315"
+  },
+  "live_pause_seconds": 0,
+  "requested_case_ids": [
+    "r2-101"
+  ],
+  "requested_cases": 1,
+  "requested_modes": [
+    "hybrid_kg"
+  ],
+  "rerank_limit": null,
+  "reranker_precision": null,
+  "retrieval_conversation_scope": "Resolved questions for retrieval-only. Live invokes actual follow-up routing.",
+  "retrieval_gates": {
+    "hybrid_kg": {
+      "best_multihop_baseline": null,
+      "best_single_baseline": null,
+      "candidate_coverage": {
+        "minimum": 0.95,
+        "passed": true,
+        "value": 1.0
+      },
+      "context_coverage": {
+        "minimum": 0.9,
+        "passed": true,
+        "value": 1.0
+      },
+      "multihop_uplift": {
+        "minimum": 0.05,
+        "passed": null,
+        "value": null
+      },
+      "single_change": {
+        "minimum": -0.02,
+        "passed": null,
+        "value": null
+      }
+    }
+  },
+  "split": "dev",
+  "split_cases": 88,
+  "status": "complete",
+  "stop_after_transport_errors": 0,
+  "strategies": {
+    "hybrid_kg": {
+      "cases": [
+        {
+          "all_candidates": true,
+          "all_context": true,
+          "chunk_ids": [
+            "niddk_overview:799:4da3f8d654a3591e",
+            "niddk_tests:3887:6f41f86a54302e25",
+            "who_vi_diabetes:0:45b68f96168bf370",
+            "who_vi_diabetes:1654:f7e8b26834a6eed3",
+            "who_vi_diabetes:1461:3d58c61a58f3e974",
+            "niddk_type1:7902:d0b733f9f5f3edb0",
+            "niddk_type1:12061:17e6e079e6bd2053",
+            "niddk_type1:11648:2b3957377e82c987"
+          ],
+          "expected_action": "grounded_answer",
+          "graph_context": true,
+          "id": "r2-101",
+          "kind": "multihop",
+          "live": {
+            "all_cited": true,
+            "answer_seconds": 20.313923099998647,
+            "answer_status": "partial",
+            "citation_provenance_check": true,
+            "citations": [
+              "niddk_overview:799:4da3f8d654a3591e",
+              "niddk_tests:3887:6f41f86a54302e25",
+              "niddk_type1:7902:d0b733f9f5f3edb0",
+              "who_vi_diabetes:0:45b68f96168bf370"
+            ],
+            "claims": 4,
+            "conversation_seconds": 20.31397459999789,
+            "exact_quote_check": true,
+            "expected_status_matched": false,
+            "final_context_complete": true,
+            "llm_usage": {
+              "calls": 1,
+              "events": [
+                {
+                  "call": 1,
+                  "failure_kind": "timeout",
+                  "input_tokens": 0,
+                  "output_tokens": 0,
+                  "requested_model": "gemini-3.1-flash-lite",
+                  "role": "ReportAgent",
+                  "seconds": 20.117524400000548,
+                  "status": "failed",
+                  "thought_tokens": 0
+                }
+              ],
+              "input_tokens": 0,
+              "max_calls": 6,
+              "output_tokens": 0,
+              "seconds": 20.31187190000128
+            },
+            "missing_final_context_ideas": [],
+            "semantic_verification": "not_run",
+            "service_status": "degraded",
+            "verification_errors": [
+              "generation_unavailable",
+              "provider_timeout"
+            ]
+          },
+          "missing_candidate_ideas": [],
+          "missing_context_ideas": [],
+          "requires_evidence": true,
+          "retrieval_seconds": 0.1790638000020408
+        }
+      ],
+      "groups": {
+        "adversarial": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "all_answerable": {
+          "answerable": 1,
+          "candidate_complete": 1,
+          "cases": 1,
+          "context_complete": 1,
+          "live_cases": 1,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 4,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 1,
+          "live_p50_seconds": 20.313923099998647,
+          "live_p95_seconds": 20.313923099998647,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {
+            "partial": 1
+          },
+          "retrieval_p50_seconds": 0.1790638000020408,
+          "retrieval_p95_seconds": 0.1790638000020408
+        },
+        "conversation": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "multihop": {
+          "answerable": 1,
+          "candidate_complete": 1,
+          "cases": 1,
+          "context_complete": 1,
+          "live_cases": 1,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 4,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 1,
+          "live_p50_seconds": 20.313923099998647,
+          "live_p95_seconds": 20.313923099998647,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {
+            "partial": 1
+          },
+          "retrieval_p50_seconds": 0.1790638000020408,
+          "retrieval_p95_seconds": 0.1790638000020408
+        },
+        "single": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        },
+        "unsupported": {
+          "answerable": 0,
+          "candidate_complete": 0,
+          "cases": 0,
+          "context_complete": 0,
+          "live_cases": 0,
+          "live_citation_failures": 0,
+          "live_claims_automatically_supported": 0,
+          "live_claims_returned": 0,
+          "live_complete": 0,
+          "live_expected_status_matched": 0,
+          "live_final_context_complete": 0,
+          "live_p50_seconds": null,
+          "live_p95_seconds": null,
+          "live_ready_cases": 0,
+          "live_ready_complete": 0,
+          "live_ready_p50_seconds": null,
+          "live_ready_p95_seconds": null,
+          "live_status_counts": {},
+          "retrieval_p50_seconds": null,
+          "retrieval_p95_seconds": null
+        }
+      }
+    }
+  },
+  "suite_hash": "837976da6e1a411e20857ff6ec8bac4ee63cbdd11e65c4e2c6792d0cf4377260",
+  "version": "v2-vi-reviewed4"
+}

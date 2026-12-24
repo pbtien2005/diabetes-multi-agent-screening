@@ -1,0 +1,29 @@
+{
+  "columns": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH",
+    "ALC_DAYS"
+  ],
+  "added": [
+    "ALC_DAYS"
+  ],
+  "cv_ap": 0.42946505286091186,
+  "rule": {
+    "model": "HGB 200 rounds, 31 leaves, project class/age weights",
+    "folds": "3 geographic folds of train, scored on 2025 rows",
+    "add_group_if_mean_ap_gain_at_least": 0.003,
+    "and_share_of_states_improved_at_least": 0.6,
+    "drop_added_variable_if_ap_loss_below": 0.0005
+  },
+  "holdouts_read": false
+}

@@ -1,0 +1,98 @@
+{
+  "raw_rows": {
+    "2021": 438693,
+    "2023": 433323,
+    "2025": 356158
+  },
+  "diabetes_answers": {
+    "2021": {
+      "1": 57616,
+      "2": 3808,
+      "3": 366342,
+      "4": 9942,
+      "7": 613,
+      "9": 369,
+      "blank": 3
+    },
+    "2023": {
+      "1": 59786,
+      "2": 3253,
+      "3": 358706,
+      "4": 10594,
+      "7": 683,
+      "9": 296,
+      "blank": 5
+    },
+    "2025": {
+      "1": 51827,
+      "2": 2671,
+      "3": 290712,
+      "4": 10166,
+      "7": 580,
+      "9": 196,
+      "blank": 6
+    }
+  },
+  "duplicate_interviews_removed": 1,
+  "rows": 1215690,
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "stratified_by": [
+    "survey_year",
+    "state",
+    "target"
+  ],
+  "seed": 2026,
+  "features": [
+    "_AGE80",
+    "BMI",
+    "MENTHLTH",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "CVDCRHD4",
+    "CVDSTRK3",
+    "HAVARTH",
+    "CHCCOPD3",
+    "ADDEPEV3",
+    "ASTHMA3",
+    "SKIN_CANCER",
+    "OTHER_CANCER",
+    "BLIND",
+    "DEAF",
+    "DECIDE",
+    "DIFFDRES",
+    "DIFFALON",
+    "EDUCA",
+    "EMPLOY1",
+    "INCOME3",
+    "MARITAL",
+    "RENTHOM1",
+    "VETERAN3",
+    "INSURANCE",
+    "SMOKE100",
+    "_SMOKER3",
+    "USENOW3",
+    "HIVTST7",
+    "PREGNANT",
+    "_URBSTAT",
+    "PHYSHLTH",
+    "POORHLTH",
+    "ALC_DAYS",
+    "ALC_AVG",
+    "BINGE",
+    "MAX_DRINKS",
+    "HTIN4",
+    "WTKG3",
+    "CHILDREN"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "hash_mismatch_rejected": true,
+  "rolled_back_to": "v2-initial",
+  "scope": "isolated copies of deployed artifacts",
+  "serving_pointer_unchanged": true,
+  "staged": "v2-vi-reviewed3",
+  "staged_edges": 80,
+  "status": "passed"
+}

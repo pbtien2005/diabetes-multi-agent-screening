@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "recipe_sha256": "723b5bbd02f8d5acdb02a53914cb4368a340f8de5cf5fdf2f866640643e459ba",
+    "config": {
+      "id": "catboost_d4",
+      "family": "catboost",
+      "depth": 4
+    },
+    "fit_rows_sha256": "b8ce87e0b7b2d6b117797d0ea531981b9675b1e10bb304b1eee339382da86735",
+    "hold_rows_sha256": "a0a1c3ab4b7667fb52afdaa14bf71c117db8e116a49a176d7ee692334f1ab00e"
+  },
+  "scores_sha256": "597d18f8553e61ea4dae1187a346abcdca681fd8f62eb64117543f4276beeb9b",
+  "seconds": 77.09805449994747,
+  "train_rows": 431962,
+  "hold_rows": 67106,
+  "history": []
+}

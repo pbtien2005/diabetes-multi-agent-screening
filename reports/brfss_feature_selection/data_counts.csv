@@ -1,0 +1,6 @@
+survey_year,split,count,sum
+2021,train,275481,37041
+2023,train,290570,41645
+2025,test,50387,6671
+2025,train,252368,37575
+2025,validation,49950,7581

@@ -1,0 +1,28 @@
+{
+  "target": "DIQ010=1 or HbA1c>=6.5, assay-supported survey target",
+  "required_inputs": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "BMXBMI",
+    "BMXWAIST",
+    "SBP",
+    "DBP",
+    "LBXTC",
+    "LBDHDD",
+    "LBXGLU"
+  ],
+  "units": {
+    "LBXGLU": "mg/dL fasting",
+    "LBXTC": "mg/dL",
+    "LBDHDD": "mg/dL",
+    "SBP": "mmHg",
+    "DBP": "mmHg",
+    "BMXBMI": "kg/m²",
+    "BMXWAIST": "cm"
+  },
+  "raw_threshold": 0.18269593463406564,
+  "calibrated_threshold": 0.1833170796049729,
+  "model": "lr_glucose",
+  "cohort": "Adults with positive fasting sampling weight, both assays, valid DIQ010; reported pregnancy excluded",
+  "bundle_sha256": "af1d6882b0a8ecaad3cb606b439ed2171fffbd7eb146410fb6a10aceb231c8f0"
+}

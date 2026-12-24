@@ -1,0 +1,176 @@
+{
+  "input": "brfss_2025_full.csv",
+  "input_rows": 356158,
+  "retained": 352705,
+  "excluded": 3453,
+  "target_counts": {
+    "0": 300878,
+    "1": 51827
+  },
+  "target_definition": {
+    "1": "DIABETE4=1",
+    "0": "DIABETE4 in [3,4]"
+  },
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "EXERANY2",
+    "SMOKE100",
+    "CVDINFR4",
+    "CVDCRHD4",
+    "CVDSTRK3"
+  ],
+  "missing_per_feature": {
+    "_AGE80": 0,
+    "BMI": 31947,
+    "SEXVAR": 0,
+    "GENHLTH": 913,
+    "BPHIGH6": 4074,
+    "TOLDHI3": 44141,
+    "EXERANY2": 936,
+    "SMOKE100": 19970,
+    "CVDINFR4": 2047,
+    "CVDCRHD4": 3477,
+    "CVDSTRK3": 1040
+  },
+  "counts_by_split_and_target": {
+    "test": {
+      "0": 43716,
+      "1": 6671
+    },
+    "train": {
+      "0": 214793,
+      "1": 37575
+    },
+    "validation": {
+      "0": 42369,
+      "1": 7581
+    }
+  },
+  "jurisdictions_by_split": {
+    "validation": [
+      1,
+      4,
+      16,
+      21,
+      25,
+      27,
+      47
+    ],
+    "train": [
+      2,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26,
+      29,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      41,
+      42,
+      45,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      66,
+      72
+    ],
+    "test": [
+      8,
+      30,
+      31,
+      36,
+      40,
+      44,
+      46
+    ]
+  },
+  "matched_pilot_rows": 95889,
+  "matched_pilot_positive": 14070,
+  "pilot_threshold": 0.5,
+  "survey_weighted": false,
+  "matched_pilot": {
+    "plain": {
+      "accuracy": 0.8561983126323145,
+      "recall": 0.10923951670220326,
+      "precision": 0.5503043322592195,
+      "roc_auc": 0.8070852026218741,
+      "average_precision": 0.3981083156986153,
+      "confusion": [
+        [
+          80563,
+          1256
+        ],
+        [
+          12533,
+          1537
+        ]
+      ],
+      "three_class_collapsed_confusion": [
+        [
+          77289,
+          4530
+        ],
+        [
+          10086,
+          3984
+        ]
+      ],
+      "three_class_collapsed_accuracy": 0.8475737571567125,
+      "three_class_diabetes_recall": 0.2831556503198294
+    },
+    "balanced": {
+      "accuracy": 0.6993190042653484,
+      "recall": 0.7795309168443497,
+      "precision": 0.2988718731266009,
+      "roc_auc": 0.8079543094642496,
+      "average_precision": 0.400297010738757,
+      "confusion": [
+        [
+          56089,
+          25730
+        ],
+        [
+          3102,
+          10968
+        ]
+      ],
+      "three_class_collapsed_confusion": [
+        [
+          64005,
+          17814
+        ],
+        [
+          5071,
+          8999
+        ]
+      ],
+      "three_class_collapsed_accuracy": 0.7613386311255723,
+      "three_class_diabetes_recall": 0.639587775408671
+    }
+  }
+}

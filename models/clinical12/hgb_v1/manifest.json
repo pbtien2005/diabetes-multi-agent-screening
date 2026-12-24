@@ -1,0 +1,155 @@
+{
+  "schema_version": "clinical12.v1",
+  "model_id": "clinical12_hgb_v1",
+  "model_version": "1",
+  "family": "hgb",
+  "features": [
+    "_AGE80",
+    "BMI",
+    "SEXVAR",
+    "GENHLTH",
+    "BPHIGH6",
+    "TOLDHI3",
+    "CHCKDNY2",
+    "CHECKUP1",
+    "EXERANY2",
+    "CVDINFR4",
+    "DIFFWALK",
+    "MENTHLTH"
+  ],
+  "threshold": 0.5133323997416237,
+  "bundle_sha256": "9e7dde3b68a1957bf02ec61b4f8074a5191494dd6f4d3faaa75c8f97760531f4",
+  "target": "self_reported_diabetes_diagnosis",
+  "status": "provisional",
+  "negative_label_includes_prediabetes": true,
+  "calibration": "sigmoid_train_oof2025",
+  "feature_schema": {
+    "_AGE80": {
+      "label": "Tuổi",
+      "kind": "integer",
+      "min": 18,
+      "max": 80,
+      "required_for_score": true,
+      "help": "80 đại diện cho tuổi từ 80 trở lên."
+    },
+    "BMI": {
+      "label": "Chỉ số BMI",
+      "kind": "number",
+      "min": 0.01,
+      "max": 99.99,
+      "unit": "kg/m²",
+      "required_for_score": true,
+      "help": "BMI = cân nặng (kg) / bình phương chiều cao (m)."
+    },
+    "SEXVAR": {
+      "label": "Giới tính theo biến khảo sát",
+      "kind": "category",
+      "choices": {
+        "1": "Nam",
+        "2": "Nữ"
+      }
+    },
+    "GENHLTH": {
+      "label": "Tự đánh giá sức khỏe tổng quát",
+      "kind": "category",
+      "choices": {
+        "1": "Rất tốt (excellent)",
+        "2": "Tốt (very good)",
+        "3": "Khá (good)",
+        "4": "Trung bình (fair)",
+        "5": "Kém (poor)"
+      }
+    },
+    "BPHIGH6": {
+      "label": "Từng được thông báo tăng huyết áp",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Chỉ trong thai kỳ",
+        "3": "Không",
+        "4": "Huyết áp ranh giới / tiền tăng huyết áp"
+      }
+    },
+    "TOLDHI3": {
+      "label": "Từng được thông báo cholesterol cao",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "CHCKDNY2": {
+      "label": "Từng được thông báo bệnh thận",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Câu hỏi BRFSS không tính sỏi thận, nhiễm trùng bàng quang hoặc tiểu không tự chủ."
+    },
+    "CHECKUP1": {
+      "label": "Lần khám sức khỏe định kỳ gần nhất",
+      "kind": "category",
+      "choices": {
+        "1": "Trong 1 năm",
+        "2": "Từ 1 đến dưới 2 năm",
+        "3": "Từ 2 đến dưới 5 năm",
+        "4": "Từ 5 năm trở lên",
+        "8": "Chưa từng"
+      }
+    },
+    "EXERANY2": {
+      "label": "Có tập thể dục trong 30 ngày qua",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      },
+      "help": "Không tính hoạt động trong công việc."
+    },
+    "CVDINFR4": {
+      "label": "Từng được thông báo nhồi máu cơ tim",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "DIFFWALK": {
+      "label": "Khó đi lại hoặc leo cầu thang",
+      "kind": "category",
+      "choices": {
+        "1": "Có",
+        "2": "Không"
+      }
+    },
+    "MENTHLTH": {
+      "label": "Số ngày sức khỏe tinh thần kém trong 30 ngày qua",
+      "kind": "integer",
+      "min": 0,
+      "max": 30,
+      "unit": "ngày"
+    }
+  },
+  "validation": {
+    "rows": 49950,
+    "positive": 7581,
+    "ap": 0.4327860257452906,
+    "roc_auc": 0.8212114983195064,
+    "recall": 0.8056984566679858,
+    "precision": 0.31377786910510636,
+    "brier": 0.10470303618304302,
+    "constant_brier": 0.12874540730701722,
+    "confusion": [
+      [
+        29011,
+        13358
+      ],
+      [
+        1473,
+        6108
+      ]
+    ]
+  },
+  "intended_use": "Vietnamese-language BRFSS research demonstration; not externally validated in Vietnam."
+}
